@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/tv_creator_header_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_top2" android:background="@drawable/tv_creator_card_bg" android:layout_width="96.0dip" android:layout_height="136.0dip" android:layout_marginRight="-12.0dip" android:layout_alignParentBottom="true">
+            <FrameLayout android:paddingTop="14.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/tv_crearor_top2_bg" />
+                <ImageView android:layout_gravity="center" android:id="@id/cv_top2" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/bg_avtar" />
+            </FrameLayout>
+            <ImageView android:id="@id/iv_top2_svip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="24.0dip" android:src="@mipmap/common_tag_svip" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/iv_card" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:src="@mipmap/create_rank_tag_top2" android:layout_centerHorizontal="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_top2_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:layout_below="@id/iv_card" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/text_main_12_regular" android:layout_gravity="center" android:id="@id/tv_top2_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:id="@id/iv_sign_2" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:src="@mipmap/common_tag_official" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/text_main_13_bold" android:id="@id/tv_top2_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:singleLine="true" android:layout_below="@id/ll_top2_name" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_top3" android:background="@drawable/tv_creator_card_bg" android:layout_width="96.0dip" android:layout_height="124.0dip" android:layout_marginLeft="131.0dip" android:layout_toRightOf="@id/rl_top2" android:layout_alignParentBottom="true">
+            <FrameLayout android:paddingTop="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <ImageView android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/tv_crearor_top3_bg" />
+                <ImageView android:layout_gravity="center" android:id="@id/cv_top3" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/bg_avtar" />
+            </FrameLayout>
+            <ImageView android:id="@id/iv_top3_svip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="24.0dip" android:src="@mipmap/common_tag_svip" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/iv_card3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="42.0dip" android:src="@mipmap/create_rank_tag_top3" android:layout_centerHorizontal="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_top3_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:layout_below="@id/iv_card3" android:layout_centerHorizontal="true">
+                <TextView android:textAppearance="@style/text_main_12_regular" android:layout_gravity="center" android:id="@id/tv_top3_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:layout_below="@id/iv_card3" />
+                <ImageView android:layout_gravity="center" android:id="@id/iv_sign_3" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:src="@mipmap/common_tag_official" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/text_main_13_bold" android:id="@id/tv_top3_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:singleLine="true" android:layout_below="@id/ll_top3_name" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_top1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/rl_top2" android:layout_alignParentBottom="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:src="@mipmap/create_rank_top1_mask" android:layout_centerHorizontal="true" />
+            <RelativeLayout android:orientation="vertical" android:background="@drawable/tv_creator_card_bg" android:layout_width="120.0dip" android:layout_height="160.0dip" android:layout_centerHorizontal="true">
+                <FrameLayout android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/create_rank_top1_profile_bg" />
+                    <ImageView android:layout_gravity="center" android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@drawable/tv_crearor_top1_bg" />
+                    <ImageView android:layout_gravity="center" android:id="@id/cv_top1" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@drawable/bg_avtar" />
+                </FrameLayout>
+                <ImageView android:id="@id/iv_top1_svip" android:visibility="gone" android:layout_width="44.0dip" android:layout_height="24.0dip" android:src="@mipmap/common_tag_svip" android:layout_centerHorizontal="true" />
+                <ImageView android:id="@id/iv_card1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="46.0dip" android:src="@mipmap/create_rank_tag_top1" android:layout_centerHorizontal="true" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_top1_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:layout_below="@id/iv_card1" android:layout_centerHorizontal="true">
+                    <TextView android:textAppearance="@style/text_main_12_regular" android:layout_gravity="center" android:id="@id/tv_top1_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:layout_below="@id/iv_card1" />
+                    <ImageView android:layout_gravity="center" android:id="@id/iv_sign_1" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:src="@mipmap/common_tag_official" />
+                </LinearLayout>
+                <TextView android:textAppearance="@style/text_main_13_bold" android:id="@id/tv_top1_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" android:singleLine="true" android:layout_below="@id/ll_top1_name" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:background="@color/color_theme2" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+</LinearLayout>

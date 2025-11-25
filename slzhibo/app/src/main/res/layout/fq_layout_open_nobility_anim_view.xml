@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_nobility_avatar_bg" android:layout_width="202.0dip" android:layout_height="67.0dip" android:layout_centerVertical="true">
+        <ImageView android:id="@id/iv_avatar" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/fq_ic_placeholder_avatar_white" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_avatar">
+            <TextView android:textSize="13.0sp" android:textColor="@color/fq_text_white_color" android:ellipsize="marquee" android:id="@id/tv_name" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="60.0dip" android:singleLine="true" android:includeFontPadding="false" android:maxLength="10" android:marqueeRepeatLimit="marquee_forever" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_white_color" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_badge" android:layout_width="90.0dip" android:layout_height="90.0dip" android:layout_marginLeft="-50.0dip" android:layout_toRightOf="@id/rl_nobility_avatar_bg" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_edit" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="10.0dip" android:src="@mipmap/common_tick_nor_gray" />
+    <com.seven.movie.community.mvp.ui.widget.CommunityEditItemView android:id="@id/civ_community_item" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_main" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:riv_corner_radius="5.0dip" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/shape_trans" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_5dp" android:paddingEnd="@dimen/dimen_5dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_11sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp">
+            <ImageView android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_set" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/dimen_13sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_3dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/dimen_13sp" android:textColor="@color/white" android:background="@drawable/bg_set_mark" android:paddingTop="@dimen/dimen_3dp" android:paddingBottom="@dimen/dimen_3dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:text="@string/str_set" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp" />
+</FrameLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/fq_include_activity_title_bar" />
+    <FrameLayout android:id="@id/fl_content_view" android:background="@color/fq_colorBgPrimary_2" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="10.0dip" android:paddingTop="10.0dip" android:paddingRight="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_type_tag" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                <LinearLayout android:orientation="vertical" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/fq_ml_text_black_39" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/fq_ml_base_info" android:layout_marginStart="10.0dip" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_base_info" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/fq_ml_text_black_39" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/fq_ml_interactive_entertainment" android:layout_marginStart="10.0dip" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_interactive" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_anchor_bg" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/fq_ml_text_black_39" android:id="@id/tv_interactive_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/fq_ml_im_anchor" android:layout_marginStart="10.0dip" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_anchor" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="10.0dip">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="14.0dip" android:textColor="@color/fq_ml_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_yx_background_play" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/fq_yx_background_play_tips" />
+                    </LinearLayout>
+                    <CheckBox android:id="@id/cb_background_play" android:background="@drawable/fq_ml_selector_checkbox_bg" android:layout_width="40.0dip" android:layout_height="20.0dip" android:button="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </LinearLayout>
+                <RelativeLayout android:background="@drawable/fq_shape_dialog_white_corner_bg" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginTop="10.0dip">
+                    <TextView android:textSize="14.0dip" android:textColor="@color/fq_ml_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_no_disturb" android:layout_centerVertical="true" />
+                    <CheckBox android:id="@id/cb_no_disturb" android:background="@drawable/fq_ml_selector_checkbox_bg" android:layout_width="40.0dip" android:layout_height="20.0dip" android:button="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+</LinearLayout>

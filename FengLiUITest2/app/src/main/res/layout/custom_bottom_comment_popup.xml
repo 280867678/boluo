@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/bg_white_trans_top_radius_10" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_title" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_40dp">
+        <TextView android:textSize="@dimen/primary_text_size" android:textStyle="bold" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/text_comment" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="40.0dip" />
+        <ImageView android:id="@id/image_close" android:padding="@dimen/dimen_13dp" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@mipmap/ic_gray_close" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <View android:background="@color/color_eee" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_999" android:gravity="center_vertical" android:id="@id/tv_context" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_45dp" android:text="@string/video_add_comment_hint" android:drawableStart="@mipmap/ic_edit_comment" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp" />
+    </LinearLayout>
+    <com.comod.baselib.view.MultipleStatusLayout android:id="@id/multipleStatusLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/layout_bottom" android:layout_below="@id/layout_title">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.comod.baselib.view.MultipleStatusLayout>
+</RelativeLayout>

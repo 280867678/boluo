@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_color_white_top_radius_10" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_10dp" />
+        <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/color_1a" android:gravity="center" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_select_reason_complaint" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <ImageView android:id="@id/img_close" android:background="?selectableItemBackground" android:padding="@dimen/dimen_12dp" android:layout_width="@dimen/dimen_40dp" android:layout_height="@dimen/dimen_40dp" android:src="@mipmap/ic_gray_close" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <View style="@style/gray_line" />
+    <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:overScrollMode="never" />
+    <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/btn_submit" android:background="@drawable/bg_rectangle_color_fcd935_radius_5_selector" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:layout_marginBottom="@dimen/dimen_20dp" android:text="@string/str_confirm_submit" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp" />
+</LinearLayout>

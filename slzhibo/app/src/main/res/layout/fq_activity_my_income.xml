@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/fq_include_activity_title_bar" />
+    <TextView android:textColor="@color/fq_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="可兑换收益" />
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <TextView android:textSize="23.0sp" android:textColor="@color/fq_colorPrimary" android:id="@id/tv_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_sl_money_str" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@id/tv_convert" android:background="@drawable/fq_btn_attention_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="70.0dip" android:layout_marginTop="70.0dip" android:layout_marginRight="70.0dip" android:minHeight="45.0dip" android:text="@string/fq_my_live_convert" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@id/tv_withdraw" android:background="@drawable/fq_btn_attention_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="70.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="70.0dip" android:minHeight="45.0dip" android:text="@string/fq_my_live_withdraw" />
+</LinearLayout>

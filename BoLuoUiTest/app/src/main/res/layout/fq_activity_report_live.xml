@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.slzhibo.library.ui.view.widget.titlebar.BGATitleBar android:id="@id/tb_prepare_title_bar" style="@style/titleBar_style" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/fq_colorBtnTextPrimary" android:gravity="center" android:id="@id/tv_submit" android:background="@drawable/fq_btn_report_submit_selector" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dip" android:text="@string/fq_btn_submit" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <android.support.v4.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <android.support.v7.widget.RecyclerView android:id="@id/recycler_view" android:background="@color/fq_colorWhite" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:visibility="visible" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:overScrollMode="never" />
+            <LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                <include layout="@layout/fq_include_divider_view" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="120.0dip">
+                    <EditText android:textSize="12.0sp" android:textColor="@color/fq_text_black" android:textColorHint="@color/fq_colorEditTextPrimaryHint" android:id="@id/et_content" android:background="@null" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/fq_report_live_input_content" android:maxLength="100" android:lineSpacingExtra="3.0dip" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffaeaeae" android:id="@id/tv_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0/100" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:background="@color/fq_colorWhite" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                <ImageView android:id="@id/iv_img" android:layout_width="43.0dip" android:layout_height="55.0dip" android:scaleType="centerCrop" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="#ff292929" android:id="@id/tv_report" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff292929" android:id="@id/tv_reported" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff292929" android:id="@id/tv_live_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/fq_colorWhite" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                <EditText android:textSize="12.0sp" android:textColor="@color/fq_text_black" android:textColorHint="@color/fq_colorEditTextPrimaryHint" android:id="@id/et_code" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/fq_put_code" android:digits="0123456789abcdefghigklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" android:layout_weight="1.0" />
+                <ImageView android:id="@id/iv_code_img" android:layout_width="95.0dip" android:layout_height="35.0dip" android:layout_marginLeft="10.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ff292929" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:text="@string/fq_report_live_tips" />
+        </LinearLayout>
+    </android.support.v4.widget.NestedScrollView>
+</LinearLayout>

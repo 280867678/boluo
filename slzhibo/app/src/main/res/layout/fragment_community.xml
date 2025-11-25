@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v_status" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/public_pad_right_28dp" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/v_status">
+        <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:id="@id/abl_layout_root" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Design.AppBarLayout">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar_title" android:background="@color/color_bg_dark_2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp8" app:contentInsetStart="0.0dip" app:contentScrim="@color/white" app:layout_scrollFlags="enterAlwaysCollapsed|scroll|snap" app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_community_tag" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+            </androidx.appcompat.widget.Toolbar>
+            <LinearLayout android:orientation="vertical" android:id="@id/rl_actress" android:layout_width="fill_parent" android:layout_height="@dimen/dp40">
+                <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/stl_community_tab" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_centerInParent="true" app:stl_defaultTabTextColor="@color/tab_bast_styles_text_color_selector" app:stl_defaultTabTextSize="@dimen/dp15" app:stl_distributeEvenly="true" app:stl_dividerColor="@color/white_transparent_0" app:stl_drawDecorationAfterTab="true" app:stl_indicatorAlwaysInCenter="false" app:stl_indicatorColor="#ff202122" app:stl_indicatorCornerRadius="2.0dip" app:stl_indicatorInterpolation="linear" app:stl_indicatorThickness="3.0dip" app:stl_indicatorWidth="62.0dip" app:stl_underlineColor="@color/color_e5e5e5" app:stl_underlineThickness="0.5dip" />
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_community" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <ImageView android:id="@id/iv_community_post" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/public_width_24dp" android:layout_marginBottom="@dimen/public_width_24dp" android:src="@mipmap/commu_post" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

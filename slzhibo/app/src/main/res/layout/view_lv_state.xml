@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/lv_black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.loading.LVLoadingView android:id="@id/lv_loading_ball" android:layout_width="wrap_content" android:layout_height="wrap_content" app:color1="@color/video_loading_left" app:color2="@color/video_loading_right" />
+    <ImageView android:id="@id/iv_lv_state" android:layout_width="180.0dip" android:layout_height="180.0dip" android:src="@mipmap/empty_data_black" />
+    <TextView android:textAppearance="@style/text_white_16_bold" android:gravity="center" android:id="@id/tv_lv_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/load_empty" android:lineSpacingExtra="4.0dip" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="@color/text_9f" android:gravity="center" android:id="@id/tv_lv_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/load_empty" android:lineSpacingExtra="4.0dip" />
+    <com.flyco.roundview.RoundFrameLayout android:gravity="center" android:id="@id/rfl_lv_btn_click" android:paddingLeft="30.0dip" android:paddingTop="8.0dip" android:paddingRight="30.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" rv:rv_backgroundColor="@color/white_transparent_20" rv:rv_cornerRadius="18.0dip" xmlns:rv="http://schemas.android.com/apk/res-auto">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/public_white" android:layout_gravity="center" android:id="@id/tv_lv_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading_click_retry" />
+    </com.flyco.roundview.RoundFrameLayout>
+    <TextView android:textAppearance="@style/text_system1_12_regular" android:id="@id/tv_g_refresh" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="点击刷新网络" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ProgressBar android:id="@id/pb_webview" android:layout_width="fill_parent" android:layout_height="1.5dip" android:max="100" style="?android:progressBarStyleHorizontal" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.seven.movie.commonres.widget.PMWebview android:id="@id/webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_share" android:background="@color/public_white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:id="@id/btn_share" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="邀请好友" />
+    </LinearLayout>
+</LinearLayout>

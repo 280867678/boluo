@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/color_bg" android:layout_width="fill_parent" android:layout_height="88.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip">
+        <EditText android:textSize="14.0sp" android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:gravity="center|left|top" android:id="@id/et_signature" android:background="@null" android:padding="@dimen/public_mar_left_10dp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="请输入个性签名，最多不超过30字" android:maxLength="30" />
+    </RelativeLayout>
+</LinearLayout>

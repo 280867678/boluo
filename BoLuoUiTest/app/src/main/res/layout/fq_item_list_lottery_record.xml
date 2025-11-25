@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_white_color" android:id="@id/tv_lottery_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff886f9e" android:id="@id/tv_lottery_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+    <FrameLayout android:gravity="center_vertical" android:background="@drawable/fq_shape_lottery_record_prize_bg" android:paddingTop="5.0dip" android:paddingRight="5.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/tv_lottery_tips">
+        <android.support.v7.widget.RecyclerView android:id="@id/recycle_prize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:overScrollMode="never" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff886f9e" android:gravity="center" android:id="@id/tv_not_won" android:paddingLeft="10.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="32.0dip" android:text="@string/fq_lottery_not_won" />
+    </FrameLayout>
+</RelativeLayout>

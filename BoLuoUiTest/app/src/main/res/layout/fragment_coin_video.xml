@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout android:id="@id/coordinatorLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.widget.AppBarLayout android:orientation="vertical" android:id="@id/appBarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <android.support.design.widget.CollapsingToolbarLayout android:id="@id/collapsingToolbarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="exitUntilCollapsed|scroll">
+            <com.blmvl.blvl.view.banner.XBanner
+                android:id="@id/banner" android:background="@drawable/bg_square_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_12dp" android:scaleType="centerCrop" app:pointsPosition="right" />
+        </android.support.design.widget.CollapsingToolbarLayout>
+        <com.comod.view.magicindicator.MagicIndicator android:id="@id/indicator" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_50dp" />
+        <View style="@style/gray_line" />
+    </android.support.design.widget.AppBarLayout>
+    <com.blmvl.blvl.view.MyViewPager
+        android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</android.support.design.widget.CoordinatorLayout>

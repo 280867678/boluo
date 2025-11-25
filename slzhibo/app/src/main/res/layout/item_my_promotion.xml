@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_item_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <TextView android:textAppearance="@style/text_33_14_regular" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_user_name" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_user_mobile" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_user_time" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:background="@color/underline" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

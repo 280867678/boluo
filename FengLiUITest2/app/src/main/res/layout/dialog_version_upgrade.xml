@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="@dimen/dimen_270dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:layout_gravity="bottom" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_10dp" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@mipmap/img_upgrade_top" android:scaleType="fitCenter" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_color_white_bottom_radius_20" android:paddingLeft="@dimen/dimen_20dp" android:paddingTop="@dimen/dimen_10dp" android:paddingRight="@dimen/dimen_20dp" android:paddingBottom="@dimen/dimen_20dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.comod.baselib.view.CustomTextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:layout_gravity="center_horizontal" android:id="@id/tv_version_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:gravity="center_horizontal" android:id="@id/tv_desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:maxHeight="@dimen/dimen_120dp" android:minHeight="@dimen/dimen_80dp" android:lineSpacingMultiplier="1.2" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/progress_layout" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_5dp" android:progress="0" android:progressDrawable="@drawable/progressbar_gradient_color_ffcb18" style="?android:progressBarStyleHorizontal" />
+                <TextView android:textSize="@dimen/dimen_12sp" android:textColor="@color/color_ff9a17" android:id="@id/tv_progress_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/fun_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_ffc002" android:ellipsize="end" android:gravity="center" android:id="@id/btn_cancel" android:background="@drawable/bg_rectangle_color_ffc100_hollow_radius_20_selector" android:paddingTop="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_12dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="fitCenter" android:text="@string/str_not_to_upgrade" android:lines="1" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_10dp" />
+                <TextView android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/btn_confirm" android:background="@drawable/bg_rectangle_color_ffc100_radius_20_selector" android:paddingTop="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_12dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:scaleType="fitCenter" android:text="@string/str_upgrade_now" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_10dp" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

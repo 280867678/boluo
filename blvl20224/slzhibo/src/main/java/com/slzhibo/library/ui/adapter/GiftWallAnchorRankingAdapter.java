@@ -1,0 +1,52 @@
+package com.slzhibo.library.ui.adapter;
+
+import android.support.annotation.DrawableRes;
+import android.widget.ImageView;
+import com.slzhibo.library.R$drawable;
+import com.slzhibo.library.R$id;
+import com.slzhibo.library.R$string;
+import com.slzhibo.library.model.GiftWallEntity;
+import com.slzhibo.library.utils.AppUtils;
+import com.slzhibo.library.utils.GlideUtils;
+import com.slzhibo.library.utils.adapter.BaseQuickAdapter;
+import com.slzhibo.library.utils.adapter.BaseViewHolder;
+
+/* loaded from: classes2.dex */
+public class GiftWallAnchorRankingAdapter extends BaseQuickAdapter<GiftWallEntity, BaseViewHolder> {
+    public GiftWallAnchorRankingAdapter(int i2) {
+        super(i2);
+    }
+
+    /* renamed from: a */
+    public void convert(BaseViewHolder baseViewHolder, GiftWallEntity giftWallEntity) {
+        int adapterPosition = baseViewHolder.getAdapterPosition();
+        StringBuilder sb = new StringBuilder();
+        sb.append(adapterPosition + 1);
+        baseViewHolder.setText(R$id.tv_anchor_name, AppUtils.formatUserNickName(giftWallEntity.name)).setText(R$id.tv_light_count, this.mContext.getString(R$string.fq_achieve_ranking_light_cout, giftWallEntity.num)).setText(R$id.tv_num, sb.toString()).setImageResource(R$id.iv_brand, a(adapterPosition)).setVisible(R$id.iv_brand, b(adapterPosition)).setVisible(R$id.tv_num, !b(adapterPosition));
+        GlideUtils.loadAvatar(this.mContext, (ImageView) baseViewHolder.getView(R$id.iv_avatar), giftWallEntity.avatar);
+    }
+
+    public final boolean b(int i2) {
+        return i2 == 0 || i2 == 1 || i2 == 2 || i2 == 3 || i2 == 4;
+    }
+
+    @DrawableRes
+    public final int a(int i2) {
+        if (i2 == 0) {
+            return R$drawable.fq_ic_achieve_rank_num_1;
+        }
+        if (i2 == 1) {
+            return R$drawable.fq_ic_achieve_rank_num_2;
+        }
+        if (i2 == 2) {
+            return R$drawable.fq_ic_achieve_rank_num_3;
+        }
+        if (i2 == 3) {
+            return R$drawable.fq_ic_achieve_rank_num_4;
+        }
+        if (i2 != 4) {
+            return R$drawable.fq_ic_achieve_rank_num_5;
+        }
+        return R$drawable.fq_ic_achieve_rank_num_5;
+    }
+}

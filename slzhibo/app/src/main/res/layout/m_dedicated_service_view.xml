@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/text_pop_service" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="尊贵用户专属客服" android:drawablePadding="4.0dip" />
+        <TextView android:textAppearance="@style/text_pop_service_90" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="(24小时为您服务)" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/text_66_14_regular_80" android:layout_gravity="center" android:id="@id/tv_service_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="2.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textAppearance="@style/text_66_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专属客服" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_pt_service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textAppearance="@style/text_66_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_pt_service" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PT客服" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/color_pop_service_line" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_service_24" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/text_66_14_regular_80" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="2.0dip" android:text="服务时间（北京）：全天" />
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="@style/text_66_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_service_24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="24小时客服" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/ivClose" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="34.0dip" android:src="@mipmap/common_pop_close" />
+</LinearLayout>

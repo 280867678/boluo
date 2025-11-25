@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.widget.marquee.MarqueeLayout android:id="@id/ml_marquee" android:background="@color/white" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_30dp" android:layout_marginBottom="1.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_filter" android:background="@color/color_bg" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="30.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/commu_req_fliter_unfold" />
+        <TextView android:textAppearance="@style/text_66_13_regular" android:layout_gravity="center" android:id="@id/tv_filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="筛选" />
+    </LinearLayout>
+    <com.seven.movie.community.mvp.ui.widget.CommunityPageView android:id="@id/cpv_community_page_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

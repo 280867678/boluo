@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:padding="@dimen/sp_12" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="为您推荐" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_av_like" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_data" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_account" android:background="@color/public_white" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/public_font_20sp" android:textColor="@color/public_color_e3ad4c" android:layout_gravity="center" android:id="@id/tv_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginBottom="2.0dip" />
+                <ImageView android:layout_gravity="bottom" android:id="@id/iv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginBottom="6.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_title" android:id="@id/tv_recharge_money" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+        <include android:id="@id/ll_line" layout="@layout/include_line_nopadding" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_tips" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="46.0dip">
+            <RelativeLayout android:layout_gravity="center" android:id="@id/rl_my_code" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerInParent="true">
+                    <ImageView android:layout_gravity="center" android:id="@id/iv_my_code" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_my_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+            <View android:id="@id/v_help" android:background="@color/underline" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+            <RelativeLayout android:layout_gravity="center" android:id="@id/rl_help" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <ImageView android:layout_gravity="center" android:id="@id/iv_help" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/rl_nodata" android:background="@color/public_white" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_99" android:layout_gravity="center" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="110.0dip" android:layout_marginBottom="110.0dip" android:text="暂无商品资讯" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/rl_noda_help" android:background="?selectableItemBackground" android:visibility="gone" android:layout_width="187.0dip" android:layout_height="46.0dip" android:layout_below="@id/tv_tips" android:layout_alignParentRight="true">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:text="充值帮助" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.seven.movie.pay.mvp.ui.widget.LoufengPayView android:id="@id/lf_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+</RelativeLayout>

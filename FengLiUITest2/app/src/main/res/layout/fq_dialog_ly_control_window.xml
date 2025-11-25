@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fq_shape_dialog_top_corner_bg" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="15.0dip" android:paddingRight="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip">
+        <android.support.v7.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:overScrollMode="never" android:layout_marginEnd="16.0dip" />
+        <ImageView android:id="@id/iv_scaling_shrink" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/fq_ic_ly_scaling_shrink" />
+    </LinearLayout>
+    <RelativeLayout android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <RelativeLayout android:id="@id/rl_preview_bg" android:background="@drawable/fq_ly_preview_btn_bg" android:paddingLeft="15.0dip" android:paddingTop="6.0dip" android:paddingRight="15.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0dip" android:textColor="@color/fq_ly_text_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ly_preview" android:drawableLeft="@drawable/fq_ic_ly_play" android:drawablePadding="3.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/iv_edit" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/fq_ic_ly_edit" android:layout_centerVertical="true" android:layout_marginStart="12.0dip" android:layout_toEndOf="@id/rl_preview_bg" />
+        <TextView android:textSize="12.0dip" android:textColor="@color/fq_text_white_color" android:id="@id/tv_send" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="15.0dip" android:paddingTop="6.0dip" android:paddingRight="15.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ly_now_send" android:layout_alignParentRight="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ly_text_black" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/fq_ic_ly_time" android:drawablePadding="3.0dip" android:layout_toLeftOf="@id/tv_money" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ly_text_black" android:id="@id/tv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/fq_ic_ly_money" android:drawablePadding="3.0dip" android:layout_toLeftOf="@id/tv_send" android:layout_centerVertical="true" android:layout_marginEnd="12.0dip" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+        <TextView android:textSize="12.0dip" android:textColor="@color/fq_text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ly_preview_window" android:ems="1" android:layout_marginEnd="15.0dip" />
+        <RelativeLayout android:background="@drawable/fq_ly_graph_bg" android:layout_width="fill_parent" android:layout_height="98.0dip">
+            <com.slzhibo.library.ui.view.widget.chart.SuitLines android:id="@id/chart_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="-13.0dip" app:fq_lineType="curve" app:fq_needEdgeEffect="false" app:fq_xyColor="#ff393939" />
+        </RelativeLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.slzhibo.library.ui.view.custom.FQPaintView android:id="@id/fq_paint_view" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" app:fq_paint_bottom_text="@string/fq_weak" app:fq_paint_button_drawable="@drawable/fq_ic_ly_draw_point" app:fq_paint_line_color="#ffe9e9e9" app:fq_paint_line_count="5" app:fq_paint_text_color="#ff979797" app:fq_paint_text_line_offset="15.0dip" app:fq_paint_text_size="12.0sp" app:fq_paint_top_text="@string/fq_strong" />
+    </RelativeLayout>
+</LinearLayout>

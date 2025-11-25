@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_payment" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_service" android:layout_width="136.0dip" android:layout_height="fill_parent">
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_question" android:visibility="visible" android:layout_width="136.0dip" android:layout_height="fill_parent">
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="联系客服" android:drawableTop="@mipmap/rchg_btn_ic_service" android:drawablePadding="4.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_dedicated_service" android:visibility="gone" android:layout_width="136.0dip" android:layout_height="fill_parent">
+            <TextView android:textAppearance="@style/text_btn_service" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专属客服" android:drawablePadding="4.0dip" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </FrameLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/rl_money" android:background="@drawable/btn_vip_bottom_normal_bg" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:enabled="false" android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/public_white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="确认充值：¥0" />
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/public_white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_first_charge_money" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="首充充值加赠" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:background="@mipmap/home_live_more_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/dp60"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/rl_more" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="更多直播" android:drawableRight="@mipmap/common_arrow_18_black" />
+    </RelativeLayout>
+</LinearLayout>

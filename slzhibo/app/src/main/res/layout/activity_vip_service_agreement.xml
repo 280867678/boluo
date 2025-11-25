@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sb="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_user_title" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" sb:sb_title="@string/user_agreement" />
+    <ScrollView android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginRight="13.0dip">
+            <TextView android:text="一、服务条款的接受与修改" style="@style/agreement_title" />
+            <TextView android:text="1.1本协议描述与VIP会员之间关于软件许可以及服务使用及相关方面的权利义务。“VIP会员”或“您”是指享受提供的VIP会员服务的个人或单一实体。本服务协议构成您（无论个人或者单位）使用所提供的VIP会员服务之先决条件，除非您接受本协议全部条款，否则您无权使用本协议的相关服务。您的使用行为（包括但不限于点击同意、进行下一步操作、支付行为等）将视为同意接受本协议及《用户协议》各项条款及相关子协议、页面说明或规范流程等全部内容的约束。" style="@style/agreement_text" />
+            <TextView android:text="1.2 有权随时对服务条款进行修改，一旦服务条款发生变更和修改，将在相关页面上进行公告；如果VIP会员不同意本协议的任一修改，可以取消已经获取的VIP会员服务并停止使用；如果VIP会员继续使用提供的VIP会员服务，则视为VIP会员已经接受本协议的全部修改。" style="@style/agreement_text" />
+            <TextView android:text="二、服务说明" style="@style/agreement_title" />
+            <TextView android:text="2.1 VIP会员服务涉及的产品/服务的所有权以及相关软件知识产权归所有，授予VIP用户一项个人的、非独家的、不可转让的许可，即VIP会员仅享有以上产品/服务和软件的有限使用权。所提供的服务将按照其服务条款和操作规则严格执行。本协议视为《用户协议》的补充协议，是其不可分割的一部分。VIP会员在享受任何单项服务时，应当受本协议以及《用户协议》，包括相关子协议、页面说明或规范流程等内容的约束。本协议如与《用户协议》发生冲突的，以本协议为准；本协议未尽事宜，以《用户协议》中的约定为准。" style="@style/agreement_text" />
+            <TextView android:text="2.2 您应对自身在使用所提供的服务时的一切行为（无论是否故意）负全部责任。享有对VIP会员在平台上的一切活动的监督、提示、检查的权利，如VIP会员的行为违反有关法律法规或违反本协议条款的约定，享有要求其纠正及追究其责任等权利。" style="@style/agreement_text" />
+            <TextView android:text="2.3 向VIP会员提供的全部服务，均仅限于VIP会员在平台使用，任何以恶意破解等非法手段将提供的服务内容与平台分离的行为，均不属于本协议中约定的提供的服务。由此引起的一切法律后果由行为人负责，与无关，且将依法追究行为人的法律责任。" style="@style/agreement_text" />
+            <TextView android:text="2.4 当VIP会员使用各单项服务时，VIP会员的使用行为视为其对各单项服务的服务条款以及在该单项服务中发出各类公告、页面说明或规范流程等的同意。" style="@style/agreement_text" />
+            <TextView android:text="2.5 您明确了解并同意，VIP会员的付费方式为代收费运营商托收的付款方式，您通过此种付费方式付费可能存在一定的商业风险，包括但不限于不法分子利用您账户或银行卡等有价卡等进行违法活动，该等风险均会给您造成相应的经济损失。您应自行承担向侵权方追究侵权责任和追究责任不能的后果。支付完成后，不可进行转让或退订。" style="@style/agreement_text" />
+            <TextView android:text="2.6 您应自行负责妥善且正确地保管、使用、维护您在申请取得的账户、账户信息及账户密码。您应对您账户信息和账户密码采取必要和有效的保密措施。非原因致使您账户密码泄漏以及因您保管、使用、维护不当造成损失的，无须承担与此有关的任何责任。" style="@style/agreement_text" />
+            <TextView android:text="2.7 不对您因第三方的行为或不作为造成的损失承担任何责任，包括但不限于支付服务和网络接入服务、任意第三方的侵权行为或其他违法违规行为。" style="@style/agreement_text" />
+            <TextView android:text="三、成为VIP会员的程序" style="@style/agreement_title" />
+            <TextView android:text="3.1 在成为VIP会员之前，您必须先根据真实、准确信息注册成为用户。用户所填写的内容与个人资料必须真实有效，否则有权拒绝其申请或撤销其VIP会员资格，并不予任何赔偿或退还VIP会员服务费。VIP会员的个人资料发生变化，应及时修改注册的个人资料，否则由此造成的VIP会员权利不能全面有效行使的责任由VIP会员自己承担，有权因此取消其VIP会员资格，并不予退还VIP会员服务费或其他任何形式的任何赔偿。" style="@style/agreement_text" />
+            <TextView android:text="3.2 用户可通过各种已有和未来新增的渠道成为VIP会员，包括但不限于：通过兑换币、网银支付、手机支付或第三方支付等方式成为VIP会员。只有当用户根据页面提示确认愿意并支付了会员服务费后，且通过审核后，用户方可享受本VIP会员服务。如您拒绝支付该等费用，则不能使用相关的VIP会员服务。在用户使用具体某种方式成为VIP会员时，须阅读并确认接受相关的服务条款和使用方法。在此声明：从未授权任何第三方单位或个人销售、转让VIP会员资格，任何未经授权销售VIP会员的属于非法销售，有权追究其法律责任。同时，对于如何成为VIP会员，将在相关页面上为用户做出每一步的明确操作提示。" style="@style/agreement_text" />
+            <TextView android:text="3.3 成为VIP会员后，VIP会员有权利选择不继续接受的VIP会员服务，VIP会员可申请取消VIP会员服务，但此取消行为将无法获得已缴纳的VIP会员服务费的退还。" style="@style/agreement_text" />
+            <TextView android:text="3.4 VIP会员账号所有权归所有，VIP会员仅拥有账号的有限使用权。" style="@style/agreement_text" />
+            <TextView android:text="3.5 仅提供相关的网络服务，除此之外与相关网络服务有关的设备（如个人电脑、手机、及其他与接入互联网或移动网有关的装置）及所需的费用（如为接入互联网而支付的电话费及上网费、为使用移动网而支付的手机费）均应由VIP会员自行负担。" style="@style/agreement_text" />
+            <TextView android:text="四、VIP会员服务和账号查询" style="@style/agreement_title" />
+            <TextView android:text="4.1 一旦您成为VIP会员，即视为您认可该项服务标明之价格；成为VIP会员后，该项服务即时生效。" style="@style/agreement_text" />
+            <TextView android:text="4.2 VIP会员的增值服务资费标准以相关页面标注的详细资费标价为准，有权基于自身业务发展需要变更上述资费标准，但会根据实际运营情况对不同阶段已经激活且持续有效的VIP会员给予续费、升级方面的不同资费优惠，具体优惠政策以在相关服务页面公告的内容为准。" style="@style/agreement_text" />
+            <TextView android:text="4.3 您可以通过查阅VIP会员中心免费查询您的账号信息详情，包括已开通的服务内容、服务期限、消费金额、交易状态等。" style="@style/agreement_text" />
+            <TextView android:text="五、VIP会员权益及服务期限、收费标准" style="@style/agreement_title" />
+            <TextView android:text="5.1 VIP会员权益，即为VIP会员提供的专门服务，包括但不限于影视内容提前看、免广告、VIP超清视觉体验、下载视频等，具体内容以 “VIP权益”页面的说明或实际提供为准。VIP会员服务分为不同等级，不同会员等级之间的会员权益会存有差异，具体亦以页面的说明或实际提供为准。 关于广告的特别说明：您在使用会员服务的过程中，我们会在您观看影视内容时提供“免广告”的会员权益，但此权益可能不涉及全部AV、视频，亦不排除以其他方式投放的广告或商业信息。对此您理解并予以接受，同时我们承诺会尽量降低对您的观影体验影响。" style="@style/agreement_text" />
+            <TextView android:text="5.2 您在线观看权限：您的观看服务周期不会因其在观看期间对节目的中断、终止、倒回等情况而延长。" style="@style/agreement_text" />
+            <TextView android:text="5.3 VIP会员服务提供的视频等服务都有固定的观看等会员服务期限，您一旦成为VIP会员即视为认可它的观看等服务期限。" style="@style/agreement_text" />
+            <TextView android:text="5.4 您在购买VIP会员后可享受的全部权益以公布的会员权益为准，有权基于自身业务发展需要变更全部或部分会员权益。就前述权益调整将在相应服务页面进行通知或公告，同时我们也鼓励您定期查看本协议内容，以更好地保障您的权益。" style="@style/agreement_text" />
+            <TextView android:text="5.5 致力于不断改善自身服务，力求为您提供愈加优质、性价比更高的产品与服务。VIP会员服务的收费标准由根据自身运营策略独立决定（包括不同VIP会员等级的不同收费标准、后续可能的资费调整等），并在会员服务支付页面向您展示。您理解并继续使用的行为（包括但不限于点击同意、进行下一步操作、支付行为等），即视为您知悉并同意该收费标准。" style="@style/agreement_text" />
+            <TextView android:text="六、VIP会员的权利及限制" style="@style/agreement_title" />
+            <TextView android:text="6.1 在VIP会员有效期内，VIP会员可优先参加由组织的活动并享有由提供的各项优惠及增值服务。" style="@style/agreement_text" />
+            <TextView android:text="6.2 VIP会员服务仅限于申请账号自行使用；VIP会员服务期内不能在帐号之间转移，禁止赠与、借用、租用、转让或售卖。否则有权在未经通知的情况下取消转让账户、受让账户的VIP会员服务资格，由此带来的损失由VIP会员自行承担。" style="@style/agreement_text" />
+            <TextView android:text="6.3 同一VIP账号只允许在最多1个设备上使用，且同一时间同一账号仅可在最多1个设备上登录观影，超出上述范围使用的，系统将自动封禁该账号的会员权益，用户可根据公布的解禁流程进行账号解禁，同一账号累计被封禁3次的有权收回该账号使用权或取消该账号VIP资格。用户应当自行承担超范围使用而导致的任何损失，同时保留追究上述行为人法律责任的权利。" style="@style/agreement_text" />
+            <TextView android:text="6.4 若VIP会员的任一行为违反本协议或违反国家相关法律法规或监管政策的，或认为VIP会员行为有损或他人的声誉及利益，有权在通知VIP会员的情况下取消该VIP会员的VIP会员资格而无须给与任何补偿。" style="@style/agreement_text" />
+            <TextView android:text="6.5 VIP会员不得以盗窃、利用系统漏洞等非法途径以及在未获授权的非法销售VIP会员的网站上获取或购买VIP会员服务，否则有权取消VIP会员的服务资格。有此引发的问题由VIP会员自行承担，不负任何责任。" style="@style/agreement_text" />
+            <TextView android:text="6.6 任何VIP会员不得使用带有非法、淫秽、污辱或人身攻击的含义污辱或人身攻击的呢称和签名档，一经发现，我们有权取消其VIP会员资格而无需给与任何补偿和退费。" style="@style/agreement_text" />
+            <TextView android:text="6.7 被取消VIP会员资格的VIP会员，不能再参加由组织的活动并不可再享有由提供的各项优惠及增值服务，即不再享有VIP会员权利。" style="@style/agreement_text" />
+            <TextView android:text="6.8 提供的VIP会员服务内容不得用于商业、盈利或者其他侵犯合法权益（无论其是否是收费的）等用途，只可供私人观看。" style="@style/agreement_text" />
+            <TextView android:text="七、协议的变更" style="@style/agreement_title" />
+            <TextView android:text="7.1 依据本协议的约定变更服务内容、服务方式以及本用户协议内容的，如果VIP会员不同意的变更，有权选择取消并停止使用已经获取的对应的全部或部分服务；如果VIP会员继续使用提供的上述服务，则视为VIP会员已经接受的上述调整。" style="@style/agreement_text" />
+            <TextView android:text="7.2 对VIP会员协议一旦进行修改，将在页面上公示修改的内容。一经公布即视为通知VIP会员。" style="@style/agreement_text" />
+            <TextView android:text="7.3 VIP会员服务提供的视频使用期限中包含解决故障、服务器维修、调整、升级等所需用的合理时间，对上述情况所需用的时间不予补偿并保留解释权。" style="@style/agreement_text" />
+            <TextView android:text="7.4 VIP会员在使用所提供的服务时，如遭受任何人身或财务的损失、损害或伤害，不论原因如何，均不负责任。由于VIP会员将个人密码告知他人或与他人共享注册帐户，由此导致的任何个人资料泄露，不负任何责任。" style="@style/agreement_text" />
+            <TextView android:text="7.5 VIP会员如果不同意条款的修改，可主动向提出终止VIP会员服务，但不退还自开通VIP会员服务至提出终止VIP会员服务所在月的已享受VIP会员服务的部分费用；如果VIP会员继续享用VIP会员服务，则视为VIP会员已经接受条款的修改。" style="@style/agreement_text" />
+            <TextView android:text="八、服务的中断和终止" style="@style/agreement_title" />
+            <TextView android:text="8.1 因发生不可抗拒的事由，如政府行为、不可抗力，导致VIP会员服务无法继续，会以最快的速度通知VIP会员，但不承担由此对VIP会员造成的任何损失并不退还VIP会员服务费。" style="@style/agreement_text" />
+            <TextView android:text="8.2 如VIP会员违反或被视为违反本服务条款中的内容，有权在不通知VIP会员的情况下立即终止您已购买的所有服务，以及取消您的VIP会员账户和使用权限，但不退还任何已缴纳的VIP会员服务费用。" style="@style/agreement_text" />
+            <TextView android:text="8.3 未行使或延迟行使其在本协议项下的权利并不构成对这些权利的放弃，而单一或部分行使其在本协议项下的任何权利并不排斥其任何其它权利的行使。随时有权要求您继续履行义务并承担相应的违约责任。" style="@style/agreement_text" />
+            <TextView android:text="九、未成年人条款和隐私政策" style="@style/agreement_title" />
+            <TextView android:text="9.1 提醒未成年人用户在使用本会员服务时，要善于网上学习，认清网络世界与现实世界的区别，避免沉迷于网络，影响日常的学习生活。" style="@style/agreement_text" />
+            <TextView android:text="9.2 非常重视保护用户个人隐私。未经您的授权同意，不会向除了关联公司以外的任何公司、组织和个人披露您的个人信息，但法律法规另有规定或本协议另有约定的除外。" style="@style/agreement_text" />
+            <TextView android:text="十、其他" style="@style/agreement_title" />
+            <TextView android:layout_marginBottom="20.0dip" android:text="如您对本《VIP会员服务协议》或使用我们的VIP会员服务相关的事宜有任何问题（包括问题咨询、投诉等），请通过功能页面的用户反馈入口与我们联系，我们会在收到您的意见及建议后尽快向您回复。" style="@style/agreement_text" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

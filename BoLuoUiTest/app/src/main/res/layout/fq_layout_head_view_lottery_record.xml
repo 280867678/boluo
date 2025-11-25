@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#ff522e73" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_white_color" android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="40.0dip" android:text="@string/fq_lottery_select_date" android:layout_weight="1.0" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_white_color" android:gravity="center_vertical" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="40.0dip" android:drawableRight="@drawable/fq_icon_arrow_down_white" android:drawablePadding="4.0dip" />
+</LinearLayout>

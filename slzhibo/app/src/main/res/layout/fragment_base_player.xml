@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/cl_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/v_status" android:background="@color/public_black" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/public_mar_top_26dp" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/rl_rl_player" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/video_element" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="180.0dip" android:baselineAligned="false">
+            <RelativeLayout android:id="@id/video_container" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:layout_gravity="center|left|top" android:orientation="vertical" android:id="@id/player" android:background="@color/public_black" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/control_layer_0" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:id="@id/rl_controller" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="56.0dip" android:layout_centerVertical="true">
+                    <TextView android:textSize="@dimen/public_font_12dp" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title_label_0" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:maxLines="2" android:layout_weight="1.0" android:layout_toLeftOf="@id/pause_play_btn_0" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/pause_play_btn_0" android:layout_width="@dimen/public_width_32dp" android:layout_height="@dimen/public_height_32dp" android:layout_marginRight="@dimen/public_pad_horizontal_12dp" android:src="@drawable/iv_player_button_black_selector" android:layout_centerVertical="true" />
+                </LinearLayout>
+                <ImageView android:id="@id/close_btn_0" android:layout_width="@dimen/public_width_32dp" android:layout_height="@dimen/public_height_32dp" android:layout_marginRight="24.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/player_small_ic_close" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/control_layer_1" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_no_vip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="56.0dip" android:layout_centerVertical="true">
+                    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/text_9f" android:gravity="center" android:id="@id/tv_no_vip_tips" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/hplayer_no_vip" />
+                    <TextView android:textSize="@dimen/public_font_11sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_jump_vip" android:background="@drawable/player_state_no_vip_bg1" android:layout_width="107.0dip" android:layout_height="22.0dip" android:layout_marginTop="7.0dip" android:text="@string/update_vip" android:layout_below="@id/tv_no_vip_tips" />
+                </LinearLayout>
+                <ImageView android:id="@id/close_btn_1" android:layout_width="@dimen/public_width_32dp" android:layout_height="@dimen/public_height_32dp" android:layout_marginRight="24.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:srcCompat="@mipmap/player_small_ic_close" />
+            </RelativeLayout>
+        </LinearLayout>
+        <SeekBar android:layout_gravity="bottom" android:id="@id/sb_mini_progress" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="2.0dip" android:max="100" android:progressDrawable="@drawable/h_video_seek_progress_small" android:minHeight="1.0dip" android:thumb="@null" android:thumbOffset="0.0dip" android:layout_alignBottom="@id/video_element" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_player_bottom" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+</LinearLayout>

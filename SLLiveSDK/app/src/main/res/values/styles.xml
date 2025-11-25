@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BottomDialog.AnimationStyle" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/fq_slide_in_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/fq_slide_out_to_bottom</item>
+    </style>
+    <style name="fq_BottomDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowTitleStyle">@null</item>
+        <item name="android:windowAnimationStyle">@style/BottomDialog.AnimationStyle</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="fq_CenterDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowTitleStyle">@null</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="fq_GeneralBottomDialogStyle" parent="@style/fq_GeneralDialogStyle">
+        <item name="android:windowAnimationStyle">@style/BottomDialog.AnimationStyle</item>
+    </style>
+    <style name="fq_GeneralDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="fq_InputDialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="fq_achieve_wear_center_btn_style">
+        <item name="android:textSize">13dp</item>
+        <item name="android:textColor">@color/colorWhite</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/fq_achieve_bg_shape_yellow_round_corner</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="fq_achieve_wear_white_round_bg_style">
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/fq_achieve_bg_shape_white_round_corner</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">15dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:layout_marginStart">15dp</item>
+        <item name="android:layout_marginEnd">15dp</item>
+    </style>
+    <style name="fq_appeal_detail_content_style">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/fq_achieve_gray_131313</item>
+        <item name="android:gravity">start</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">10dp</item>
+    </style>
+    <style name="fq_appeal_detail_text_style">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/fq_text_appeal_detail</item>
+        <item name="android:gravity">start</item>
+        <item name="android:layout_width">84dp</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="fq_custom_dialog2" parent="@android:style/Theme.Dialog">
+        <item name="android:backgroundDimAmount">0.3</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:background">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="fq_picker_view_scale_anim" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/base_pickerview_dialog_scale_in</item>
+        <item name="android:windowExitAnimation">@anim/base_pickerview_dialog_scale_out</item>
+    </style>
+    <style name="fq_product_add_item_bg_style">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">@null</item>
+        <item name="android:background">@color/fq_colorWhite</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="fq_product_add_item_text_style">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/fq_text_black</item>
+        <item name="android:textColorHint">@color/fq_text_gray</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="fq_setting_item_bg_style">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/fq_list_view_item_selector</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="fq_setting_item_text_bg_style" parent="@style/fq_setting_item_bg_style">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/fq_colorTextTitlePrimary</item>
+        <item name="android:textColorHint">@color/fq_text_gray</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="fq_ucrop_ImageViewWidgetIcon">
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="fq_ucrop_TextViewCropAspectRatio">
+        <item name="android:textColor">@color/base_ucrop_scale_text_view_selector</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/fq_base_ucrop_height_crop_aspect_ratio_text</item>
+    </style>
+    <style name="fq_ucrop_TextViewWidgetText">
+        <item name="android:textSize">@dimen/fq_base_ucrop_text_size_widget_text</item>
+        <item name="android:textColor">@color/fq_base_ucrop_color_widget_text</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/fq_base_ucrop_margit_top_widget_text</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="fq_ucrop_WrapperIconState">
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="fq_ucrop_WrapperRotateButton">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">@dimen/fq_base_ucrop_size_wrapper_rotate_button</item>
+        <item name="android:layout_height">@dimen/fq_base_ucrop_size_wrapper_rotate_button</item>
+    </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style name="titleBar_style">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="bgatitlebar_isTitleTextBold">false</item>
+        <item name="bgatitlebar_leftAndRightTextColor">@color/fq_colorTextTitlePrimary</item>
+        <item name="bgatitlebar_leftAndRightTextSize">15sp</item>
+        <item name="bgatitlebar_titleTextColor">@color/fq_colorTextTitlePrimary</item>
+        <item name="bgatitlebar_titleTextSize">@dimen/text_size_medium</item>
+    </style>
+
+    <style name="ImageTextDialog" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:backgroundDimAmount">0.8</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@style/ImageDialogAnimation</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+    <style name="ImageDialogAnimation" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/image_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/image_dialog_exit</item>
+    </style>
+
+
+</resources>

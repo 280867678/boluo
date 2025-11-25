@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.seven.movie.commonres.widget.SquareCardView android:orientation="vertical" android:id="@id/ll_live" android:layout_width="fill_parent" android:layout_height="fill_parent" app:cardCornerRadius="3.0dip" app:cardElevation="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/iv_item_live" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+        <RelativeLayout android:id="@id/ll_poster_info_container" android:background="@drawable/poster_sharp_bottom" android:layout_width="fill_parent" android:layout_height="@dimen/dp50" android:layout_alignParentBottom="true">
+            <TextView android:textAppearance="@style/text_white_11_regular" android:id="@id/tv_item_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp6" android:layout_marginRight="@dimen/dp6" android:layout_marginBottom="@dimen/dp_4" android:drawableLeft="@drawable/circle_red_point" android:drawablePadding="5.0dip" android:layout_alignParentBottom="true" android:layout_toStartOf="@id/tv_count_num" />
+            <TextView android:textAppearance="@style/text_white_11_regular" android:id="@id/tv_count_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp6" android:layout_marginRight="@dimen/dp6" android:layout_marginBottom="@dimen/dp_4" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+            <TextView android:textAppearance="@style/text_white_12_regular" android:id="@id/tv_item_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp6" android:layout_marginRight="@dimen/dp6" android:layout_marginBottom="2.0dip" android:layout_above="@id/tv_item_name" android:layout_alignParentStart="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.seven.movie.commonres.widget.SquareCardView>

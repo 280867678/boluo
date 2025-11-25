@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/rl_bg" android:background="@mipmap/pop_vip_bg_long" android:layout_width="@dimen/public_height_280dp" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_title" android:id="@id/tv_equity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="150.0dip" android:text="永久享有所有葫芦娃VIP权益" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:id="@id/tv_title1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="8.0dip" android:text="◆ 无限观影次数" android:layout_below="@id/tv_equity" />
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:id="@id/tv_title2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="8.0dip" android:text="◆ 超清画质随意切换" android:layout_below="@id/tv_title1" />
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:id="@id/tv_title3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="8.0dip" android:text="◆ 缓存离线任意看" android:layout_below="@id/tv_title2" />
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:id="@id/tv_title4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="74.0dip" android:layout_marginTop="8.0dip" android:text="◆ 倍速播放" android:layout_below="@id/tv_title3" />
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_title" android:id="@id/tv_equity_five_level" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="35.0dip" android:layout_marginTop="13.0dip" android:layout_marginRight="35.0dip" android:text="@string/equity_five_levels" android:layout_below="@id/tv_title4" android:layout_centerHorizontal="true" android:lineSpacingExtra="4.0dip" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

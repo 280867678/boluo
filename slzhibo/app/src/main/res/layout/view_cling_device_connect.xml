@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_device_connect_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="220.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip">
+        <TextView android:textAppearance="@style/text_33_16_bold" android:id="@id/tvDeviceConnectTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请选择投屏设备" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivDeviceConnectScan" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/tv_refresh" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/lavDeviceConnectScan" android:visibility="gone" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:lottie_fileName="img_small_loading.json" app:lottie_imageAssetsFolder="images/" app:lottie_loop="true" />
+    </RelativeLayout>
+    <View android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/llDeviceConnectWifiContainer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip">
+            <ImageView android:id="@id/ivDeviceConnectWifi" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@mipmap/tv_prompt_wifi" />
+            <TextView android:textAppearance="@style/text_33_14_regular" android:gravity="center" android:id="@id/tvDeviceConnectWifiOpera" android:layout_width="230.0dip" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="打开智能电视或盒子，确认电视/盒子于手机连接着同一WIFI" />
+            <TextView android:textAppearance="@style/text_99_14_regular" android:gravity="center" android:id="@id/tvDeviceConnectWifiStatus" android:layout_width="230.0dip" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="请前往手机设置，链接可用的WIFI并确保手机于电视/盒子链接同一WIFI" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rvDeviceConnect" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</LinearLayout>

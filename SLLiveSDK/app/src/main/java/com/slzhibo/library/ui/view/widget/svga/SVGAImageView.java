@@ -1,0 +1,451 @@
+package com.slzhibo.library.ui.view.widget.svga;
+
+import android.animation.Animator;
+import android.animation.ValueAnimator;
+import android.annotation.SuppressLint;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.graphics.drawable.Drawable;
+import android.os.Build;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.animation.LinearInterpolator;
+import android.widget.ImageView;
+
+import com.slzhibo.library.ui.view.widget.svga.utils.SVGARange;
+import com.slzhibo.library.ui.view.widget.svga.utils.log.LogUtils;
+import java.lang.ref.WeakReference;
+import java.lang.reflect.Field;
+import java.net.URL;
+import java.util.Map;
+import kotlin.TypeCastException;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.text.StringsKt__StringsJVMKt;
+
+/* compiled from: SVGAImageView.kt */
+public class SVGAImageView extends ImageView {
+    private final String TAG;
+    private SVGACallback callback;
+    private boolean clearsAfterDetached;
+    private boolean clearsAfterStop;
+    private FillMode fillMode;
+    private boolean isAnimating;
+    private int loops;
+    private ValueAnimator mAnimator;
+    private final AnimatorListener mAnimatorListener;
+    private final AnimatorUpdateListener mAnimatorUpdateListener;
+    private boolean mAntiAlias;
+    private boolean mAutoPlay;
+    private int mEndFrame;
+    private SVGAClickAreaListener mItemClickAreaListener;
+    private int mStartFrame;
+
+    /* compiled from: SVGAImageView.kt */
+    public enum FillMode {
+        Backward,
+        Forward
+    }
+
+    public SVGAImageView(Context context) {
+        this(context, null, 0, 6, null);
+    }
+
+    public SVGAImageView(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0, 4, null);
+    }
+
+    /* JADX INFO: this call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ SVGAImageView(Context context, AttributeSet attributeSet, int i, int i2, DefaultConstructorMarker defaultConstructorMarker) {
+        this(context, (i2 & 2) != 0 ? null : attributeSet, (i2 & 4) != 0 ? 0 : i);
+    }
+
+    /* JADX INFO: super call moved to the top of the method (can break code semantics) */
+    public SVGAImageView(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        Intrinsics.checkParameterIsNotNull(context, "context");
+        this.TAG = "SVGAImageView";
+        this.clearsAfterStop = true;
+        this.clearsAfterDetached = true;
+        this.fillMode = FillMode.Forward;
+        this.mAntiAlias = true;
+        this.mAutoPlay = true;
+        this.mAnimatorListener = new AnimatorListener(this);
+        this.mAnimatorUpdateListener = new AnimatorUpdateListener(this);
+        if (Build.VERSION.SDK_INT < 18) {
+            setLayerType(1, null);
+        }
+        if (attributeSet != null) {
+            loadAttrs(attributeSet);
+        }
+    }
+
+    public final boolean isAnimating() {
+        return this.isAnimating;
+    }
+
+    public final int getLoops() {
+        return this.loops;
+    }
+
+    public final void setLoops(int i) {
+        this.loops = i;
+    }
+
+    public final boolean getClearsAfterStop() {
+        return this.clearsAfterStop;
+    }
+
+    public final void setClearsAfterStop(boolean z) {
+        this.clearsAfterStop = z;
+    }
+
+    public final boolean getClearsAfterDetached() {
+        return this.clearsAfterDetached;
+    }
+
+    public final void setClearsAfterDetached(boolean z) {
+        this.clearsAfterDetached = z;
+    }
+
+    public final FillMode getFillMode() {
+        return this.fillMode;
+    }
+
+    public final void setFillMode(FillMode fillMode2) {
+        Intrinsics.checkParameterIsNotNull(fillMode2, "<set-?>");
+        this.fillMode = fillMode2;
+    }
+
+    public final SVGACallback getCallback() {
+        return this.callback;
+    }
+
+    public final void setCallback(SVGACallback sVGACallback) {
+        this.callback = sVGACallback;
+    }
+
+    private final void loadAttrs(AttributeSet attributeSet) {
+        Context context = getContext();
+        Intrinsics.checkExpressionValueIsNotNull(context, "context");
+        TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, R￥styleable.fq_base_SVGAImageView, 0, 0);
+        this.loops = obtainStyledAttributes.getInt(R￥styleable.fq_base_SVGAImageView_fq_base_loopCount, 0);
+        this.clearsAfterStop = obtainStyledAttributes.getBoolean(R￥styleable.fq_base_SVGAImageView_fq_base_clearsAfterStop, true);
+        this.mAntiAlias = obtainStyledAttributes.getBoolean(R￥styleable.fq_base_SVGAImageView_fq_base_antiAlias, true);
+        this.mAutoPlay = obtainStyledAttributes.getBoolean(R￥styleable.fq_base_SVGAImageView_fq_base_autoPlay, true);
+        String string = obtainStyledAttributes.getString(R￥styleable.fq_base_SVGAImageView_fq_base_fillMode);
+        if (string != null) {
+            if (Intrinsics.areEqual(string, "0")) {
+                this.fillMode = FillMode.Backward;
+            } else if (Intrinsics.areEqual(string, "1")) {
+                this.fillMode = FillMode.Forward;
+            }
+        }
+        String string2 = obtainStyledAttributes.getString(R￥styleable.fq_base_SVGAImageView_fq_base_source);
+        if (string2 != null) {
+            parserSource(string2);
+        }
+        obtainStyledAttributes.recycle();
+    }
+
+    private final void parserSource(String str) {
+        WeakReference<SVGAImageView> weakReference = new WeakReference<>(this);
+        SVGAParser sVGAParser = new SVGAParser(getContext());
+        if ((StringsKt__StringsJVMKt.startsWith$default(str, "http://", false, 2, null)) || (StringsKt__StringsJVMKt.startsWith$default(str, "https://", false, 2, null))) {
+            sVGAParser.decodeFromURL(new URL(str), createParseCompletion(weakReference));
+        } else {
+            sVGAParser.decodeFromAssets(str, createParseCompletion(weakReference));
+        }
+    }
+
+    private final SVGAParser.ParseCompletion createParseCompletion(WeakReference<SVGAImageView> weakReference) {
+        return new SVGAImageView$createParseCompletion$1(weakReference);
+    }
+
+    /* access modifiers changed from: private */
+    public final void startAnimation(SVGAVideoEntity sVGAVideoEntity) {
+        post(new SVGAImageView$startAnimation$1(this, sVGAVideoEntity));
+    }
+
+    public final void startAnimation() {
+        startAnimation(null, false);
+    }
+
+    public final void startAnimation(SVGARange sVGARange, boolean z) {
+        stopAnimation(false);
+        play(sVGARange, z);
+    }
+
+    private final void play(SVGARange sVGARange, boolean z) {
+        LogUtils.INSTANCE.info(this.TAG, "================ start animation ================");
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable != null) {
+            setupDrawable();
+            if (sVGARange == null) {
+                this.mStartFrame = Math.max(0, 0);
+                SVGAVideoEntity videoItem = sVGADrawable.getVideoItem();
+                int frames = videoItem.getFrames() - 1;
+                if (sVGARange != null) {
+                    sVGARange.getLocation();
+                    throw null;
+                } else if (sVGARange == null) {
+                    this.mEndFrame = Math.min(frames, (Integer.MAX_VALUE + 0) - 1);
+                    ValueAnimator ofInt = ValueAnimator.ofInt(this.mStartFrame, this.mEndFrame);
+                    Intrinsics.checkExpressionValueIsNotNull(ofInt, "animator");
+                    ofInt.setInterpolator(new LinearInterpolator());
+                    ofInt.setDuration((long) (((double) (((this.mEndFrame - this.mStartFrame) + 1) * (1000 / videoItem.getFPS()))) / generateScale()));
+                    int i = this.loops;
+                    ofInt.setRepeatCount(i <= 0 ? 99999 : i - 1);
+                    ofInt.addUpdateListener(this.mAnimatorUpdateListener);
+                    ofInt.addListener(this.mAnimatorListener);
+                    if (z) {
+                        ofInt.reverse();
+                    } else {
+                        ofInt.start();
+                    }
+                    this.mAnimator = ofInt;
+                } else {
+                    sVGARange.getLength();
+                    throw null;
+                }
+            } else {
+                sVGARange.getLocation();
+                throw null;
+            }
+        }
+    }
+
+    private final void setupDrawable() {
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable != null) {
+            sVGADrawable.setCleared$SLLiveLibrary_release(false);
+            ImageView.ScaleType scaleType = getScaleType();
+            Intrinsics.checkExpressionValueIsNotNull(scaleType, "scaleType");
+            sVGADrawable.setScaleType(scaleType);
+        }
+    }
+
+    /* access modifiers changed from: private */
+    public final SVGADrawable getSVGADrawable() {
+        Drawable drawable = getDrawable();
+        if (!(drawable instanceof SVGADrawable)) {
+            drawable = null;
+        }
+        return (SVGADrawable) drawable;
+    }
+
+    private final double generateScale() {
+        Field declaredField;
+        try {
+            Class<?> cls = Class.forName("android.animation.ValueAnimator");
+            if (cls == null || (declaredField = cls.getDeclaredField("sDurationScale")) == null) {
+                return 1.0d;
+            }
+            declaredField.setAccessible(true);
+            double d = (double) declaredField.getFloat(cls);
+            if (d == 0.0d) {
+                try {
+                    declaredField.setFloat(cls, 1.0f);
+                    LogUtils.INSTANCE.info(this.TAG, "The animation duration scale has been reset to 1.0x, because you closed it on developer options.");
+                    return 1.0d;
+                } catch (Exception unused) {
+                }
+            }
+            return d;
+        } catch (Exception unused2) {
+            return 1.0d;
+        }
+    }
+
+    /* access modifiers changed from: private */
+    /* access modifiers changed from: public */
+    private final void onAnimatorUpdate(ValueAnimator valueAnimator) {
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable != null) {
+            Object animatedValue = valueAnimator != null ? valueAnimator.getAnimatedValue() : null;
+            if (animatedValue != null) {
+                sVGADrawable.setCurrentFrame$SLLiveLibrary_release(((Integer) animatedValue).intValue());
+                double currentFrame = ((double) (sVGADrawable.getCurrentFrame() + 1)) / ((double) sVGADrawable.getVideoItem().getFrames());
+                SVGACallback sVGACallback = this.callback;
+                if (sVGACallback != null) {
+                    sVGACallback.onStep(sVGADrawable.getCurrentFrame(), currentFrame);
+                    return;
+                }
+                return;
+            }
+            throw new TypeCastException("null cannot be cast to non-null type kotlin.Int");
+        }
+    }
+
+    /* access modifiers changed from: private */
+    /* access modifiers changed from: public */
+    private final void onAnimationEnd(Animator animator) {
+        this.isAnimating = false;
+        stopAnimation();
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (!this.clearsAfterStop && sVGADrawable != null) {
+            FillMode fillMode2 = this.fillMode;
+            if (fillMode2 == FillMode.Backward) {
+                sVGADrawable.setCurrentFrame$SLLiveLibrary_release(this.mStartFrame);
+            } else if (fillMode2 == FillMode.Forward) {
+                sVGADrawable.setCurrentFrame$SLLiveLibrary_release(this.mEndFrame);
+            }
+        }
+        if (this.clearsAfterStop) {
+            if (animator == null) {
+                throw new TypeCastException("null cannot be cast to non-null type android.animation.ValueAnimator");
+            } else if (((ValueAnimator) animator).getRepeatCount() <= 0) {
+                clear();
+            }
+        }
+        SVGACallback sVGACallback = this.callback;
+        if (sVGACallback != null) {
+            sVGACallback.onFinished();
+        }
+    }
+
+    public final void clear() {
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable != null) {
+            sVGADrawable.setCleared$SLLiveLibrary_release(true);
+        }
+        SVGADrawable sVGADrawable2 = getSVGADrawable();
+        if (sVGADrawable2 != null) {
+            sVGADrawable2.clear();
+        }
+        setImageDrawable(null);
+    }
+
+    public final void stopAnimation() {
+        stopAnimation(this.clearsAfterStop);
+    }
+
+    public final void stopAnimation(boolean z) {
+        ValueAnimator valueAnimator = this.mAnimator;
+        if (valueAnimator != null) {
+            valueAnimator.cancel();
+        }
+        ValueAnimator valueAnimator2 = this.mAnimator;
+        if (valueAnimator2 != null) {
+            valueAnimator2.removeAllListeners();
+        }
+        ValueAnimator valueAnimator3 = this.mAnimator;
+        if (valueAnimator3 != null) {
+            valueAnimator3.removeAllUpdateListeners();
+        }
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable != null) {
+            sVGADrawable.setCleared$SLLiveLibrary_release(z);
+        }
+    }
+
+    public final void setVideoItem(SVGAVideoEntity sVGAVideoEntity) {
+        setVideoItem(sVGAVideoEntity, new SVGADynamicEntity());
+    }
+
+    public final void setVideoItem(SVGAVideoEntity sVGAVideoEntity, SVGADynamicEntity sVGADynamicEntity) {
+        if (sVGAVideoEntity == null) {
+            setImageDrawable(null);
+            return;
+        }
+        if (sVGADynamicEntity == null) {
+            sVGADynamicEntity = new SVGADynamicEntity();
+        }
+        SVGADrawable sVGADrawable = new SVGADrawable(sVGAVideoEntity, sVGADynamicEntity);
+        sVGADrawable.setCleared$SLLiveLibrary_release(this.clearsAfterStop);
+        setImageDrawable(sVGADrawable);
+    }
+
+    public final void setOnAnimKeyClickListener(SVGAClickAreaListener sVGAClickAreaListener) {
+        Intrinsics.checkParameterIsNotNull(sVGAClickAreaListener, "clickListener");
+        this.mItemClickAreaListener = sVGAClickAreaListener;
+    }
+
+    @SuppressLint({"ClickableViewAccessibility"})
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        SVGAClickAreaListener sVGAClickAreaListener;
+        if (motionEvent == null || motionEvent.getAction() != 0) {
+            return super.onTouchEvent(motionEvent);
+        }
+        SVGADrawable sVGADrawable = getSVGADrawable();
+        if (sVGADrawable == null) {
+            return false;
+        }
+        for (Map.Entry<String, int[]> entry : sVGADrawable.getDynamicItem().getMClickMap$SLLiveLibrary_release().entrySet()) {
+            String key = entry.getKey();
+            int[] value = entry.getValue();
+            if (motionEvent.getX() >= ((float) value[0]) && motionEvent.getX() <= ((float) value[2]) && motionEvent.getY() >= ((float) value[1]) && motionEvent.getY() <= ((float) value[3]) && (sVGAClickAreaListener = this.mItemClickAreaListener) != null) {
+                sVGAClickAreaListener.onClick(key);
+                return true;
+            }
+        }
+        return super.onTouchEvent(motionEvent);
+    }
+
+    /* access modifiers changed from: protected */
+    public void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        stopAnimation(true);
+        if (this.clearsAfterDetached) {
+            clear();
+        }
+    }
+
+    /* access modifiers changed from: private */
+    /* compiled from: SVGAImageView.kt */
+    public static final class AnimatorListener implements Animator.AnimatorListener {
+        private final WeakReference<SVGAImageView> weakReference;
+
+        public AnimatorListener(SVGAImageView sVGAImageView) {
+            Intrinsics.checkParameterIsNotNull(sVGAImageView, "view");
+            this.weakReference = new WeakReference<>(sVGAImageView);
+        }
+
+        public void onAnimationRepeat(Animator animator) {
+            SVGACallback callback;
+            SVGAImageView sVGAImageView = this.weakReference.get();
+            if (sVGAImageView != null && (callback = sVGAImageView.getCallback()) != null) {
+                callback.onRepeat();
+            }
+        }
+
+        public void onAnimationEnd(Animator animator) {
+            SVGAImageView sVGAImageView = this.weakReference.get();
+            if (sVGAImageView != null) {
+                sVGAImageView.onAnimationEnd(animator);
+            }
+        }
+
+        public void onAnimationCancel(Animator animator) {
+            SVGAImageView sVGAImageView = this.weakReference.get();
+            if (sVGAImageView != null) {
+                sVGAImageView.isAnimating = false;
+            }
+        }
+
+        public void onAnimationStart(Animator animator) {
+            SVGAImageView sVGAImageView = this.weakReference.get();
+            if (sVGAImageView != null) {
+                sVGAImageView.isAnimating = true;
+            }
+        }
+    }
+
+    /* access modifiers changed from: private */
+    /* compiled from: SVGAImageView.kt */
+    public static final class AnimatorUpdateListener implements ValueAnimator.AnimatorUpdateListener {
+        private final WeakReference<SVGAImageView> weakReference;
+
+        public AnimatorUpdateListener(SVGAImageView sVGAImageView) {
+            Intrinsics.checkParameterIsNotNull(sVGAImageView, "view");
+            this.weakReference = new WeakReference<>(sVGAImageView);
+        }
+
+        public void onAnimationUpdate(ValueAnimator valueAnimator) {
+            SVGAImageView sVGAImageView = this.weakReference.get();
+            if (sVGAImageView != null) {
+                sVGAImageView.onAnimatorUpdate(valueAnimator);
+            }
+        }
+    }
+}

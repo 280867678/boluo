@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/fl_bg" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ll_bottom_view">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/abl_actress" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Design.AppBarLayout">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/main.collapsing" android:layout_width="fill_parent" android:layout_height="wrap_content" app:contentScrim="@color/white" app:layout_scrollFlags="exitUntilCollapsed|scroll|snap">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/img" android:layout_width="fill_parent" android:layout_height="152.0dip" android:src="@mipmap/iv_user_topbg_down" android:scaleType="centerCrop" android:contentDescription="@string/app_name" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="-54.0dip">
+                        <FrameLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_head" android:background="@drawable/head_grey_bg_border" android:layout_width="80.0dip" android:layout_height="80.0dip" android:layout_marginTop="12.0dip" app:civ_border_color="@color/white" app:civ_border_width="4.0dip" />
+                                <ImageView android:layout_gravity="center|top" android:id="@id/iv_vip" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="28.0dip" android:src="@mipmap/common_tag_svip" />
+                                <ImageView android:layout_gravity="bottom|center|right" android:id="@id/iv_sign" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="4.0dip" android:src="@mipmap/common_tag_official" />
+                            </FrameLayout>
+                            <com.airbnb.lottie.LottieAnimationView android:layout_gravity="right" android:id="@id/lv_animaiton" android:visibility="gone" android:layout_width="66.0dip" android:layout_height="20.0dip" android:layout_marginTop="26.0dip" android:layout_marginRight="16.0dip" app:lottie_autoPlay="true" app:lottie_loop="true" />
+                        </FrameLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                            <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="九亿大妈的梦" android:singleLine="true" android:drawableRight="@mipmap/commu_info_male" android:drawablePadding="2.0dip" android:layout_centerVertical="true" />
+                            <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_10_regular" android:layout_gravity="center" android:id="@id/tv_editor" android:paddingLeft="2.0dip" android:paddingTop="1.0dip" android:paddingRight="2.0dip" android:paddingBottom="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="官方小编" app:rv_cornerRadius="2.0dip" style="@style/gradient_commu_user_type_2" />
+                        </LinearLayout>
+                        <TextView android:textAppearance="@style/text_99_11_regular" android:layout_gravity="center" android:id="@id/tv_invitation" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+                        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_up_info" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="12.0dip">
+                            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_weight="1.0">
+                                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_rate_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                                <TextView android:textSize="14.0dip" android:textColor="@color/text_66" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="获赞" />
+                            </LinearLayout>
+                            <View android:layout_gravity="center" android:background="@color/color_e5e5e5" android:layout_width="1.0dip" android:layout_height="16.0dip" />
+                            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_weight="1.0">
+                                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_notice_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                                <TextView android:textSize="14.0dip" android:textColor="@color/text_66" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="关注" />
+                            </LinearLayout>
+                            <View android:layout_gravity="center" android:background="@color/color_e5e5e5" android:layout_width="1.0dip" android:layout_height="16.0dip" />
+                            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_weight="1.0">
+                                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                                <TextView android:textSize="14.0dip" android:textColor="@color/text_66" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="粉丝" />
+                            </LinearLayout>
+                            <View android:layout_gravity="center" android:id="@id/v_verify_line" android:background="@color/color_e5e5e5" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="16.0dip" />
+                            <LinearLayout android:orientation="vertical" android:id="@id/ll_verify" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_weight="1.0">
+                                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="0.5dip" android:src="@mipmap/up_verify" android:scaleType="fitXY" />
+                                <FrameLayout android:layout_gravity="center" android:id="@id/cv_verify" android:layout_width="56.0dip" android:layout_height="28.0dip">
+                                    <com.google.android.material.imageview.ShapeableImageView android:id="@id/iv_verify" android:layout_width="56.0dip" android:layout_height="28.0dip" android:src="@drawable/iv_my_grey_bg" android:scaleType="centerCrop" app:shapeAppearance="@style/round_and_imagestyle" />
+                                    <FrameLayout android:layout_gravity="center" android:background="@drawable/fl_up_avtar_bg" android:layout_width="56.0dip" android:layout_height="28.0dip">
+                                        <ImageView android:layout_gravity="center" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/player_ic_play" />
+                                    </FrameLayout>
+                                </FrameLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:textAppearance="@style/text_33_13_regular" android:ellipsize="end" android:id="@id/tv_signature" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:maxLines="2" android:lineSpacingExtra="4.0dip" />
+                </LinearLayout>
+                <androidx.appcompat.widget.Toolbar android:id="@id/toolbar_title" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="68.0dip" app:contentInsetStart="0.0dip" app:layout_collapseMode="pin" app:layout_scrollFlags="enterAlwaysCollapsed|scroll" app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+                    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_title" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="68.0dip" app:sb_title=" " />
+                </androidx.appcompat.widget.Toolbar>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/rl_actress" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/sm_actress" android:layout_width="fill_parent" android:layout_height="40.0dip" style="@style/upinfo_tab_style_2" />
+                <View android:background="@color/color_bg" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.viewpager.widget.ViewPager android:id="@id/vp_actress" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_bottom_view" android:background="@color/public_white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentBottom="true">
+        <include layout="@layout/include_line_nopadding" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_attention" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关注" android:layout_weight="1.0" />
+            <View android:layout_gravity="center" android:background="@color/color_e5e5e5" android:layout_width="1.0dip" android:layout_height="16.0dip" />
+            <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_chat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="私信" android:layout_weight="1.0" />
+            <View android:layout_gravity="center" android:background="@color/color_e5e5e5" android:layout_width="1.0dip" android:layout_height="16.0dip" />
+            <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/rl_reward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打赏" android:drawableLeft="@mipmap/commu_info_reward" android:drawablePadding="4.0dip" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

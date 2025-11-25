@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_d6a66e" android:ellipsize="end" android:gravity="center" android:id="@id/tv_grade" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_grade" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_vip_grade" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_vip_grade" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_income" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_cumulative_video_income" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_rate" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_share_ratio" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View style="@style/gray_line" />
+</LinearLayout>

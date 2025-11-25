@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="43.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:layout_height="fill_parent" android:text="说明" android:layout_weight="2.0" style="@style/purchase_grey_style" />
+        <TextView android:layout_height="fill_parent" android:text="月卡" android:layout_weight="2.0" style="@style/purchase_grey_style" />
+        <TextView android:layout_height="fill_parent" android:text="半年卡" android:layout_weight="2.0" style="@style/purchase_grey_style" />
+        <TextView android:layout_height="fill_parent" android:text="年卡" android:layout_weight="2.0" style="@style/purchase_grey_style" />
+        <TextView android:layout_height="fill_parent" android:text="成为代理" android:layout_weight="3.0" style="@style/purchase_theme_style" />
+    </LinearLayout>
+    <include layout="@layout/include_line" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rw_list" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+</LinearLayout>

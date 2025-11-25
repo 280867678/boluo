@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="60dp" android:paddingBottom="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:textSize="14sp" android:textColor="#979797" android:id="@+id/tv_empty_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_yy_link_empty_tips" android:drawableTop="@drawable/fq_ic_yy_link_list_default" android:drawablePadding="5dp"/>
+    <TextView android:textSize="12sp" android:textColor="#c0c0c0" android:id="@+id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/fq_yy_link_empty_tips_2"/>
+</LinearLayout>

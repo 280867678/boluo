@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/blmv.iml" filepath="$PROJECT_DIR$/.idea/modules/blmv.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/blmv.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/blmv.app.iml" />
+    </modules>
+  </component>
+</project>

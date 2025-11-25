@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@drawable/fq_shape_dialog_top_corner_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:layout_gravity="center" android:id="@+id/fl_content_view" android:layout_width="match_parent" android:layout_height="340dp">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/ll_apply_list_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:paddingLeft="13dp" android:paddingTop="16dp" android:paddingRight="13dp" android:paddingBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_link_apply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_yy_link_apply" android:layout_centerVertical="true"/>
+                <TextView android:textSize="14sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_apply_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@+id/tv_link_apply" android:layout_centerVertical="true" android:layout_marginStart="5dp"/>
+            </RelativeLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_apply" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:overScrollMode="never"/>
+            <TextView android:textSize="14sp" android:textColor="@color/fq_text_white_color" android:id="@+id/tv_apply_link" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="30dp" android:paddingTop="10dp" android:paddingRight="30dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:text="@string/fq_yy_apply_link"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/ll_link_detail" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@+id/iv_user_avatar" android:layout_width="82dp" android:layout_height="82dp"/>
+            <TextView android:textSize="14sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_link_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"/>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/ll_link_call_bg" android:background="@drawable/fq_btn_round_red_selector" android:layout_width="180dp" android:layout_height="36dp" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@+id/iv_link_call" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/fq_ic_yy_link_call" android:layout_marginEnd="18dp"/>
+                    <TextView android:textSize="14sp" android:textColor="@color/fq_text_white_color" android:id="@+id/tv_link_time" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <FrameLayout android:id="@+id/fl_mute_bg" android:background="@drawable/fq_yy_shape_mic_bg" android:layout_width="36dp" android:layout_height="36dp" android:layout_toRightOf="@+id/ll_link_call_bg" android:layout_marginStart="16dp">
+                    <ImageView android:layout_gravity="center" android:id="@+id/iv_mic_icon" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/fq_ic_yy_link_mute_cancel"/>
+                </FrameLayout>
+            </RelativeLayout>
+            <TextView android:textSize="12sp" android:textColor="#979797" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:layout_marginBottom="30dp" android:text="@string/fq_yy_wear_headphones_link_tips"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

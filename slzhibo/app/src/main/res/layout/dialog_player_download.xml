@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dl_jump_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/public_font_17dp" android:textStyle="bold" android:textColor="@color/text_title" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="50.0dip" android:layout_marginBottom="12.0dip" android:text="@string/dialog_download" android:singleLine="true" />
+    <TextView android:id="@id/tv_down_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/public_pad_bottom_20dp" android:text="当前剩余缓存次数：0/0" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_resolution" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="350.0dip" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="20.0dip">
+        <TextView android:textSize="@dimen/public_font_17dp" android:textColor="@color/theme" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/btn_jump_nomal" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="8.0dip" android:text="@string/cancel" android:layout_weight="1.0" />
+        <TextView android:id="@id/tv_confirm" android:layout_width="0.0dip" android:text="@string/dialog_download_btn" android:layout_weight="1.0" style="@style/btn_dl" />
+    </LinearLayout>
+</LinearLayout>

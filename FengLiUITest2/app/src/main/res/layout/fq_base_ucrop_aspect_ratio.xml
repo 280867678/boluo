@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout style="@style/fq_ucrop_WrapperIconState">
+    <com.slzhibo.library.utils.ucrop.view.widget.AspectRatioTextView style="@style/fq_ucrop_TextViewCropAspectRatio" />
+</FrameLayout>

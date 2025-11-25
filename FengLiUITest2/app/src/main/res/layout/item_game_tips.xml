@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:background="@color/color_ffe38f" android:paddingTop="@dimen/dimen_6dp" android:paddingBottom="@dimen/dimen_6dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_50dp" android:paddingEnd="@dimen/dimen_15dp">
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_6b000c" android:ellipsize="marquee" android:id="@id/tv_tips" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+    </LinearLayout>
+    <ImageView android:layout_width="37.0dip" android:layout_height="@dimen/dimen_30dp" android:layout_marginBottom="@dimen/dimen_4dp" android:src="@mipmap/ic_game_tips" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_5dp" />
+</FrameLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_title_top_bg" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_search_bg" android:background="@color/fq_colorWhite" android:paddingLeft="12.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_title_top_bg">
+        <EditText android:textSize="12.0dip" android:textColor="@color/fq_colorEditTextPrimary" android:textColorHint="@color/fq_colorEditTextPrimaryHint" android:gravity="center_vertical" android:id="@id/et_search" android:background="@drawable/fq_shape_search_bg" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="0.0dip" android:layout_height="36.0dip" android:hint="@string/fq_hit_home_search" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" android:drawableLeft="@drawable/fq_ic_home_search_gray" android:drawablePadding="10.0dip" android:layout_weight="1.0" android:imeOptions="actionSearch" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorPrimary" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_btn_cancel" />
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/fl_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/rl_search_bg">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_view_pager" android:background="@color/fq_colorWhite" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.slzhibo.library.ui.view.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="6.0dip" android:overScrollMode="never" />
+            <View android:background="@color/fq_view_divider_color" android:layout_width="fill_parent" android:layout_height="@dimen/fq_divider_height" />
+            <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:overScrollMode="never" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:background="@color/fq_colorWhite" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/fl_keyword_bg" android:background="#f2f5f5f7" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/rl_search_bg">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_keyword" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    </FrameLayout>
+</RelativeLayout>

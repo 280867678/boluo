@@ -1,0 +1,65 @@
+package com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.header;
+
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.DashPathEffect;
+import android.graphics.Paint;
+import android.support.annotation.NonNull;
+import androidx.constraintlayout.solver.widgets.analyzer.BasicMeasure;
+import android.util.AttributeSet;
+import android.view.View;
+import android.widget.TextView;
+import com.slzhibo.library.R$string;
+import com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.api.RefreshHeader;
+import com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.api.RefreshKernel;
+import com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.api.RefreshLayout;
+import com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.internal.InternalAbstract;
+import com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.util.SmartUtil;
+
+/* loaded from: classes3.dex */
+public class FalsifyHeader extends InternalAbstract implements RefreshHeader {
+    protected RefreshKernel mRefreshKernel;
+
+    public FalsifyHeader(Context context) {
+        this(context, null);
+    }
+
+    public FalsifyHeader(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet, 0);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    protected void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+        if (isInEditMode()) {
+            int dp2px = SmartUtil.dp2px(5.0f);
+            Context context = getContext();
+            Paint paint = new Paint();
+            paint.setStyle(Paint.Style.STROKE);
+            paint.setColor(-858993460);
+            paint.setStrokeWidth(SmartUtil.dp2px(1.0f));
+            float f = dp2px;
+            paint.setPathEffect(new DashPathEffect(new float[]{f, f, f, f}, 1.0f));
+            canvas.drawRect(f, f, getWidth() - dp2px, getBottom() - dp2px, paint);
+            TextView textView = new TextView(context);
+            textView.setText(context.getString(R$string.fq_srl_component_falsify, getClass().getSimpleName(), Float.valueOf(SmartUtil.px2dp(getHeight()))));
+            textView.setTextColor(-858993460);
+            textView.setGravity(17);
+            textView.measure(View.MeasureSpec.makeMeasureSpec(getWidth(), BasicMeasure.EXACTLY), View.MeasureSpec.makeMeasureSpec(getHeight(), BasicMeasure.EXACTLY));
+            textView.layout(0, 0, getWidth(), getHeight());
+            textView.draw(canvas);
+        }
+    }
+
+    @Override // com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.internal.InternalAbstract, com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.api.RefreshInternal
+    public void onInitialized(@NonNull RefreshKernel refreshKernel, int i, int i2) {
+        this.mRefreshKernel = refreshKernel;
+    }
+
+    @Override // com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.internal.InternalAbstract, com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.api.RefreshInternal
+    public void onReleased(@NonNull RefreshLayout refreshLayout, int i, int i2) {
+        if (this.mRefreshKernel != null) {
+            refreshLayout.closeHeaderOrFooter();
+        }
+    }
+}

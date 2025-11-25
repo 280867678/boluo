@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_10dp" android:layout_marginStart="@dimen/dimen_10dp" android:layout_marginEnd="@dimen/dimen_10dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:layout_width="@dimen/dimen_105dp" android:layout_height="@dimen/dimen_140dp" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_6dp" android:paddingEnd="0.0dip" />
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="2" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_20dp" android:layout_height="@dimen/dimen_20dp" android:scaleType="centerCrop" app:riv_oval="true" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_3dp" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp">
+            <ImageView android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_gray_heart" android:scaleType="fitCenter" />
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_3dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

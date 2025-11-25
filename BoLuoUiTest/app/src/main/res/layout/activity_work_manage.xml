@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_title" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/img_back" android:background="?selectableItemBackground" android:padding="@dimen/dimen_14dp" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dimen_44dp" android:layout_height="fill_parent" android:src="@mipmap/ic_back_black" android:scaleType="fitCenter" android:onClick="backClick" />
+            <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="center" android:id="@id/indicator" android:layout_width="@dimen/dimen_150dp" android:layout_height="fill_parent" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="end|center" android:orientation="horizontal" android:background="@drawable/bg_rectangle_color_fcd935_radius_left_20_selector" android:paddingTop="@dimen/dimen_6dp" android:paddingBottom="@dimen/dimen_6dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:onClick="subTitleClick" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_10dp">
+                <ImageView android:layout_width="@dimen/dimen_15dp" android:layout_height="wrap_content" android:src="@mipmap/ic_upload_manage" android:scaleType="fitCenter" />
+                <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_1a" android:gravity="center" android:id="@id/tv_sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_3dp" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:id="@id/line" style="@style/gray_line" />
+    </LinearLayout>
+    <com.blmvl.blvl.view.MyViewPager
+        android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

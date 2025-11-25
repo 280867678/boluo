@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#55deb887" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/titleLayoutId" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <ImageView android:id="@id/backId" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:src="@drawable/ic_keyboard_arrow_left_white_36dp" />
+        <TextView android:textColor="#ffffffff" android:gravity="center|left" android:paddingLeft="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="COS-SDK-LOG" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="2.0dip" android:layout_below="@id/titleLayoutId">
+        <ListView android:id="@id/item_list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</RelativeLayout>

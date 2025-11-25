@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/st_kind" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginBottom="0.5dip" style="@style/attention_fan_tab_style" />
+    <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="-1.0dip" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/vp_list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_classification" android:background="@drawable/btn_classification_grey_bg" android:layout_width="fill_parent" android:layout_height="26.0dip" android:minWidth="96.0dip" />
+    <ImageView android:id="@id/iv_select" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/home_filter_ic_hook" />
+</RelativeLayout>

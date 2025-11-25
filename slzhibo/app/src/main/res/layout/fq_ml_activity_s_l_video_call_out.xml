@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/cl_root" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_avatar_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.slzhibo.library.ui.view.custom.MLVideoCallTopView android:id="@id/view_top" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="52.0dip" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_hang_up_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_black" android:gravity="center" android:id="@id/tv_call_rate_hide" android:background="@drawable/fq_yy_apply_bubble_bg" android:paddingLeft="12.0dip" android:paddingTop="6.0dip" android:paddingRight="12.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_yy_white_arrow_down" android:layout_below="@id/tv_call_rate_hide" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_hang_up" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/fq_ic_ml_hangup" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_connect_bg" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/rl_call_rate_bg" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_black" android:gravity="center" android:id="@id/tv_call_rate" android:background="@drawable/fq_yy_apply_bubble_bg" android:paddingLeft="12.0dip" android:paddingTop="6.0dip" android:paddingRight="12.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_yy_white_arrow_down" android:layout_below="@id/tv_call_rate" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_connect" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@drawable/fq_ic_ml_connect" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

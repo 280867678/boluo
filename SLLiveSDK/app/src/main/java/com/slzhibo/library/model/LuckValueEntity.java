@@ -1,0 +1,8 @@
+package com.slzhibo.library.model;
+
+import java.io.Serializable;
+
+public class LuckValueEntity implements Serializable {
+    public int normalLuckValue;
+    public int richLuckValue;
+}

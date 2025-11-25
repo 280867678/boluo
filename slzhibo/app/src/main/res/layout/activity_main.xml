@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/drawer_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="clear" android:onClick="onClearPage" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_fragment_container" android:paddingBottom="@dimen/public_height_50dp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bnve_bottom" />
+    <include android:id="@id/view_bottom_container" layout="@layout/content_main" />
+    <RelativeLayout android:id="@id/rl_activity_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.seven.movie.player.mvp.ui.widget.player.DispatchLinearLayout android:id="@id/player_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/rl_up_player_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_float_ad_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_marginBottom="160.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <ImageView android:layout_gravity="right" android:id="@id/iv_float_ad_close" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_icon_close_ad" />
+        <ImageView android:id="@id/iv_float_ad" android:layout_width="80.0dip" android:layout_height="80.0dip" android:src="@color/underline" android:scaleType="fitXY" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rl_main_ad_container" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginLeft="@dimen/public_mar_left_12dp" android:layout_marginRight="@dimen/public_mar_right_12dp" android:layout_marginBottom="62.0dip" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/iv_main_ad" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/underline" android:scaleType="fitXY" />
+        <ImageView android:id="@id/iv_main_ad_close" android:padding="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_icon_close_ad" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

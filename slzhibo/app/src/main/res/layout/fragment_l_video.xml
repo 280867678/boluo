@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_lv_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/lv_video_top_bg" android:layout_width="fill_parent" android:layout_height="120.0dip">
+        <com.google.android.material.tabs.TabLayout android:id="@id/tl_lv_container" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginTop="30.0dip" app:tabGravity="center" app:tabIndicatorHeight="0.0dip" app:tabMaxWidth="0.0dip" app:tabMode="fixed" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rl_upload" android:background="@drawable/lv_upload_bg" android:layout_width="36.0dip" android:layout_height="24.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_nav_ic_upload" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_lv_back" android:paddingLeft="12.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="24.0dip" android:layout_marginTop="36.0dip" android:src="@mipmap/common_nav_back_white" />
+    <ImageView android:id="@id/iv_lv_search" android:paddingLeft="12.0dip" android:layout_width="36.0dip" android:layout_height="24.0dip" android:layout_marginTop="36.0dip" android:src="@mipmap/iv_nav_search" android:layout_toRightOf="@id/iv_lv_back" />
+</RelativeLayout>

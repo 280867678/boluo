@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/stl_invest_tab" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="40.0dip" app:stl_defaultTabTextColor="@color/tab_bast_styles_text_color_selector" app:stl_defaultTabTextSize="@dimen/dp15" app:stl_distributeEvenly="true" app:stl_dividerColor="@color/white_transparent_0" app:stl_indicatorColor="#ff202122" app:stl_indicatorCornerRadius="2.0dip" app:stl_indicatorInterpolation="linear" app:stl_indicatorThickness="3.0dip" app:stl_indicatorWidth="62.0dip" app:stl_underlineColor="#00000000" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/vp_invest" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+</LinearLayout>

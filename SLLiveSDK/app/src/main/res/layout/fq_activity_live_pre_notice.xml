@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/fq_include_activity_title_bar" />
+
+    <com.slzhibo.library.ui.view.widget.ClearEditText
+        android:id="@+id/et_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@color/fq_colorWhite"
+        android:hint="@string/fq_my_live_pre_notice_tips"
+        android:maxLength="25"
+        android:paddingLeft="15dp"
+        android:paddingTop="10dp"
+        android:paddingRight="15dp"
+        android:paddingBottom="10dp"
+        android:textColor="@color/fq_colorEditTextPrimary"
+        android:textColorHint="@color/fq_colorEditTextPrimaryHint"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/fq_my_live_pre_notice_check_tips"
+        android:textColor="@color/fq_text_gray"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tv_current_pre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/fq_colorPrimary"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tv_new_pre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/fq_colorPrimary"
+        android:textSize="12sp" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp">
+
+        <TextView
+            android:id="@+id/tv_save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/fq_btn_round_red_selector"
+            android:enabled="false"
+            android:gravity="center"
+            android:minWidth="200dp"
+            android:minHeight="40dp"
+            android:text="@string/fq_btn_save"
+            android:textColor="@color/fq_colorBtnTextPrimary"
+            android:textSize="14sp" />
+    </RelativeLayout>
+</LinearLayout>

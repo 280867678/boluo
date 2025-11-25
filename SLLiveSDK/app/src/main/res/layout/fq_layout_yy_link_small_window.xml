@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:textSize="13sp" android:textColor="@color/fq_yy_393939" android:id="@+id/tv_nick_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_below="@+id/iv_avatar" android:layout_centerHorizontal="true"/>
+    <TextView android:textSize="12sp" android:textColor="@color/fq_yy_393939" android:id="@+id/tv_link_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/fq_yy_linking" android:layout_below="@+id/tv_nick_name" android:layout_centerHorizontal="true"/>
+    <com.slzhibo.library.ui.view.widget.MicVoiceView
+        android:id="@+id/mic_view" android:layout_width="match_parent" android:layout_height="88dp" android:layout_marginTop="-6dp" app:diffuse_color="#bcbcbc" app:diffuse_coreRadius="28dp" app:diffuse_speed="2"/>
+    <ImageView android:id="@+id/iv_avatar" android:layout_width="56dp" android:layout_height="56dp" android:layout_marginTop="10dp" android:src="@drawable/fq_ic_placeholder_avatar" android:layout_centerHorizontal="true"/>
+    <FrameLayout android:background="@drawable/fq_yy_shape_mic_bg" android:padding="2dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@+id/iv_avatar" android:layout_alignEnd="@+id/iv_avatar">
+        <ImageView android:layout_gravity="center" android:id="@+id/iv_mic_icon" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_ic_yy_link_mute_cancel"/>
+    </FrameLayout>
+</merge>

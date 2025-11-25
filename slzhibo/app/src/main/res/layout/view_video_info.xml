@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_video" android:layout_width="fill_parent" android:layout_height="58.0dip">
+        <RelativeLayout android:id="@id/rl_long" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_long" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/text_white_17_bold_90" android:layout_gravity="center" android:id="@id/tv_long_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_gravity="center" android:id="@id/tv_long_video" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="长视频" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_short_video" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/text_white_17_bold_90" android:layout_gravity="center" android:id="@id/tv_short_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="短视频" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/text_white_17_bold_90" android:layout_gravity="center" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="获赞" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_attention" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/text_white_17_bold_90" android:layout_gravity="center" android:id="@id/tv_attention_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="关注" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_fans" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textAppearance="@style/text_white_17_bold_90" android:layout_gravity="center" android:id="@id/tv_fans_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="粉丝" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

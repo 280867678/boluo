@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" app:cardBackgroundColor="@color/public_white" app:cardCornerRadius="8.0dip" app:cardElevation="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip">
+            <TextView android:textAppearance="@style/text_33_14_regular" android:layout_gravity="center" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="@style/text_white_10_bold" android:layout_gravity="center" android:id="@id/tv_red_point" android:background="@drawable/tv_red_point_bg" android:paddingLeft="7.0dip" android:paddingRight="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" />
+            <Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textAppearance="@style/text_33_12_regular" android:layout_gravity="center" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <include layout="@layout/include_line_no_padding" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <TextView android:textAppearance="@style/text_99_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="问题：" />
+            <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/tv_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="充值_自助充值" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="16.0dip">
+            <TextView android:textAppearance="@style/text_99_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="描述：" />
+            <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/tv_des" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的充值为啥没到帐啊，老子要急死了，快点帮我查!我的充值为啥没到" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_15dp" android:paddingEnd="@dimen/dimen_15dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_16sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_rank" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dimen_25dp" android:lines="1" android:includeFontPadding="false" />
+        <ImageView android:layout_gravity="center" android:id="@id/img_rank" android:layout_width="@dimen/dimen_25dp" android:layout_height="@dimen/dimen_25dp" android:scaleType="fitCenter" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp" android:layout_marginEnd="@dimen/dimen_10dp">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_45dp" android:layout_height="@dimen/dimen_45dp" android:scaleType="centerCrop" app:riv_border_color="@color/color_80fff" app:riv_border_width="@dimen/dimen_2dp" app:riv_oval="true" />
+            <ImageView android:layout_gravity="end|bottom|center" android:id="@id/img_mark" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_10dp">
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/second_text_size" android:textColor="@color/color_80fff" android:ellipsize="end" android:id="@id/tv_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:lines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/white" android:id="@id/btn_follow" android:background="@drawable/bg_rectangle_color_cb4aed_hollow_radius_3" android:paddingTop="@dimen/dimen_6dp" android:paddingBottom="@dimen/dimen_6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_follow" android:includeFontPadding="false" android:drawablePadding="@dimen/dimen_3dp" android:drawableStart="@mipmap/ic_plus_white" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp" />
+    </LinearLayout>
+</LinearLayout>

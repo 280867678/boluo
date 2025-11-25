@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/tv_update_bottom_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/text_main_16_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="20.0dip" android:text="不通过原因" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:overScrollMode="never" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="20.0dip">
+        <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/bg_button_box" android:layout_width="110.0dip" android:layout_height="36.0dip" android:text="取消" />
+        <TextView android:textAppearance="@style/text_btn_16_bold" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/btn_white_nomal" android:layout_width="110.0dip" android:layout_height="36.0dip" android:layout_marginLeft="20.0dip" android:text="提交" />
+    </LinearLayout>
+</LinearLayout>

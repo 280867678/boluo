@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:background="@mipmap/agent_prefor_level_bg" android:layout_width="fill_parent" android:layout_height="180.0dip">
+                    <LinearLayout android:orientation="horizontal" android:paddingLeft="20.0dip" android:paddingTop="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_gravity="center" android:id="@id/iv_avatar" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@mipmap/my_profile_nor" />
+                        <TextView android:textAppearance="@style/text_white_18_regular" android:layout_gravity="center" android:id="@id/tv_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_weight="1.0" />
+                        <ImageView android:layout_gravity="center" android:id="@id/iv_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/agent_prefor_level_1" />
+                    </LinearLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textAppearance="@style/text_theme2_11_regular_70" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前返利" />
+                                <TextView android:textAppearance="@style/text_theme2_13_bold" android:layout_gravity="center" android:id="@id/tv_current_rebate" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tv_circle_start_bg" />
+                                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="2.0dip" android:src="@drawable/tv_progress_bar" android:layout_weight="1.0" />
+                                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tv_circle_end_bg" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <TextView android:textAppearance="@style/text_white_11_regular_50" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="下级返利" />
+                                <TextView android:textAppearance="@style/text_white_13_bold" android:layout_gravity="center" android:id="@id/tv_next_rebate" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <TextView android:textAppearance="@style/text_white_11_regular_50" android:id="@id/tv_next_level_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="升级到青铜代理" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <TextView android:textAppearance="@style/text_33_14_bold" android:paddingTop="16.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="推广收益" android:drawableLeft="@drawable/tv_income_yellow_bg" android:drawablePadding="8.0dip" />
+                <LinearLayout android:orientation="vertical" android:background="@color/color_bg" android:layout_width="fill_parent" android:layout_height="140.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="88.0dip">
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_18_bold" android:id="@id/tv_yesterday_income" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_agent_prefor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="昨日收益(元)" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_18_bold" android:id="@id/tv_today_income" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_agent_prefor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="今日收益(元)" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_18_bold" android:id="@id/tv_total_income" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_agent_prefor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="总收益(元)" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_14_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_withraw" android:layout_width="160.0dip" android:layout_height="32.0dip" android:text="提现" app:rv_backgroundColor="@color/theme2" app:rv_cornerRadius="20.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <TextView android:textAppearance="@style/text_33_14_bold" android:paddingTop="16.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="推广数据" android:drawableLeft="@drawable/tv_income_yellow_bg" android:drawablePadding="8.0dip" />
+                <LinearLayout android:orientation="vertical" android:background="@color/color_bg" android:layout_width="fill_parent" android:layout_height="212.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="84.0dip">
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_18_bold" android:id="@id/tv_recommend_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_agent_prefor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="直推人数" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_18_bold" android:id="@id/tv_vip_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_agent_prefor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="直推付费会员" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:background="@drawable/tv_income_stroke_grey" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip">
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_masonry_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="钻石代理" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_platinum_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="铂金代理" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_gold_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="黄金代理" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_silver_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="白银代理" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_bronze_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="青铜代理" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textAppearance="@style/text_33_16_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_normal_people" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textAppearance="@style/text_99_10_regular" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="普通代理" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_14_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_recommend_record" android:layout_width="160.0dip" android:layout_height="32.0dip" android:layout_marginTop="20.0dip" android:text="推广记录" app:rv_backgroundColor="@color/theme2" app:rv_cornerRadius="20.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:paddingBottom="48.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <TextView android:textAppearance="@style/text_33_14_bold" android:paddingTop="16.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="代理优势" android:drawableLeft="@drawable/tv_income_yellow_bg" android:drawablePadding="8.0dip" />
+                <LinearLayout android:orientation="vertical" android:background="@color/color_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_agent_permission" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_14_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_make_money" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="24.0dip" android:text="没有收益？立即推广赚钱吧" app:rv_backgroundColor="@color/theme2" app:rv_cornerRadius="20.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/fq_colorWhite"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/title_top_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp" />
+
+        <com.slzhibo.library.ui.view.widget.titlebar.BGATitleBar
+            android:id="@+id/tb_prepare_title_bar"
+            style="@style/titleBar_style"
+            app:bgatitlebar_leftAndRightTextColor="@color/fq_msg_gray_AEAEAE" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/fl_content_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fq_colorBgPrimary_2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/rl_tips_shadow_bg"
+            android:orientation="vertical">
+
+            <com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.SmartRefreshLayout
+                android:id="@+id/refreshLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:fq_srlEnableRefresh="true">
+
+                <com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.header.ClassicsHeader
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:fq_srlAccentColor="#ffbdbdbd"
+                    app:fq_srlClassicsSpinnerStyle="FixedBehind"
+                    app:fq_srlDrawableArrowSize="15dp"
+                    app:fq_srlDrawableMarginRight="20dp"
+                    app:fq_srlDrawableProgressSize="20dp"
+                    app:fq_srlEnableLastTime="false"
+                    app:fq_srlFinishDuration="500"
+                    app:fq_srlPrimaryColor="@color/fq_colorBgPrimary_2"
+                    app:fq_srlTextFailed="@string/fq_srl_header_failed"
+                    app:fq_srlTextFinish="@string/fq_srl_header_finish"
+                    app:fq_srlTextLoading="@string/fq_srl_header_loading"
+                    app:fq_srlTextPulling="@string/fq_srl_header_pulling"
+                    app:fq_srlTextRefreshing="@string/fq_srl_header_refreshing"
+                    app:fq_srlTextRelease="@string/fq_srl_header_release"
+                    app:fq_srlTextSecondary="@string/fq_srl_header_secondary"
+                    app:fq_srlTextSizeTime="10dp"
+                    app:fq_srlTextSizeTitle="@dimen/fq_smart_refresh_title_size"
+                    app:fq_srlTextTimeMarginTop="2dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <View
+                        android:id="@+id/v_top"
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp"
+                        android:background="@color/fq_colorBgPrimary_2" />
+
+                    <View
+                        android:id="@+id/v_divider_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/fq_divider_height"
+                        android:background="@color/fq_view_divider_color"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_selector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/fq_colorWhite"
+                        android:gravity="end|center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingLeft="14dp"
+                        android:paddingTop="8dp"
+                        android:paddingRight="14dp"
+                        android:paddingBottom="8dp"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:id="@+id/fq_tv_date_pick"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_marginEnd="10dp"
+                            android:drawableEnd="@drawable/fq_ic_hd_down"
+                            android:drawablePadding="3dp"
+                            android:gravity="center_vertical"
+                            android:paddingTop="8dp"
+                            android:paddingBottom="8dp"
+                            android:textColor="#ff292f37"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/fq_tv_status_pick"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:drawableEnd="@drawable/fq_ic_hd_down"
+                            android:drawablePadding="3dp"
+                            android:gravity="center_vertical"
+                            android:text="@string/fq_hd_text_all"
+                            android:textColor="#ff292f37"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/v_divider"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/fq_divider_height"
+                        android:background="@color/fq_view_divider_color"
+                        android:visibility="gone" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:overScrollMode="never"
+                        android:scrollbars="none" />
+                </LinearLayout>
+
+                <com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.footer.ClassicsFooter
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:fq_srlAccentColor="#ffbdbdbd"
+                    app:fq_srlDrawableArrowSize="15dp"
+                    app:fq_srlPrimaryColor="@color/fq_colorBgPrimary_2"
+                    app:fq_srlTextFailed="@string/fq_srl_footer_failed"
+                    app:fq_srlTextFinish="@string/fq_srl_footer_finish"
+                    app:fq_srlTextLoading="@string/fq_srl_footer_loading"
+                    app:fq_srlTextNothing="@string/fq_srl_footer_nothing"
+                    app:fq_srlTextPulling="@string/fq_srl_footer_pulling"
+                    app:fq_srlTextRefreshing="@string/fq_srl_footer_refreshing"
+                    app:fq_srlTextRelease="@string/fq_srl_footer_release"
+                    app:fq_srlTextSizeTitle="@dimen/fq_smart_refresh_title_size" />
+            </com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_tips_shadow_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/fq_shape_white_top_shadow_bg"
+            android:visibility="gone">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingLeft="15dp"
+                android:paddingTop="12dp"
+                android:paddingRight="15dp"
+                android:paddingBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingLeft="23dp"
+                    android:paddingRight="23dp"
+                    android:text="@string/fq_hd_tip_award"
+                    android:textColor="#ff979797"
+                    android:textSize="12sp"
+                    android:visibility="visible" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/drawable/fq_shape_dialog_white_corner_bg.xml" value="0.1235" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/drawable/fq_shape_live_item_bottom_transparent.xml" value="0.1235" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/drawable/fq_shape_user_grade_second_bg_white_1.xml" value="0.1235" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/activity_anchor_auth.xml" value="0.1125" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/activity_anchor_auth_result.xml" value="0.1125" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/activity_search.xml" value="0.1125" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/activity_sllive.xml" value="0.1125" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/fq_base_empty.xml" value="0.1125" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/fq_fragment_home_hot.xml" value="0.2" />
+        <entry key="..\:/AS/work/SLLiveSDKlibraryTest20220518/app/src/main/res/layout/fragment_home_sort.xml" value="0.1125" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

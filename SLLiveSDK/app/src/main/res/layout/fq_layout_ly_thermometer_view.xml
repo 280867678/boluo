@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="@dimen/fq_gift_panel_height">
+    <RelativeLayout android:layout_width="12dp" android:layout_height="46dp" android:layout_alignParentRight="true">
+        <ImageView android:id="@+id/iv_thermometer_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_ic_ly_thermometer_bg" android:scaleType="fitXY"/>
+        <ImageView android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_ic_ly_thermometer_middle" android:scaleType="fitXY" android:layout_above="@+id/iv_thermometer_bottom" android:layout_below="@+id/iv_thermometer_top"/>
+        <ProgressBar android:id="@+id/pb_progress" android:visibility="invisible" android:layout_width="3dp" android:layout_height="match_parent" android:layout_marginTop="5dp" android:layout_marginBottom="8dp" android:progressDrawable="@drawable/fq_ly_vertical_progress_bg" android:layout_centerHorizontal="true" style="?android:attr/progressBarStyleHorizontal"/>
+        <ImageView android:id="@+id/iv_thermometer_bottom" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="11dp" android:src="@drawable/fq_ic_ly_thermometer_bottom" android:scaleType="fitXY" android:layout_alignParentBottom="true"/>
+        <ImageView android:id="@+id/iv_thermometer_top" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="5dp" android:src="@drawable/fq_ic_ly_thermometer_top" android:scaleType="fitXY"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_ic_ly_thermometer_scale" android:scaleType="fitXY"/>
+    </RelativeLayout>
+    <RelativeLayout android:id="@+id/rl_explosion_bg" android:background="#99000000" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.slzhibo.library.ui.view.widget.svga.SVGAImageView
+            android:id="@+id/iv_explosion" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </RelativeLayout>
+</merge>

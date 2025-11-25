@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">凤梨</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="loading_text">數據加載中，請稍候…</string>
+    <!--    <string name="no_network">網絡被外星人挾持啦，點擊重試～</string>-->
+    <!--    <string name="data_error">數據獲取失敗，點擊重試～</string>-->
+    <string name="empty_view_hint">什麼都木有，點擊重試～</string>
+    <string name="search">搜索</string>
+    <string name="str_post">發布</string>
+    <string name="str_search_hint">可搜索用戶/視頻/喜好</string>
+    <string name="str_cancel">取消</string>
+    <string name="str_personal_video_search_hint">輸入標題關鍵字搜索作品</string>
+    <string name="str_video">視頻</string>
+    <string name="str_user">用戶</string>
+    <string name="str_search_history">搜索歷史</string>
+    <string name="str_video_collect_detail">合集詳情</string>
+    <string name="str_like_collect">喜歡合集</string>
+
+
+</resources>

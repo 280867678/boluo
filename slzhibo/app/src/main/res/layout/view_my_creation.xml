@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_works" android:background="@mipmap/create_works_bg" android:layout_width="fill_parent" android:layout_height="90.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="16.0dip">
+        <TextView android:textAppearance="@style/text_white_12_regular_80" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="我的作品" />
+        <View android:background="@color/white_transparent_10" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textAppearance="@style/text_white_17_bold" android:layout_gravity="center" android:id="@id/tv_shelf" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textAppearance="@style/text_white_12_regular_50" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="上架中" />
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textAppearance="@style/text_white_17_bold" android:layout_gravity="center" android:id="@id/tv_remove" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textAppearance="@style/text_white_12_regular_50" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="已下架" />
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textAppearance="@style/text_white_17_bold" android:layout_gravity="center" android:id="@id/tv_no_pass" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textAppearance="@style/text_white_12_regular_50" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="未通过" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_creation_info" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="88.0dip" android:layout_marginLeft="19.0dip" android:layout_marginRight="19.0dip" android:layout_marginBottom="12.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_creation_info" android:background="@drawable/tv_creator_level_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="84.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="16.0dip">
+            <TextView android:layout_gravity="center" android:id="@id/tv_creation_person" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:lineSpacingExtra="6.0dip" />
+            <ImageView android:layout_gravity="center" android:id="@id/iv_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/create_level_line" />
+            <FrameLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <FrameLayout android:layout_gravity="center" android:id="@id/fl_level_center" android:background="@drawable/tv_creator_corners_level_bg" android:visibility="gone" android:layout_width="180.0dip" android:layout_height="46.0dip">
+                    <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="创作者等级中心" android:drawableLeft="@mipmap/create_level_icon" android:drawableRight="@mipmap/create_level_enter" android:drawablePadding="4.0dip" />
+                </FrameLayout>
+                <FrameLayout android:id="@id/fl_make_money" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:layout_gravity="center|left" android:orientation="vertical" android:id="@id/ll_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/create_level_text" />
+                        <TextView android:layout_gravity="center" android:background="@drawable/tv_creator_make_money_bg" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="高额分成赚大钱" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_gravity="right" android:id="@id/fl_right" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/create_level_semicircle" />
+                        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/create_level_enter" />
+                    </FrameLayout>
+                </FrameLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@mipmap/create_level_bottom_shadow" />
+</LinearLayout>

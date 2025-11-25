@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_rectangle_color_f8_radius_5" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_bg_diamond" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:scaleType="fitCenter" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_16sp" android:textColor="@color/color_ff3e9d" android:ellipsize="end" android:layout_gravity="center" android:id="@id/coin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_20sp" android:textStyle="bold" android:textColor="@color/color_333" android:ellipsize="end" android:gravity="center" android:id="@id/money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_40dp" android:layout_marginBottom="@dimen/dimen_10dp" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textColor="@color/color_999" android:ellipsize="end" android:id="@id/give" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_10dp" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_effff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_50dp">
+        <TextView android:textSize="@dimen/title_text_size" android:textStyle="bold" android:textColor="@color/color_32" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_pay_way" android:lines="1" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/img_close" android:background="?selectableItemBackground" android:padding="@dimen/dimen_15dp" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@mipmap/ic_gray_close" android:scaleType="fitCenter" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <com.comod.baselib.view.CustomTextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_78" android:id="@id/tv_product_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginBottom="@dimen/dimen_5dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp" />
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_product" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    <com.comod.baselib.view.CustomTextView android:textSize="@dimen/primary_text_size" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_pay" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_40dp" android:layout_marginBottom="@dimen/dimen_40dp" android:layout_marginStart="@dimen/dimen_50dp" android:layout_marginEnd="@dimen/dimen_50dp" />
+</LinearLayout>

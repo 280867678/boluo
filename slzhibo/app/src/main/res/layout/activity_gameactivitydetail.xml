@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.github.piasy.biv.view.BigImageView android:layout_gravity="center" android:id="@id/iv_bg" android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <TextView android:textAppearance="@style/text_66_15_regular" android:gravity="center" android:id="@id/tv_empty" android:background="@color/color_ddd" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="100.0dip" android:text="当前无奖励可以领取" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_data" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textAppearance="@style/text_main_15_regular" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="您当前可领奖金" />
+                    <TextView android:textAppearance="@style/text_red_28_bold" android:layout_gravity="center" android:id="@id/tv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="188元" />
+                    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_16_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_receive" android:layout_width="144.0dip" android:layout_height="40.0dip" android:layout_marginTop="12.0dip" android:text="领取" app:rv_backgroundColor="@color/color_theme2" app:rv_cornerRadius="20.0dip" />
+                    <TextView android:textAppearance="@style/text_system1_12_regular" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="40.0dip" android:text="本次奖金将于---- ----截止领取\n逾期未领取不得申请补发" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

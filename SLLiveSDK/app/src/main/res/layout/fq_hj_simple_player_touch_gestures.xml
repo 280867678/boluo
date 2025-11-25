@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:id="@+id/app_video_center_box" android:background="@drawable/fq_hj_simple_player_center_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/app_video_volume_box" android:visibility="gone" android:layout_width="80dp" android:layout_height="80dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/app_video_volume_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_hj_icon_player_volume_off"/>
+        <TextView android:textSize="18dp" android:textColor="@android:color/white" android:id="@+id/app_video_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50%"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/app_video_brightness_box" android:visibility="gone" android:layout_width="80dp" android:layout_height="80dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/app_video_brightness_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_hj_icon_player_variability_on"/>
+        <TextView android:textSize="16dp" android:textColor="@android:color/white" android:id="@+id/app_video_brightness" android:paddingTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50%" android:layout_below="@+id/operation_bg"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/app_video_fastForward_box" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8dp">
+        <TextView android:textSize="16dp" android:textColor="@android:color/white" android:id="@+id/app_video_fastForward" android:paddingTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/operation_bg"/>
+        <LinearLayout android:orientation="horizontal" android:paddingTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16dp" android:textColor="@android:color/white" android:id="@+id/app_video_fastForward_target" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50%"/>
+            <TextView android:textSize="16dp" android:textColor="@color/Grey_300" android:id="@+id/app_video_fastForward_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50%"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

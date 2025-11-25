@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="#ff101010" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        <com.slzhibo.library.ui.view.widget.titlebar.BGATitleBar android:id="@id/tb_prepare_title_bar" app:bgatitlebar_titleTextColor="@color/fq_nobility_tab_selected" style="@style/titleBar_style" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/fl_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.slzhibo.library.ui.view.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:background="#ff101010" android:layout_width="fill_parent" android:layout_height="48.0dip" />
+            <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

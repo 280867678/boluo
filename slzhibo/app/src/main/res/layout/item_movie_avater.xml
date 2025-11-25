@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:foreground="?android:selectableItemBackground" app:cardBackgroundColor="@color/public_color_transparent" app:cardElevation="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_gravity="center" android:layout_width="58.0dip" android:layout_height="58.0dip">
+            <de.hdodenhof.circleimageview.CircleImageView android:id="@id/iv_head" android:layout_width="58.0dip" android:layout_height="58.0dip" android:src="@mipmap/air_img_avatar" app:civ_border_color="@color/theme" app:civ_border_width="1.0dip" />
+            <RelativeLayout android:id="@id/rl_movie_avatar_bg" android:background="@drawable/btn_av_avater_bg" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="58.0dip">
+                <ImageView android:id="@id/iv_select" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/common_tick_nor_white" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:singleLine="true" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_view_common_title" />
+    <ScrollView android:background="@color/color_fcd935" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@mipmap/img_my_qrcode_top" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/primary_text_color" android:layout_gravity="end" android:id="@id/btn_get_promote_method" android:background="@drawable/bg_rectangle_color_fcd935_left_corner_20" android:paddingTop="@dimen/dimen_6dp" android:paddingBottom="@dimen/dimen_6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:text="@string/str_go_promote_method_hint" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@mipmap/bg_my_qrcode_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-20.0dip" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+                <TextView android:textSize="@dimen/third_text_size" android:textStyle="bold" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_aff_code" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_20dp" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_20dp">
+                    <ImageView android:id="@id/img_aff_code" android:layout_width="@dimen/dimen_100dp" android:layout_height="@dimen/dimen_100dp" android:src="@drawable/bg_square_default" android:scaleType="fitCenter" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_20dp">
+                        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_1a" android:gravity="center" android:id="@id/btn_save_img" android:background="@drawable/bg_rectangle_color_fcd935_radius_5_selector" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/str_save_img_share" />
+                        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_1a" android:gravity="center" android:id="@id/btn_copy_link" android:background="@drawable/bg_rectangle_color_fcd935_radius_5_selector" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:text="@string/str_copy_link" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

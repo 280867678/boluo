@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_1.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_10.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_11.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_12.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_2.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_3.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_4.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_5.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_6.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_7.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_8.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_9.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_1.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_10.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_11.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_12.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_2.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_3.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_4.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_5.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_6.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_7.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_8.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable-v24/fq_shape_user_grade_second_bg_white_9.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_btn_search.xml" value="0.165" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_btn_white_radius_15.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_button_box.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_buy_diamond_indicator.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_coin_recharge.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_dialog_input.xml" value="0.165" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_rectangle_color_f6f7f8_radius_20.xml" value="0.165" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/bg_rectangle_color_white_corner_10.xml" value="0.165" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/btn_white_nomal.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_bga_banner_selector_point_solid.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_btn_attention_selector.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ic_nobility_dm_roll_1_middle.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ic_placeholder_avatar.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_label_live_ad.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_live_loading_animation.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_dot_busy_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_dot_kx_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_dot_offline_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_status_busy_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_status_kx_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_ml_shape_status_offline_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_banner_indicator_home_top_selector.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_banner_indicator_selector.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_default_banner_cover_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_dialog_white_corner_bg.xml" value="0.1745" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_gift_anim_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_live_dot.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_live_item_bottom_transparent.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_live_mask_corner_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_1.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_2.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_3.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_4.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_5.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_6.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_nobility_avatar_bg_7.xml" value="0.19" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_pay_round_ticket_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/fq_shape_week_star_rank_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/tv_game_qr_bg.xml" value="0.193" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/video_seek_thumb_normal.xml" value="0.1235" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/video_seek_thumb_pressed.xml" value="0.1235" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/drawable/video_seek_thumb_selector.xml" value="0.1235" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_anchor_auth.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_anchor_auth_result.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_coin_recharge.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_home_page.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_main.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_ranking_new.xml" value="0.18854166666666666" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_search.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_sllive.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/activity_splash.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_activity_ad.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_input.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_loading.xml" value="0.1125" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_login.xml" value="0.18854166666666666" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_notice_msg.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_simple.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/dialog_version_upgrade.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_base_empty.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_base_loading.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_base_retry.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_bga_banner_item_image.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_brvah_quick_view_load_more.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_chat_tip_dialog.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_dialog_auth_tips.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_dialog_bottom_webview_gift_bag.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_dialog_loading.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_fragment_home_hot.xml" value="0.1125" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_fragment_home_sort.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_fragment_live_home.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_item_layout_head_view_rank_enter.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_item_list_live_view_new.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_item_list_live_view_new_empty.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_empty_view.xml" value="0.24947916666666667" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_empty_view_warp.xml" value="0.6981519507186859" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_gift_anim_view.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_head_view_home_hot.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_head_view_rank_enter.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_home_all_banner_view.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_home_all_dynamic_view.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_layout_home_all_live_banner_view.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_ml_fragment_home_hot.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_ml_fragment_live_home.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_ml_layout_head_view_hot.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_pager_navigator_layout.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_pager_navigator_layout_no_scroll.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_srl_classics_footer.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fq_srl_classics_header.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_game.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_home.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_home_all.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_home_hot.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_home_sort.xml" value="0.1125" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_live_home.xml" value="0.1125" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_m_l_home_hot.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_m_live_home.xml" value="0.24947916666666667" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_main_video_featured.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_mine.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_recharge_coin.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/fragment_s_l_live.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/item_video_maker_level.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/pager_navigator_layout.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/pager_navigator_layout_no_scroll.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/view_main_bottom_tab.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/xbanner_item_image.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo/app/src/main/res/layout/xbanner_item_image_corner_5.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo20220504/app/src/main/res/layout/activity_buy_member.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo20220504/app/src/main/res/layout/activity_home_page.xml" value="0.25364583333333335" />
+        <entry key="..\:/AS/work/BoLuoUiTest2ZhiBo20220504/app/src/main/res/layout/fq_dialog_loading.xml" value="0.25364583333333335" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

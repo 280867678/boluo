@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_newer_root" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/include_home_title" />
+    <androidx.cardview.widget.CardView android:id="@id/cv_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip">
+        <com.ms.banner.Banner android:id="@id/cb_newer_ad_banner" android:layout_width="fill_parent" android:layout_height="104.0dip" app:indicator_drawable_selected="@mipmap/home_banner_dot_light" app:indicator_drawable_unselected="@mipmap/home_banner_dot_dark" app:indicator_height="5.0dip" app:indicator_margin="10.0dip" app:indicator_padding="2.0dip" app:indicator_width="5.0dip" app:title_textcolor="@color/white" app:title_textsize="15.0sp" />
+    </androidx.cardview.widget.CardView>
+    <com.seven.movie.commonres.widget.marquee.MarqueeLayout android:id="@id/ml_layout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_30dp" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_home_tab" android:paddingLeft="@dimen/sp_12" android:layout_width="76.0dip" android:layout_height="fill_parent" android:overScrollMode="never" />
+        <LinearLayout android:orientation="vertical" android:paddingRight="@dimen/sp_12" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/include_home_float_header" />
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_home_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

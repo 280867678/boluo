@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_3dp" android:layout_marginEnd="@dimen/dimen_3dp" />
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_status" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_3dp" android:layout_marginEnd="@dimen/dimen_3dp" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/tv_num" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_3dp" android:layout_marginEnd="@dimen/dimen_3dp" />
+    </LinearLayout>
+    <View android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp" style="@style/gray_line" />
+</LinearLayout>

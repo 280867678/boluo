@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_video_creator" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/bg_video_creator_recommend_head" android:scaleType="fitCenter" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_44dp">
+            <ImageView android:id="@id/img_back" android:background="?selectableItemBackground" android:padding="@dimen/dimen_13dp" android:layout_width="@dimen/dimen_44dp" android:layout_height="@dimen/dimen_44dp" android:src="@mipmap/ic_back_white" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/dimen_17sp" android:textColor="@color/white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_video_creator" />
+        </FrameLayout>
+        <android.support.design.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <android.support.design.widget.AppBarLayout android:orientation="vertical" android:id="@id/appBarLayout" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+                <android.support.design.widget.CollapsingToolbarLayout android:id="@id/collapsing_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="exitUntilCollapsed|scroll">
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_user_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+                            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_50dp" android:layout_height="@dimen/dimen_50dp" android:scaleType="centerCrop" app:riv_border_color="@color/color_80fff" app:riv_border_width="@dimen/dimen_2dp" app:riv_oval="true" />
+                                <ImageView android:layout_gravity="end|bottom|center" android:id="@id/img_mark" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" />
+                            </FrameLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_6dp" android:layout_marginEnd="@dimen/dimen_6dp">
+                                <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+                                <TextView android:textSize="@dimen/second_text_size" android:textColor="#80ffffff" android:ellipsize="end" android:id="@id/tv_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:lines="1" android:includeFontPadding="false" />
+                            </LinearLayout>
+                            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_9829ce" android:id="@id/btn_follow" android:background="@drawable/btn_follow_switch" android:paddingTop="@dimen/dimen_6dp" android:paddingBottom="@dimen/dimen_6dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_follow" android:paddingStart="@dimen/dimen_18dp" android:paddingEnd="@dimen/dimen_18dp" />
+                        </LinearLayout>
+                        <TextView android:textSize="@dimen/third_text_size" android:textColor="#80ffffff" android:id="@id/tv_masterpiece" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:text="@string/str_masterpiece" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp" />
+                        <android.support.v7.widget.RecyclerView android:orientation="horizontal" android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:layout_marginBottom="@dimen/dimen_10dp" android:paddingStart="@dimen/dimen_12dp" />
+                    </LinearLayout>
+                </android.support.design.widget.CollapsingToolbarLayout>
+                <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="center_horizontal" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_44dp" />
+            </android.support.design.widget.AppBarLayout>
+            <com.blmvl.blvl.view.MyViewPager
+                android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+        </android.support.design.widget.CoordinatorLayout>
+    </LinearLayout>
+</FrameLayout>

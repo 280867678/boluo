@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_f5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_view_common_title" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:padding="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="@dimen/dimen_176dp" android:layout_height="@dimen/dimen_99dp">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:background="@drawable/bg_cover_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:background="@drawable/img_rectangle_black_gradient_bottom_corner_5" android:paddingTop="@dimen/dimen_8dp" android:paddingBottom="@dimen/dimen_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp">
+                <com.blmvl.blvl.view.CustomTextView
+                    android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_play_num" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_8dp">
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_video_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp">
+                <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_total_income_hint" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_d2a152" android:id="@id/tv_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            </LinearLayout>
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:id="@id/tv_video_duration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:lines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.blmvl.blvl.view.MultipleStatusLayout
+        android:id="@id/multipleStatusLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.blmvl.blvl.view.MultipleStatusLayout>
+</LinearLayout>

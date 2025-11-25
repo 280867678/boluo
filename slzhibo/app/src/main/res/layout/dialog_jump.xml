@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dl_jump_bg" android:layout_width="280.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/public_font_17dp" android:textStyle="bold" android:textColor="@color/text_title" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:singleLine="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0dip" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="20.0dip" android:text="跳转之前需确保potato处于开启状态" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/ll_two_btn" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="20.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip">
+        <TextView android:textSize="16.0dip" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/bg_button_box" android:layout_width="110.0dip" android:layout_height="fill_parent" android:text="@string/cancel" />
+        <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_button_change" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/btn_white_nomal" android:layout_width="110.0dip" android:layout_height="fill_parent" android:text="@string/confirm" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <TextView android:textSize="16.0dip" android:textColor="@color/text_button_change" android:gravity="center" android:id="@id/tv_one_btn" android:background="@drawable/btn_white_nomal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="80.0dip" android:layout_marginTop="36.0dip" android:layout_marginRight="80.0dip" android:layout_marginBottom="20.0dip" android:text="@string/confirm" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/theme" android:layout_gravity="center_horizontal" android:id="@id/text_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="不想分享？" />
+</LinearLayout>

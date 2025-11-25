@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewFlipper android:id="@id/flipper" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inAnimation="@anim/y_in" android:outAnimation="@anim/y_out" android:flipInterval="4000" android:autoStart="true" />
+    <View android:id="@id/line" android:background="@color/color_eee" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+</LinearLayout>

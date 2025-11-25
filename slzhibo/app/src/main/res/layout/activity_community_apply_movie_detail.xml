@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.community.mvp.ui.widget.applymoive.VideoApplyMovieView android:id="@id/vam_community" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="88.0dip" />
+    <View android:id="@id/v_comment_reply_line" android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_above="@id/fl_apply_mv" />
+    <RelativeLayout android:id="@id/rl_community_player_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/fl_apply_mv" android:background="@color/public_white" android:paddingTop="8.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textColor="@color/color_btn_text" android:id="@id/tv_apply_mv" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginBottom="40.0dip" android:text="我要推片" style="@style/btn_nomal" />
+    </FrameLayout>
+</RelativeLayout>

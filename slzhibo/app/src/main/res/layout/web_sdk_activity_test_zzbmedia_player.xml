@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="wx_play" android:onClick="wx_play" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="wx_pause" android:onClick="wx_pause" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="wx_stop" android:onClick="wx_stop" />
+            <Button android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="wx_seek" android:onClick="wx_seek" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,1236 @@
+package com.slzhibo.library.http;
+
+import android.support.transition.Transition;
+import android.text.TextUtils;
+import com.blankj.utilcode.util.NetworkUtils;
+import com.luck.picture.lib.config.PictureConfig;
+import com.luck.picture.lib.model.LocalMediaLoader;
+import com.lzy.okgo.model.Progress;
+import com.slzhibo.library.SLLiveSDK;
+import com.slzhibo.library.model.GuardItemEntity;
+import com.slzhibo.library.model.HJProductEntity;
+import com.slzhibo.library.model.RelationLastLiveEntity;
+import com.slzhibo.library.utils.ConstantUtils;
+import com.slzhibo.library.utils.UserInfoManager;
+import com.slzhibo.library.utils.litepal.parser.LitePalParser;
+import e.b.a.b.e;
+import e.b.a.b.j;
+import e.b.a.b.m;
+import e.t.a.i.b0;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+/* loaded from: classes2.dex */
+public class RequestParams {
+    public static final String PAGE_NUMBER = "pageNumber";
+    public static final String PAGE_SIZE = "pageSize";
+    public final int PAGE_SIZE_COUNT = 20;
+    public String userId = UserInfoManager.getInstance().getUserId();
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    private String getStatusAction(String str) {
+        char c2;
+        int hashCode = str.hashCode();
+        if (hashCode == 48627) {
+            if (str.equals(ConstantUtils.QM_TASK_STATUS_102)) {
+                c2 = 5;
+            }
+            c2 = 65535;
+        } else if (hashCode != 48629) {
+            switch (hashCode) {
+                case 49588:
+                    if (str.equals(ConstantUtils.QM_TASK_STATUS_202)) {
+                        c2 = 0;
+                        break;
+                    }
+                    c2 = 65535;
+                    break;
+                case 49589:
+                    if (str.equals(ConstantUtils.QM_TASK_STATUS_203)) {
+                        c2 = 1;
+                        break;
+                    }
+                    c2 = 65535;
+                    break;
+                case 49590:
+                    if (str.equals(ConstantUtils.QM_TASK_STATUS_204)) {
+                        c2 = 2;
+                        break;
+                    }
+                    c2 = 65535;
+                    break;
+                case 49591:
+                    if (str.equals(ConstantUtils.QM_TASK_STATUS_205)) {
+                        c2 = 3;
+                        break;
+                    }
+                    c2 = 65535;
+                    break;
+                default:
+                    c2 = 65535;
+                    break;
+            }
+        } else {
+            if (str.equals(ConstantUtils.QM_TASK_STATUS_104)) {
+                c2 = 4;
+            }
+            c2 = 65535;
+        }
+        return c2 != 0 ? c2 != 1 ? c2 != 2 ? (c2 == 3 || c2 == 4) ? "finished" : c2 != 5 ? "" : "cancel" : "start" : "accept" : "reject";
+    }
+
+    private Map<String, Object> getUpdatePersonalInfoParams(String str, String str2, String str3, String str4, String str5) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", str);
+        hashMap.put("name", str3);
+        hashMap.put("sex", str4);
+        hashMap.put("avatar", str2);
+        hashMap.put("isLogin", String.valueOf(1));
+        hashMap.put("isRisk", str5);
+        return hashMap;
+    }
+
+    private String getUpdateUserId() {
+        return this.userId;
+    }
+
+    public Map<String, Object> getAchievementWallParams(String str, String str2, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", str);
+        hashMap.put(ConstantUtils.ROLE_ICON_KEY, str2);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAddAddressParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("winningRecordId", str);
+        hashMap.put("address", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAddMessageParams(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userWinningRecordId", str);
+        hashMap.put("content", str2);
+        hashMap.put("receiverUserId", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAddProductParams(HJProductEntity hJProductEntity, List<String> list) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("name", hJProductEntity.name);
+        hashMap.put("description", hJProductEntity.description);
+        hashMap.put("price", hJProductEntity.price);
+        hashMap.put("promotionPrice", hJProductEntity.promotionPrice);
+        hashMap.put("isPutAway", hJProductEntity.isPutAway);
+        hashMap.put("isPromotion", hJProductEntity.isPromotion);
+        hashMap.put(PictureConfig.IMAGE, hJProductEntity.image);
+        hashMap.put("upLoadIds", b0.a(list));
+        j.d(hashMap);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAdvChannelPageListParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        if (!SLLiveSDK.getSingleton().isLiveAdvChannel()) {
+            hashMap.put("branchChannelId", SLLiveSDK.getSingleton().ADV_CHANNEL_ID);
+        }
+        return hashMap;
+    }
+
+    public Map<String, Object> getAllCarParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("scope", "1");
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorAuthParams(String str, String str2, String str3, String str4, String str5, String str6, String str7) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("realName", str);
+        hashMap.put("idCardNo", str2);
+        hashMap.put("phone", str3);
+        hashMap.put("verifyCode", str4);
+        hashMap.put("idCardTop", str5);
+        hashMap.put("idCardButtom", str6);
+        hashMap.put("countryCode", str7);
+        hashMap.put("userId", this.userId);
+        hashMap.put("nickname", UserInfoManager.getInstance().getUserNickname());
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorFeedbackParams(String str, int i2, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("liveCount", String.valueOf(i2));
+        hashMap.put("feedbackContent", str2);
+        hashMap.put("chargeType", str3);
+        hashMap.put("networkType", NetworkUtils.e() ? "1" : "0");
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorGuardListParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", str);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 100);
+        j.a("json", hashMap);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorIdParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorInfoParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorLiveActionParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("enterType", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAnchorLiveInfoParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAppIdParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("appId", UserInfoManager.getInstance().getAppId());
+        return hashMap;
+    }
+
+    public Map<String, Object> getAppealInfoParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveDrawAppealRecordId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAppealInfoParamsByAward(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userWinningRecordId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAttentionAnchorParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("follower", this.userId);
+        hashMap.put("userId", str);
+        hashMap.put("followFlag", String.valueOf(i2));
+        return hashMap;
+    }
+
+    public Map<String, Object> getAuthorizedLoginParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(ConstantUtils.LOGIN_ACCESS_TOKEN, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAwardDetailParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("winningRecordId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getAwardListParams(int i2) {
+        Map<String, Object> pageListParams = getPageListParams(i2, 100);
+        pageListParams.put("myUserId", this.userId);
+        return pageListParams;
+    }
+
+    public Map<String, Object> getBagIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("bagId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBannedSettingParams(String str, String str2, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put("userId", str);
+        hashMap.put(LocalMediaLoader.DURATION, str2);
+        hashMap.put("action", String.valueOf(i2));
+        return hashMap;
+    }
+
+    public Map<String, Object> getBannerListParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBannerStatisticsParams(String str, String str2) {
+        HashMap hashMap = new HashMap(getDeviceParams(6));
+        hashMap.put("adId", str);
+        hashMap.put("adName", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBluetoothSendParams(String str, String str2, String str3, String str4, String str5) {
+        HashMap hashMap = new HashMap();
+        if (!TextUtils.isEmpty(str)) {
+            hashMap.put(Transition.MATCH_ID_STR, str);
+        }
+        hashMap.put("price", str5);
+        hashMap.put("liveId", str3);
+        hashMap.put("waveBand", str2);
+        hashMap.put("giftMarkId", str4);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBroadcastClickParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBuyCarParams(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("carId", str);
+        hashMap.put("type", str2);
+        hashMap.put("price", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getBuyProductParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productId", str);
+        hashMap.put("price", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getClickAdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getCodeParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("code", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getConfigGiftThresholdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("giftThreshold", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getContributionListParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put("dateType", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getCurrentOnlineUserList(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getDatePageParams(String str, String str2, int i2, int i3) {
+        Map<String, Object> dateParams = getDateParams(str, str2);
+        dateParams.put(PAGE_NUMBER, Integer.valueOf(i2));
+        dateParams.put(PAGE_SIZE, Integer.valueOf(i3));
+        return dateParams;
+    }
+
+    public Map<String, Object> getDateParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("beginDate", str);
+        hashMap.put("endDate", str2);
+        j.d(hashMap);
+        return hashMap;
+    }
+
+    public Map<String, Object> getDefaultParams() {
+        return new HashMap();
+    }
+
+    public Map<String, Object> getDeviceParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("deviceId", e.a());
+        String str = "2";
+        hashMap.put("deviceType", str);
+        hashMap.put("deviceOS", e.d());
+        hashMap.put("deviceModel", e.b());
+        if (!NetworkUtils.f()) {
+            str = "1";
+        }
+        hashMap.put("linkType", str);
+        hashMap.put("num", String.valueOf(i2));
+        return hashMap;
+    }
+
+    public Map<String, Object> getEditProductParams(HJProductEntity hJProductEntity, List<String> list, List<String> list2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productId", hJProductEntity.id);
+        hashMap.put("name", hJProductEntity.name);
+        hashMap.put("description", hJProductEntity.description);
+        hashMap.put("price", hJProductEntity.price);
+        hashMap.put("promotionPrice", hJProductEntity.promotionPrice);
+        hashMap.put("isPutAway", hJProductEntity.isPutAway);
+        hashMap.put("isPromotion", hJProductEntity.isPromotion);
+        hashMap.put(PictureConfig.IMAGE, hJProductEntity.image);
+        hashMap.put("upLoadIds", b0.a(list));
+        hashMap.put("deleteProductItemIds", b0.a(list2));
+        j.d(hashMap);
+        return hashMap;
+    }
+
+    public Map<String, Object> getEndLiveDrawInfoParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("drawId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getErrorReportParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getExitLiveTimeStatisticsParams(String str) {
+        HashMap hashMap = new HashMap(getDeviceParams(4));
+        hashMap.put("roomId", str);
+        hashMap.put("key", m.a().c(ConstantUtils.STATISTICS_TIME_KEY_ROOM));
+        return hashMap;
+    }
+
+    public Map<String, Object> getExitSDKParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getGiftBoxListParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getGiftStatisticsParams(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap(getDeviceParams(5));
+        hashMap.put("markId", str);
+        hashMap.put("giftTypeId", str2);
+        hashMap.put("giftTypeName", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getGivenAwardHistoryInfoParams(String str, String str2, int i2) {
+        Map<String, Object> pageListParams = getPageListParams(i2, 100);
+        if (TextUtils.isEmpty(str)) {
+            str = String.valueOf(System.currentTimeMillis() / 1000);
+        }
+        pageListParams.put("openId", UserInfoManager.getInstance().getAppOpenId());
+        pageListParams.put("appId", UserInfoManager.getInstance().getAppId());
+        pageListParams.put("winningTime", str);
+        pageListParams.put("winningStatus", str2);
+        return pageListParams;
+    }
+
+    public Map<String, Object> getHomeStrengthTopParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("dateType", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getHomeTopParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("dateType", str);
+        hashMap.put("userId", this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getHouseSettingParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put("userIds", str);
+        hashMap.put("action", String.valueOf(i2));
+        return hashMap;
+    }
+
+    public Map<String, Object> getIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getImpressionParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorOpenId", str);
+        hashMap.put("anchorAppId", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getIncomeConsumeDetailParams(int i2, String str) {
+        Map<String, Object> userIdParams = getUserIdParams(i2);
+        userIdParams.put(Progress.DATE, str);
+        return userIdParams;
+    }
+
+    public Map<String, Object> getIncomeConsumeParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put(Progress.DATE, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getInteractTaskUpdateParams(String str, String str2, String str3, String str4, String str5) {
+        Map<String, Object> taskIdParams = getTaskIdParams(str);
+        taskIdParams.put("taskName", str2);
+        taskIdParams.put("giftMarkId", str3);
+        taskIdParams.put("giftUrl", str4);
+        taskIdParams.put("giftNum", str5);
+        return taskIdParams;
+    }
+
+    public Map<String, Object> getIntimateTaskListParams(int i2, String str, String str2) {
+        Map<String, Object> pageListParams = getPageListParams(i2, 50);
+        pageListParams.putAll(getIntimateTaskListParams(str, str2));
+        return pageListParams;
+    }
+
+    public Map<String, Object> getJudgeUserBanPostParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("userId", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveCountPageService(int i2, int i3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put("liveCount", String.valueOf(i3));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveEndEvaluationParams(String str, String str2, String str3, long j, String str4, String str5, List<String> list) {
+        Map<String, Object> ticketRoomBaseInfoParams = getTicketRoomBaseInfoParams(str, str2);
+        ticketRoomBaseInfoParams.put("chargeType", str3);
+        ticketRoomBaseInfoParams.put("score", str4);
+        ticketRoomBaseInfoParams.put("evaluationContent", str5);
+        ticketRoomBaseInfoParams.put("userName", UserInfoManager.getInstance().getUserNickname());
+        ticketRoomBaseInfoParams.put("watchDuration", String.valueOf(j));
+        if (list != null && !list.isEmpty()) {
+            ticketRoomBaseInfoParams.put("tags", b0.a(list));
+        }
+        return ticketRoomBaseInfoParams;
+    }
+
+    public Map<String, Object> getLiveEndInfoParams(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", str);
+        hashMap.put("liveId", str2);
+        hashMap.put("liveCount", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveId(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveIdCountParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("liveCount", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveInitInfoParams(String str, String str2, boolean z) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("enterWay", str2);
+        hashMap.put("needBuyTicket", z ? "1" : "0");
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveOpenListParams(int i2, int i3, int i4) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("branchChannelId", SLLiveSDK.getSingleton().ADV_CHANNEL_ID);
+        hashMap.put("type", String.valueOf(i2));
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i3));
+        hashMap.put(PAGE_SIZE, Integer.valueOf(i4));
+        return hashMap;
+    }
+
+    public Map<String, Object> getLivePopularity(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("appId", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLivePreNoticeParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("content", str);
+        hashMap.put("userId", this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveStatisticsParams(String str) {
+        HashMap hashMap = new HashMap(getDeviceParams(3));
+        hashMap.put("roomId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveStatusParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("appId", str);
+        hashMap.put("anchorId", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLiveTimeStatisticsParams(String str) {
+        HashMap hashMap = new HashMap(getDeviceParams(4));
+        hashMap.put("roomId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getLotteryTicketParams(int i2, String str, int i3) {
+        Map<String, Object> pageListParams = getPageListParams(i2);
+        pageListParams.put("userId", this.userId);
+        pageListParams.put(Progress.DATE, str);
+        pageListParams.put("lotteryTicketBalanceType", String.valueOf(i3));
+        return pageListParams;
+    }
+
+    public Map<String, Object> getMarkIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("markId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getMessageDetailParams(String str, int i2) {
+        Map<String, Object> pageListParams = getPageListParams(i2, 100);
+        pageListParams.put("liveDrawRecordId", str);
+        return pageListParams;
+    }
+
+    public Map<String, Object> getMyClanListParams(int i2, int i3) {
+        Map<String, Object> pageListParams = getPageListParams(i3);
+        pageListParams.put("liveStatus", String.valueOf(i2));
+        return pageListParams;
+    }
+
+    public Map<String, Object> getNobilityBuyParams(String str, String str2, String str3, String str4) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(ConstantUtils.NOBILITY_TYPE_ICON_KEY, str);
+        if (!TextUtils.isEmpty(str2)) {
+            hashMap.put("anchorId", str2);
+        }
+        hashMap.put("openType", str3);
+        hashMap.put("liveCount", str4);
+        return hashMap;
+    }
+
+    public Map<String, Object> getNobilityEnterHideParams(boolean z) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("isHide", z ? "1" : "0");
+        return hashMap;
+    }
+
+    public Map<String, Object> getOnLineProductListParams(int i2, String str) {
+        Map<String, Object> pageListParams = getPageListParams(i2);
+        pageListParams.put("productId", str);
+        return pageListParams;
+    }
+
+    public Map<String, Object> getOpenGuardParams(GuardItemEntity guardItemEntity, String str) {
+        HashMap hashMap = new HashMap();
+        if (guardItemEntity == null) {
+            return hashMap;
+        }
+        hashMap.put("guardId", guardItemEntity.id);
+        hashMap.put(ConstantUtils.GUARD_TYPE_ICON_KEY, guardItemEntity.type);
+        hashMap.put("anchorId", guardItemEntity.anchorId);
+        hashMap.put("price", guardItemEntity.price);
+        hashMap.put("userId", this.userId);
+        hashMap.put("guardRatio", guardItemEntity.guardRatio);
+        hashMap.put("avatar", UserInfoManager.getInstance().getAvatar());
+        hashMap.put("userName", UserInfoManager.getInstance().getUserNickname());
+        hashMap.put(ConstantUtils.EXP_GRADE_ICON_KEY, guardItemEntity.expGrade);
+        hashMap.put("liveCount", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getOperationProductParams(int i2, List<String> list) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("operation", String.valueOf(i2));
+        hashMap.put("productIds", b0.a(list));
+        j.d(list);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPageListByIdParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, this.userId);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPageListByKeyParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("key", str);
+        hashMap.put(PAGE_NUMBER, String.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPageListByLiveIdParams(String str, int i2) {
+        return getPageListByLiveIdParams(str, i2, 20);
+    }
+
+    public Map<String, Object> getPageListByShelfIdParams(String str, int i2) {
+        return getPageListByShelfIdParams(str, i2, 20);
+    }
+
+    public Map<String, Object> getPageListParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPersonalGuardInfoParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", str);
+        hashMap.put("userId", this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPlayUrlParam(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productItemId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPreStartLiveInfoParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getProductDetailListParams(String str, String str2, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productId", str);
+        hashMap.put("sortType", str2);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getProductIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getProductPreUploadParam(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Progress.FILE_NAME, str);
+        hashMap.put("md5", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getProductUploadCompleteParam(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("uploadId", str);
+        hashMap.put(LocalMediaLoader.DURATION, str2);
+        hashMap.put("fileSize", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getRankHiddenParams(boolean z) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("hidden", z ? "1" : "0");
+        return hashMap;
+    }
+
+    public Map<String, Object> getRecommendParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anonymous", str);
+        hashMap.put("liveId", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getReportLiveParams(String str, String str2, String str3, String str4, String str5) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("offenceUserId", this.userId);
+        hashMap.put("beOffenceUserId", str);
+        hashMap.put("contentCode", str2);
+        hashMap.put("content", str3);
+        hashMap.put(PictureConfig.IMAGE, str4);
+        hashMap.put("verifyCode", str5);
+        return hashMap;
+    }
+
+    public Map<String, Object> getSDKLoginParams() {
+        String appOpenId = UserInfoManager.getInstance().getAppOpenId();
+        String userNickname = UserInfoManager.getInstance().getUserNickname();
+        String userSex = UserInfoManager.getInstance().getUserSex();
+        String avatar = UserInfoManager.getInstance().getAvatar();
+        String channelToken = UserInfoManager.getInstance().getChannelToken();
+        Map<String, Object> updatePersonalInfoParams = getUpdatePersonalInfoParams(appOpenId, avatar, userNickname, userSex, UserInfoManager.getInstance().getRisk());
+        updatePersonalInfoParams.put("ntoken", channelToken);
+        return updatePersonalInfoParams;
+    }
+
+    public Map<String, Object> getScopeParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("scope", "0");
+        return hashMap;
+    }
+
+    public Map<String, Object> getSearchAnchorListParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("key", str);
+        hashMap.put("userId", this.userId);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getSearchUsersParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        if (!TextUtils.isEmpty(str)) {
+            hashMap.put("nickname", str);
+        }
+        return hashMap;
+    }
+
+    public Map<String, Object> getSendPhoneCodeParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("phone", str);
+        hashMap.put("countryCode", str2);
+        hashMap.put("methodId", "001");
+        return hashMap;
+    }
+
+    public Map<String, Object> getStarGiftAnchorListParams(String str) {
+        Map<String, Object> appIdParams = getAppIdParams();
+        appIdParams.put("markId", str);
+        return appIdParams;
+    }
+
+    public Map<String, Object> getStarGiftAnchorRankParams(String str, String str2) {
+        Map<String, Object> starGiftAnchorListParams = getStarGiftAnchorListParams(str);
+        starGiftAnchorListParams.put("anchorId", str2);
+        return starGiftAnchorListParams;
+    }
+
+    public Map<String, Object> getStarGiftUserRankParams(String str) {
+        return getStarGiftAnchorListParams(str);
+    }
+
+    public Map<String, Object> getStartLiveParams(String str, String str2, String str3, String str4, String str5, String str6, String str7, RelationLastLiveEntity relationLastLiveEntity) {
+        Map<String, Object> startLiveSubmitParams = getStartLiveSubmitParams(str4, str5, str6, str7, relationLastLiveEntity);
+        startLiveSubmitParams.put("topic", str);
+        startLiveSubmitParams.put(Progress.TAG, str2);
+        startLiveSubmitParams.put("enableLiveNotify", str3);
+        j.a("StartLive", startLiveSubmitParams);
+        return startLiveSubmitParams;
+    }
+
+    public Map<String, Object> getStartLiveSubmitParams(String str, String str2, String str3, String str4, RelationLastLiveEntity relationLastLiveEntity) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("chargeType", str);
+        hashMap.put("ticketPrice", str2);
+        hashMap.put("isAllowTicket", str3);
+        if (TextUtils.equals(str4, "1")) {
+            hashMap.put("isRelation", str4);
+            if (relationLastLiveEntity != null) {
+                hashMap.put("relationStartLiveId", relationLastLiveEntity.relationStartLiveId);
+                hashMap.put("relationStartLiveTag", relationLastLiveEntity.relationStartLiveTag);
+                hashMap.put("relationStartLiveTopic", relationLastLiveEntity.relationStartLiveTopic);
+            }
+        }
+        return hashMap;
+    }
+
+    public Map<String, Object> getStartPayLiveVerifyParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("myUserId", this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getSubmitAppealParams(String str, String str2, String str3, String str4, String str5, String str6) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveDrawRecordId", str);
+        hashMap.put("userWinningRecordId", str2);
+        hashMap.put("appealDesc", str3);
+        hashMap.put("image1", str4);
+        hashMap.put("image2", str5);
+        hashMap.put("image3", str6);
+        return hashMap;
+    }
+
+    public Map<String, Object> getSubmitProductReport(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("productId", str);
+        hashMap.put("productItemId", str2);
+        hashMap.put("reportType", str3);
+        return hashMap;
+    }
+
+    public Map<String, Object> getSwitchTicketRoomParams(String str, String str2, String str3) {
+        Map<String, Object> ticketRoomBaseInfoParams = getTicketRoomBaseInfoParams(str, str2);
+        ticketRoomBaseInfoParams.put("action", str3);
+        return ticketRoomBaseInfoParams;
+    }
+
+    public Map<String, Object> getTagPageListParams(String str, int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Progress.TAG, str);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskBoxListParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("appId", UserInfoManager.getInstance().getAppId());
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskChangeParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("taskBoxId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        if (!TextUtils.isEmpty(str)) {
+            hashMap.put("taskId", str);
+        }
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskNameTagParams(String str) {
+        HashMap hashMap = new HashMap();
+        if (!TextUtils.isEmpty(str)) {
+            hashMap.put("taskName", str);
+        }
+        j.d(hashMap);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskStatusUpdateParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        hashMap.put("action", getStatusAction(str2));
+        return hashMap;
+    }
+
+    public Map<String, Object> getTaskTagDelParams(List<String> list) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("taskIdListString", b0.a(list));
+        return hashMap;
+    }
+
+    public Map<String, Object> getThermometerBombParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", str);
+        hashMap.put("userAppId", UserInfoManager.getInstance().getAppId());
+        return hashMap;
+    }
+
+    public Map<String, Object> getTicketRoomBaseInfoParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("liveCount", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTrumpetSendParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("content", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTrumpetSendUpdateTrumpetClickCountParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getTurntableAwardInfoParams(String str, boolean z) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("type", z ? "20" : "1");
+        return hashMap;
+    }
+
+    public Map<String, Object> getTurntableDrawParams(String str, boolean z, int i2, String str2) {
+        Map<String, Object> turntableAwardInfoParams = getTurntableAwardInfoParams(str, z);
+        turntableAwardInfoParams.put("drawTimes", String.valueOf(i2));
+        turntableAwardInfoParams.put(LitePalParser.NODE_VERSION, str2);
+        return turntableAwardInfoParams;
+    }
+
+    public Map<String, Object> getTurntableDrawRecordParams(int i2, String str) {
+        Map<String, Object> pageListParams = getPageListParams(i2, 30);
+        pageListParams.put("dateStr", str);
+        return pageListParams;
+    }
+
+    public Map<String, Object> getTurntableLuckValueList(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUpdateAvatarParams(String str) {
+        return getUpdatePersonalInfoParams(getUpdateUserId(), str, UserInfoManager.getInstance().getUserNickname(), UserInfoManager.getInstance().getUserSex(), UserInfoManager.getInstance().getRisk());
+    }
+
+    public Map<String, Object> getUpdateImpressionParams(String str, String str2, String str3, String str4) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorOpenId", str);
+        hashMap.put("anchorAppId", str2);
+        hashMap.put("increment", str3);
+        hashMap.put("decrement", str4);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUpdateIsRiskParams(String str) {
+        return getUpdatePersonalInfoParams(getUpdateUserId(), UserInfoManager.getInstance().getAvatar(), UserInfoManager.getInstance().getUserNickname(), UserInfoManager.getInstance().getUserSex(), str);
+    }
+
+    public Map<String, Object> getUpdateNicknameParams(String str) {
+        return getUpdatePersonalInfoParams(getUpdateUserId(), UserInfoManager.getInstance().getAvatar(), str, UserInfoManager.getInstance().getUserSex(), UserInfoManager.getInstance().getRisk());
+    }
+
+    public Map<String, Object> getUpdateSexParams(String str) {
+        return getUpdatePersonalInfoParams(getUpdateUserId(), UserInfoManager.getInstance().getAvatar(), UserInfoManager.getInstance().getUserNickname(), str, UserInfoManager.getInstance().getRisk());
+    }
+
+    public Map<String, Object> getUploadLiveCoverParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("liveCoverUrl", str);
+        hashMap.put("recomCoverUrl", "");
+        return hashMap;
+    }
+
+    public Map<String, Object> getUseCarParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("uniqueId", str);
+        hashMap.put("isUsed", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserCardInfoParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserCardParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserCheckTicketParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserCommitIntimateParams(String str, String str2, String str3, String str4, String str5) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("taskName", str2);
+        hashMap.put("giftMarkId", str3);
+        hashMap.put("giftPrice", str4);
+        hashMap.put("giftNum", str5);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserIdByIdParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put(Transition.MATCH_ID_STR, this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserIdParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserLiveActionParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put("enterType", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserOverParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("memberId", this.userId);
+        hashMap.put("methodId", "006");
+        return hashMap;
+    }
+
+    public Map<String, Object> getVideoLinkUserConnectSuccessParams(String str, String str2, String str3) {
+        Map<String, Object> liveIdCountParams = getLiveIdCountParams(str, str2);
+        liveIdCountParams.put("rtcRoomId", str3);
+        return liveIdCountParams;
+    }
+
+    public Map<String, Object> getVideoRoomAcceptParams(String str, String str2, boolean z) {
+        Map<String, Object> liveIdCountParams = getLiveIdCountParams(str, str2);
+        liveIdCountParams.put("isAccept", z ? "1" : "0");
+        return liveIdCountParams;
+    }
+
+    public Map<String, Object> getVipSeatListParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getWatchHistoryParams(String str, long j) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put(LocalMediaLoader.DURATION, String.valueOf(j));
+        return hashMap;
+    }
+
+    public Map<String, Object> getWebSocketAddressParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("enterType", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getYYLinkActionMenuParams(String str, String str2, String str3) {
+        Map<String, Object> liveIdCountParams = getLiveIdCountParams(str, str2);
+        liveIdCountParams.put("targetUserId", str3);
+        return liveIdCountParams;
+    }
+
+    public Map<String, Object> getYYLinkMicParams() {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", this.userId);
+        hashMap.put("channelName", "ROOM1");
+        return hashMap;
+    }
+
+    public Map<String, Object> getYYLinkMuteSeatParams(String str, String str2, String str3, int i2) {
+        Map<String, Object> yYLinkActionMenuParams = getYYLinkActionMenuParams(str, str2, str3);
+        yYLinkActionMenuParams.put("isQuiet", String.valueOf(i2));
+        j.d(yYLinkActionMenuParams);
+        return yYLinkActionMenuParams;
+    }
+
+    public Map<String, Object> getPageListByLiveIdParams(String str, int i2, int i3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, Integer.valueOf(i3));
+        return hashMap;
+    }
+
+    public Map<String, Object> getPageListByShelfIdParams(String str, int i2, int i3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("shelfId", str);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, Integer.valueOf(i3));
+        return hashMap;
+    }
+
+    public Map<String, Object> getAppIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("appId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getIncomeConsumeDetailParams(int i2, String str, boolean z) {
+        Map<String, Object> userIdParams = getUserIdParams(i2);
+        userIdParams.put(Progress.DATE, str);
+        userIdParams.put("isFree", z ? "1" : "0");
+        return userIdParams;
+    }
+
+    public Map<String, Object> getIntimateTaskListParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("liveId", str);
+        hashMap.put("tab", str2);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUserIdParams(int i2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", this.userId);
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, 20);
+        return hashMap;
+    }
+
+    public Map<String, Object> getContributionListParams(String str, String str2) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", str2);
+        hashMap.put("dateType", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getPageListParams(int i2, int i3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put(PAGE_NUMBER, Integer.valueOf(i2));
+        hashMap.put(PAGE_SIZE, Integer.valueOf(i3));
+        return hashMap;
+    }
+
+    public Map<String, Object> getTicketRoomBaseInfoParams(String str, String str2, boolean z, int i2) {
+        Map<String, Object> ticketRoomBaseInfoParams = getTicketRoomBaseInfoParams(str, str2);
+        ticketRoomBaseInfoParams.put("sort", z ? "up" : "down");
+        ticketRoomBaseInfoParams.put(PAGE_NUMBER, Integer.valueOf(i2));
+        ticketRoomBaseInfoParams.put(PAGE_SIZE, 20);
+        return ticketRoomBaseInfoParams;
+    }
+
+    public Map<String, Object> getAnchorIdParams(String str) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("anchorId", str);
+        return hashMap;
+    }
+
+    public Map<String, Object> getUploadLiveCoverParams(String str, String str2, String str3) {
+        HashMap hashMap = new HashMap();
+        hashMap.put("userId", str);
+        hashMap.put("liveCoverUrl", str2);
+        hashMap.put("recomCoverUrl", str3);
+        return hashMap;
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_comment_report" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="280.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/text_main_16_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="未成年人警告！" />
+    <TextView android:textAppearance="@style/text_66_14_regular" android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/minor_warning_tips" android:lineSpacingExtra="4.0dip" />
+    <TextView android:textAppearance="@style/text_red_14_regular" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="限18歲以上及願意接受者方可進入" />
+    <TextView android:textAppearance="@style/text_66_14_regular" android:id="@id/tv_tips_en" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/minor_warning_tips_en" />
+    <TextView android:textAppearance="@style/text_66_14_regular" android:id="@id/tv_tips_jp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/minor_warning_tips_jp" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:layout_marginBottom="20.0dip">
+        <TextView android:textAppearance="@style/text_main_16_regular" android:id="@id/tv_full_18" android:background="@drawable/bg_button_box" android:paddingLeft="30.0dip" android:paddingTop="7.0dip" android:paddingRight="30.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="已满18" android:singleLine="true" />
+        <TextView android:textAppearance="@style/text_main_16_regular" android:id="@id/tv_under_18" android:background="@drawable/bg_button_box" android:paddingLeft="30.0dip" android:paddingTop="7.0dip" android:paddingRight="30.0dip" android:paddingBottom="7.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="未满18" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

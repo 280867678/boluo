@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:id="@id/nsv_scroll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:id="@id/fl_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <com.seven.movie.user.widget.FeedBackInputView android:id="@id/fbiv_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" />
+            <com.seven.movie.user.widget.FeedBackUploadView android:id="@id/fbuv_upload" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+            <TextView android:id="@id/tv_submit" android:layout_marginTop="40.0dip" android:layout_marginBottom="40.0dip" android:text="提交" style="@style/btn_nomal" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

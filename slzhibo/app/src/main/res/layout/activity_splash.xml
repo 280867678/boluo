@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_splash" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/splash" android:scaleType="fitXY" />
+    <LinearLayout android:gravity="center" android:id="@id/ll_splash_ad_time" android:background="@mipmap/splash_ic_time" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="25.0dip" android:layout_marginRight="@dimen/public_mar_right_12dp" android:layout_alignParentRight="true">
+        <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/public_white" android:id="@id/tv_splash_ad_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

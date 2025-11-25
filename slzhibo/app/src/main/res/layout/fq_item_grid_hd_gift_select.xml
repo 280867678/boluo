@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.slzhibo.library.ui.view.widget.SquareWidthRelativeLayout android:id="@id/ll_item_layout" android:background="@drawable/fq_hd_shape_gift_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.slzhibo.library.ui.view.widget.SquareLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_item_logo" android:layout_width="32.0dip" android:layout_height="32.0dip" android:scaleType="centerCrop" />
+        <TextView android:textSize="10.0sp" android:textColor="#ff383838" android:ellipsize="end" android:id="@id/tv_item_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="2.0dip" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="10.0sp" android:textColor="#ff9f9f9f" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_item_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:maxLines="1" android:includeFontPadding="false" />
+    </com.slzhibo.library.ui.view.widget.SquareLinearLayout>
+    <ImageView android:id="@id/iv_selected" android:visibility="invisible" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_margin="2.0dip" android:src="@drawable/fq_ic_hd_lottery_check_selected" android:layout_alignParentRight="true" />
+</com.slzhibo.library.ui.view.widget.SquareWidthRelativeLayout>

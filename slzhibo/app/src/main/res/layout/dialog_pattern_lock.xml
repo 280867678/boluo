@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/text_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:layout_marginBottom="9.0dip" android:text="设置启动密码" />
+    <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:textSize="14.0sp" android:textColor="@color/theme" android:id="@id/text_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:text="输入手势密码" />
+            <com.andrognito.patternlockview.PatternLockView android:id="@id/pattern_lock" android:layout_width="320.0dip" android:layout_height="320.0dip" app:correctStateColor="@color/theme" app:normalStateColor="@color/text_9f" app:pathWidth="6.0dip" app:wrongStateColor="@color/text_red" />
+        </LinearLayout>
+        <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_fun1" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="50.0dip">
+            <TextView android:textSize="17.0sp" android:textColor="@color/theme" android:gravity="center" android:id="@id/text_reset" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="重设" android:layout_weight="1.0" />
+            <View android:id="@id/view_line" android:background="@color/text_9f" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="30.0dip" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/text_66" android:gravity="center" android:id="@id/text_back" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="返回" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/layout_fun2" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/theme" android:gravity="center" android:id="@id/text_forget" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="忘记密码了？" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.marquee.MarqueeLayout android:id="@id/ml_layout" android:background="@color/marquee_view_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_32dp" />
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/dp88" android:layout_width="fill_parent" android:layout_height="88.0dip">
+        <include layout="@layout/include_home_float_header" />
+    </LinearLayout>
+</LinearLayout>

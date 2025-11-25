@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="right" android:id="@id/iv_best_q" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="48.0dip" android:src="@mipmap/commu_req_comment_ba" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <com.seven.movie.commonres.widget.avatar.AvatarView android:id="@id/iv_item_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" app:avatar_width="32.0dip" />
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip">
+                <TextView android:textAppearance="@style/text_main_12_regular" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textAppearance="@style/text_99_11_regular" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+            </LinearLayout>
+            <androidx.legacy.widget.Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_theme1_12_bold" android:layout_gravity="center" android:id="@id/tv_best" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最佳推片" style="@style/button_my_req_ba" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_item_del" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_toLeftOf="@id/ll_item_comment_is_like">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_comment_del" />
+                <TextView android:textAppearance="@style/text_cc_10_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="删除" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_item_is_like" android:layout_width="28.0dip" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true">
+                <ImageView android:id="@id/iv_item_is_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_comment_like_gray" />
+                <TextView android:textAppearance="@style/text_red_10_regular" android:id="@id/tv_item_is_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <com.seven.movie.commonres.widget.HorizontalRecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="54.0dip" android:overScrollMode="never" />
+</LinearLayout>

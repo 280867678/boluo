@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_avatar_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <FrameLayout android:id="@id/root_big" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:background="@drawable/fq_shape_live_gradient_shadow_top_bg" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_close_call" android:visibility="visible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="38.0dip" android:src="@drawable/fq_ic_ml_quit_w" android:layout_alignParentRight="true" android:layout_marginEnd="15.0dip" />
+    <RelativeLayout android:id="@id/rl_control_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.slzhibo.library.ui.view.custom.MLVideoCallTopView android:id="@id/view_top" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <com.slzhibo.library.ui.view.custom.LiveAnimationView android:id="@id/live_anim_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/fq_ml_warm_reminder_text" android:id="@id/tv_warning_tips" android:background="@drawable/fq_shape_msg_bg_gray" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="@string/fq_ml_video_calling_warning_tips" android:layout_above="@id/view_bottom" android:lineSpacingExtra="1.1999817dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="100.0dip" />
+        <com.slzhibo.library.ui.view.custom.MLMLVideoCallBottomView android:id="@id/view_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:layout_alignParentBottom="true" />
+        <com.slzhibo.library.ui.view.custom.BluetoothVerticalSeekBar android:id="@id/bvsb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_marginBottom="60.0dip" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <com.slzhibo.library.ui.view.custom.MLBalanceDeficiencyView android:id="@id/bd_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.slzhibo.library.ui.view.custom.VideoSmallWindowView android:id="@id/vs_video_small_window_view" android:layout_width="96.0dip" android:layout_height="133.0dip" android:layout_marginTop="117.0dip" android:layout_marginRight="20.0dip" android:layout_alignParentRight="true" />
+</RelativeLayout>

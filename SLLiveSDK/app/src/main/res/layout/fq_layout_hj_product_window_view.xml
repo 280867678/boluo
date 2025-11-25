@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="@dimen/fq_hj_float_window_big_width" android:layout_height="@dimen/fq_hj_float_window_big_height">
+    <RelativeLayout android:id="@+id/rl_hj_top_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="10sp" android:textColor="#fe241f" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_hot_selling" android:drawableLeft="@drawable/fq_ic_hj_hot_label" android:drawablePadding="4dp"/>
+        <ImageView android:id="@+id/iv_hj_close" android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/fq_ic_hj_window_close" android:layout_alignParentRight="true" android:layout_centerVertical="true"/>
+    </RelativeLayout>
+    <ImageView android:id="@+id/iv_hj_hot_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="4dp" android:scaleType="centerCrop" android:layout_above="@+id/tv_hj_product_name" android:layout_below="@+id/rl_hj_top_bg"/>
+    <com.slzhibo.library.ui.view.widget.AutoMarqueeTextView
+        android:textSize="10dp" android:textColor="@color/fq_text_black" android:gravity="center_vertical" android:id="@+id/tv_hj_product_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:includeFontPadding="false" android:layout_alignParentBottom="true"/>
+</merge>

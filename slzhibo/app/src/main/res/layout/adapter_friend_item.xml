@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="68.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.avatar.AvatarView android:id="@id/iv_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" app:avatar_width="43.0dip" />
+    <TextView android:textSize="14.0dip" android:textColor="@color/text_title" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="11.0dip" android:text="用户名123456" android:layout_weight="1.0" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/selector_search_result_tab" android:gravity="center" android:id="@id/tv_attention" android:background="@drawable/follower_select_bg" android:layout_width="64.0dip" android:layout_height="24.0dip" android:layout_marginRight="24.0dip" android:text="已关注" />
+</LinearLayout>

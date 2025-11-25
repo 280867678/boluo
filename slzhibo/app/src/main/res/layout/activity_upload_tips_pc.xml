@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.0dip" android:layout_marginTop="80.0dip" android:layout_marginRight="36.0dip" android:text="进入PC上传系统，请在电脑浏览器输入网址" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:id="@id/tvWebsite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_below="@id/tvName" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/text_button_change" android:gravity="center" android:id="@id/tvScan" android:background="@drawable/btn_white_nomal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="48.0dip" android:text="扫一扫" android:layout_alignParentBottom="true" />
+</RelativeLayout>

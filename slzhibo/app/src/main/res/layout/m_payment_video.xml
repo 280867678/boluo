@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/tv_payment_bg" android:layout_width="fill_parent" android:layout_height="36.0dip">
+        <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="确认支付" android:layout_centerInParent="true" />
+        <RelativeLayout android:id="@id/rlBack" android:paddingLeft="14.0dip" android:paddingTop="8.0dip" android:paddingRight="14.0dip" android:paddingBottom="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/common_bottom_pop_close" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_33" android:id="@id/tvTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="24.0dip" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/text_red" android:id="@id/tvPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/text_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="元" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <TextView android:textSize="16.0dip" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tvUploadVideo" android:background="@drawable/bg_button_box" android:layout_width="110.0dip" android:layout_height="36.0dip" android:layout_marginRight="60.0dip" android:text="上传短视频" />
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_button_change" android:gravity="center" android:id="@id/tvPayment" android:background="@drawable/tv_potato_pay_bg" android:layout_width="110.0dip" android:layout_height="36.0dip" android:text="确认支付" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <ImageView android:id="@id/ivAgree" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="4.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_rb_nor_gray" />
+            <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_33" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="直接扣款，不再提示" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_99" android:layout_gravity="center" android:id="@id/tvTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="12.0dip" android:text="＊朋友都可以上传短视频，分享你的性福生活" />
+    </LinearLayout>
+</LinearLayout>

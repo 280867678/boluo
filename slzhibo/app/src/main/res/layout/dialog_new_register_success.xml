@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="270.0dip" android:layout_height="465.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@mipmap/pop_reg_done_bg" android:layout_width="270.0dip" android:layout_height="388.0dip">
+        <TextView android:textSize="@dimen/public_font_18sp" android:textColor="#fffff4d0" android:id="@id/tv_register" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:text="邀请好友注册" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/public_font_18sp" android:textColor="#fffff4d0" android:id="@id/tv_provilege" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="您将获得更多特权" android:layout_below="@id/tv_register" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/public_font_18sp" android:textColor="@color/theme" android:id="@id/tv_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_below="@id/tv_provilege" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/pop_reg_done_btn_share" android:layout_above="@id/iv_privilege" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_privilege" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="20.0dip" android:src="@mipmap/pop_reg_done_btn_privilege" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/iv_close" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="30.0dip" android:src="@mipmap/common_pop_close" />
+</LinearLayout>

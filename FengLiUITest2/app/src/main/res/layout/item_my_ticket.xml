@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_rectangle_color_white_corner_5" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_80dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_30dp">
+        <ImageView android:id="@id/img_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:gravity="end" android:id="@id/tv_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end" android:id="@id/img_status" android:layout_width="@dimen/dimen_50dp" android:layout_height="@dimen/dimen_50dp" android:scaleType="fitCenter" />
+</FrameLayout>

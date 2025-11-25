@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/fl_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/rl_title_tab_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+                <RelativeLayout android:id="@id/rl_indicator_bg" android:layout_width="fill_parent" android:layout_height="@dimen/fq_live_home_tab_height">
+                    <com.slzhibo.library.ui.view.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="10.0dip" android:layout_toLeftOf="@id/iv_rank" />
+                    <ImageView android:id="@id/iv_rank" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="20.0dip" android:src="@drawable/fq_ic_ml_home_rank" android:layout_toLeftOf="@id/iv_search" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/iv_search" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="15.0dip" android:src="@drawable/fq_ic_ml_home_search_g" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </RelativeLayout>
+        <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/fq_live_home_margin_bottom" android:layout_below="@id/rl_title_tab_bg" android:overScrollMode="never" />
+    </RelativeLayout>
+</LinearLayout>

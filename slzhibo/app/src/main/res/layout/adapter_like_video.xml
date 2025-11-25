@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/rl_video" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout_info" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="2.0dip">
+        <ImageView android:id="@id/iv_video" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <View android:background="@drawable/view_video_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/iv_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginBottom="6.0dip" android:src="@mipmap/iv_cover_like" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="11.0dip" android:textColor="@color/white" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginBottom="7.0dip" android:text="xxxx" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/iv_like" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:id="@id/layout_del" android:background="@color/underline" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_width="56.0dip" android:layout_height="56.0dip" android:src="@mipmap/iv_tag_del" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_f5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_view_common_title" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_white_corner_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_12dp" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_exchange" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:background="@mipmap/ic_exchange_code" android:padding="@dimen/dimen_1dp" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_write_exchange_code" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <ImageView android:layout_width="@dimen/dimen_5dp" android:layout_height="@dimen/dimen_5dp" android:src="@mipmap/ic_arrow_right_gray_small" android:scaleType="fitCenter" />
+        </LinearLayout>
+        <View style="@style/gray_line" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_invite_code" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:background="@mipmap/ic_invite_code" android:padding="@dimen/dimen_1dp" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_write_invite_code" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_invite_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <ImageView android:layout_width="@dimen/dimen_5dp" android:layout_height="@dimen/dimen_5dp" android:src="@mipmap/ic_arrow_right_gray_small" android:scaleType="fitCenter" />
+        </LinearLayout>
+        <View style="@style/gray_line" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_mod_pwd" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="@dimen/dimen_1dp" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_mod_pwd" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_mod_pwd" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <ImageView android:layout_width="@dimen/dimen_5dp" android:layout_height="@dimen/dimen_5dp" android:src="@mipmap/ic_arrow_right_gray_small" android:scaleType="fitCenter" />
+        </LinearLayout>
+        <View style="@style/gray_line" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_clear_cache" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="@dimen/dimen_1dp" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_clear_cache" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_clear_cache" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <ImageView android:layout_width="@dimen/dimen_5dp" android:layout_height="@dimen/dimen_5dp" android:src="@mipmap/ic_arrow_right_gray_small" android:scaleType="fitCenter" />
+        </LinearLayout>
+        <View style="@style/gray_line" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_version_check" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:padding="@dimen/dimen_1dp" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_version_check" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_version_check" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/str_version_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_5dp" android:layout_marginEnd="@dimen/dimen_5dp" />
+            <ImageView android:layout_width="@dimen/dimen_5dp" android:layout_height="@dimen/dimen_5dp" android:src="@mipmap/ic_arrow_right_gray_small" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_banner_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="-12.0dip" android:layout_marginRight="-12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="0.0dip" app:cardCornerRadius="0.0dip" app:cardElevation="0.0dip">
+        <com.ms.banner.Banner android:id="@id/banner_ad" android:layout_width="fill_parent" android:layout_height="176.0dip" app:arc_height="0.0dip" app:indicator_drawable_selected="@mipmap/home_banner_dot_light" app:indicator_drawable_unselected="@mipmap/home_banner_dot_dark" app:indicator_height="5.0dip" app:indicator_margin="0.0dip" app:indicator_padding="2.0dip" app:indicator_width="5.0dip" app:title_textcolor="@color/white" app:title_textsize="15.0sp" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.seven.movie.commonres.widget.filter.FilterLabelView android:id="@id/flv_movie_filter" android:paddingLeft="@dimen/public_pad_horizontal_12dp" android:paddingRight="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.5dip" />
+            <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_line" android:layout_marginTop="@dimen/dp_10" />
+            <fragment android:name="com.seven.movie.actress.mvp.ui.fragment.ActressListFragment" android:id="@id/movie_list_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

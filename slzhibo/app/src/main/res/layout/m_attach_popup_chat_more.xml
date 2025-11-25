@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_triangle" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginLeft="84.0dip" android:layout_marginTop="-6.0dip" android:layout_marginRight="16.0dip" android:src="@drawable/chat_more_triangle_up" />
+    <com.flyco.roundview.RoundLinearLayout android:orientation="vertical" android:layout_width="108.0dip" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" app:rv_backgroundColor="@color/color_main" app:rv_cornerRadius="4.0dip">
+        <TextView android:textAppearance="@style/text_white_14_regular_80" android:id="@id/tv_chat_more_from_user" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看详情" />
+        <View android:background="@color/color_333" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_chat_more_blackout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/text_white_14_regular_80" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="拉黑" />
+            <com.seven.movie.commonres.widget.SwitchButton android:layout_gravity="center" android:id="@id/sb_chat_more_blackout" android:layout_width="40.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:checked="false" style="@style/SwitchButtonStyle" />
+        </LinearLayout>
+        <View android:background="@color/color_333" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        <TextView android:textAppearance="@style/text_white_14_regular_80" android:id="@id/tv_chat_more_report" android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="举报" />
+    </com.flyco.roundview.RoundLinearLayout>
+</LinearLayout>

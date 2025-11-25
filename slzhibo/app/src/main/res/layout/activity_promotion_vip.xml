@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" app:cardBackgroundColor="@color/promotion_vip_bg" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <androidx.cardview.widget.CardView android:layout_width="136.0dip" android:layout_height="136.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" app:cardBackgroundColor="@color/theme2" app:cardCornerRadius="4.0dip">
+                        <ImageView android:layout_gravity="center" android:id="@id/iv_share_vip_qrcode" android:background="@color/white" android:layout_width="120.0dip" android:layout_height="120.0dip" />
+                    </androidx.cardview.widget.CardView>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="16.0dip">
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <ImageView android:layout_width="@dimen/dp20" android:layout_height="@dimen/dp20" android:src="@mipmap/common_logo_1" />
+                            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/public_app_name" />
+                        </LinearLayout>
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_9f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="我的邀请码" />
+                        <TextView android:textSize="20.0sp" android:textColor="@color/color_66" android:id="@id/tv_share_vip_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="R1JK20" />
+                        <com.flyco.roundview.RoundTextView android:textSize="12.0sp" android:textColor="@color/text_33" android:id="@id/btn_share_vip_copy" android:paddingLeft="8.0dip" android:paddingTop="2.0dip" android:paddingRight="8.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="复制" app:rv_backgroundColor="@color/black_transparent_10" app:rv_cornerRadius="4.0dip" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_9f" android:id="@id/tv_share_vip_desc_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="注册填写我的邀请码送1天VIP" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_9f" android:id="@id/tv_share_vip_desc_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(2020.4.8前注册再送1天VIP)" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="24.0dip">
+                <TextView android:textSize="14.0dip" android:textColor="@color/text_button_change" android:gravity="center_horizontal" android:id="@id/iv_copy_link" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="复制推广链接" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/text_button_change" android:gravity="center_horizontal" android:id="@id/iv_scan_code" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="保存二维码" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/promotion_vip_text" android:paddingBottom="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="24.0dip" android:text="保存二维码需要您允许使用应用权限后，保存后请至您手机上的相册内查看。" />
+            <View android:background="#fff7f8f8" android:layout_width="fill_parent" android:layout_height="8.0dip" />
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/account_balance" android:gravity="center_horizontal" android:id="@id/tv_share_vip_desc" android:paddingTop="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip" android:scaleType="fitXY" />
+            <LinearLayout android:orientation="vertical" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:id="@id/tv_today_invitation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:text="今日推广成功人数：4人" />
+                <com.seven.movie.commonres.view.PromotionProgressView android:id="@id/ppv_progress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="16.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="如何获得免费VIP" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="1.将推广链接发给好友，或是保存二维码后发给好友。" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="2.好友通过链接或是二维码下载并安装。" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/text_66" android:id="@id/tv_give_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/promotion_vip_days" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/color_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="＊注意！好友注册时必须确认是否有填写您的专属邀请码，若未填写您的邀请码，则无法获得奖励！" android:lineSpacingExtra="8.0dip" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/text_66" android:id="@id/tv_desc_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/promotion_vip_more_days" />
+                <TextView android:textSize="13.0dip" android:textColor="@color/text_66" android:id="@id/tv_desc_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="5.无限叠加赠送VIP天数，邀请越多送越多" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="30.0dip">
+                <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="8.0dip" android:text="VIP特权" />
+                <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="88.0dip" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/prom_vip_unlimitedviewing" />
+                        <TextView android:textSize="12.0dip" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="无限观影" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="88.0dip" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/prom_vip_unlimiteddownload" />
+                        <TextView android:textSize="12.0dip" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="无限缓存" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_vip_live" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="88.0dip" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/prom_vip_live" />
+                        <TextView android:textSize="12.0dip" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="观看直播" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="88.0dip" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/prom_vip_wait" />
+                        <TextView android:textSize="12.0dip" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="敬请期待" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="88.0dip" android:layout_weight="1.0">
+                        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/prom_vip_speed" />
+                        <TextView android:textSize="12.0dip" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="倍速播放" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

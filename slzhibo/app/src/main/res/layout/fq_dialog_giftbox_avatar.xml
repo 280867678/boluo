@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/fq_shape_dialog_white_corner_bg" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="16.0dip" android:paddingBottom="25.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_finish" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_achieve_close_black" android:layout_alignParentRight="true" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_colorBlack" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/iv_avatar" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorBlack" android:gravity="center" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:text="@string/fq_not_start" android:layout_below="@id/tv_name" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_gray66" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/fq_giftbox_tips" android:layout_below="@id/tv_tips" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/iv_avatar" android:layout_width="68.0dip" android:layout_height="68.0dip" android:src="@drawable/fq_ic_placeholder_avatar" android:layout_below="@id/iv_finish" android:layout_centerHorizontal="true" />
+</RelativeLayout>

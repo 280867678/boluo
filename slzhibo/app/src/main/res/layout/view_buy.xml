@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_66" android:gravity="right" android:layout_gravity="center" android:id="@id/tv_name" android:layout_width="65.0dip" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="12.0dip" />
+    <RelativeLayout android:layout_gravity="center" android:background="@drawable/edt_color_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="30.0dip">
+        <EditText android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:id="@id/edt_text" android:background="@null" android:paddingLeft="12.0dip" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="" android:singleLine="true" android:inputType="text" />
+        <com.seven.movie.commonres.widget.BankCardNumEditText android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:id="@id/edt_bank_text" android:background="@null" android:paddingLeft="12.0dip" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="23" android:inputType="number" />
+        <TextView android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:id="@id/tv_text" android:paddingLeft="12.0dip" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <RelativeLayout android:id="@id/rl_expand" android:layout_width="36.0dip" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/dtl_int_ic_unfold" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

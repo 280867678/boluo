@@ -1,0 +1,11 @@
+package com.slzhibo.library.ui.view.iview;
+
+import com.slzhibo.library.base.BaseView;
+
+public interface ICarMallDetailView extends BaseView {
+    void onBuyCarSuccess(String str, String str2);
+
+    void onUserOverFail();
+
+    void onUserOverSuccess(String str);
+}

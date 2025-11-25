@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorWhite" android:id="@id/tv_command_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageView android:id="@id/iv_close" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/fq_ic_ly_command_close" android:layout_alignParentRight="true" />
+    <ProgressBar android:id="@id/progressBar" android:layout_width="fill_parent" android:layout_height="12.0dip" android:layout_marginTop="10.0dip" android:progress="50" android:progressDrawable="@drawable/fq_ly_progressbar_task" android:layout_below="@id/tv_command_name" style="?android:progressBarStyleHorizontal" />
+</merge>

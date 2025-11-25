@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_title" android:background="@mipmap/actress_nav_bg_1" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="68.0dip" app:layout_collapseMode="pin" app:sb_title="title" />
+    <include android:visibility="gone" layout="@layout/include_line_no_padding" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/abl_actress" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Design.AppBarLayout">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar_title" android:background="@mipmap/actress_nav_bg_2" android:layout_width="fill_parent" android:layout_height="wrap_content" app:contentInsetStart="0.0dip" app:layout_scrollFlags="enterAlwaysCollapsed|scroll" app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.flyco.roundview.RoundRelativeLayout android:id="@id/rl_search" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="16.0dip" app:rv_backgroundColor="@color/public_white" app:rv_cornerRadius="16.0dip">
+                        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginRight="4.0dip" android:src="@mipmap/common_nav_search_gray" android:layout_toLeftOf="@id/tv_search" android:layout_centerVertical="true" />
+                        <TextView android:textAppearance="@style/text_99_12_regular" android:gravity="center" android:id="@id/tv_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="输入标题查找该女优出演的影片" android:layout_centerInParent="true" />
+                    </com.flyco.roundview.RoundRelativeLayout>
+                    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="4.0dip" app:cardCornerRadius="8.0dip" app:cardElevation="0.0dip">
+                        <LinearLayout android:orientation="vertical" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip">
+                                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_head" android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@mipmap/air_img_avatar" app:civ_border_color="@color/theme" app:civ_border_width="1.0dip" />
+                                    <ImageView android:id="@id/iv_vip" android:visibility="gone" android:layout_width="52.0dip" android:layout_height="28.0dip" android:layout_marginTop="44.0dip" android:src="@mipmap/common_tag_svip" android:layout_centerHorizontal="true" />
+                                </RelativeLayout>
+                                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_weight="1.0">
+                                    <TextView android:textSize="18.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="13.0dip" android:singleLine="true" />
+                                    <TextView android:textSize="14.0sp" android:textColor="@color/text_66" android:id="@id/tv_age" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+                                </LinearLayout>
+                                <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/rl_collection" android:background="@drawable/btn_jump_nomal" android:visibility="visible" android:layout_width="76.0dip" android:layout_height="32.0dip" android:layout_marginRight="13.0dip">
+                                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                        <ImageView android:layout_gravity="center" android:id="@id/iv_collection" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:src="@mipmap/common_btn_ic_hook" />
+                                        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/theme" android:id="@id/tv_collection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                                    </LinearLayout>
+                                </RelativeLayout>
+                            </LinearLayout>
+                            <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="13.0dip" android:layout_marginBottom="4.0dip">
+                                <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_title" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_works" android:background="@drawable/vod_number_background" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                <androidx.legacy.widget.Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                                <TextView android:textAppearance="@style/text_main_12_regular" android:layout_gravity="center" android:id="@id/tv_more" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看更多" android:drawableRight="@mipmap/common_arrow_12_gray" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+            </androidx.appcompat.widget.Toolbar>
+            <RelativeLayout android:id="@id/rl_actress" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/sm_actress" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="8.0dip" android:layout_centerInParent="true" style="@style/actress_tab_style" />
+            </RelativeLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_actress" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:keepScreenOn="true">
+
+<!--    <androidx.appcompat.widget.AppCompatImageView-->
+<!--        android:id="@+id/iv_avatar_cover"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:scaleType="centerCrop" />-->
+
+<!--    <FrameLayout-->
+<!--        android:id="@+id/root_big"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent" />-->
+
+<!--    <View-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="120dp"-->
+<!--        android:background="@drawable/fq_shape_live_gradient_shadow_top_bg" />-->
+
+<!--    <androidx.appcompat.widget.AppCompatImageView-->
+<!--        android:id="@+id/iv_close_call"-->
+<!--        android:layout_width="24dp"-->
+<!--        android:layout_height="24dp"-->
+<!--        android:layout_alignParentRight="true"-->
+<!--        android:layout_marginTop="38dp"-->
+<!--        android:layout_marginEnd="15dp"-->
+<!--        android:src="@drawable/fq_ic_ml_quit_w"-->
+<!--        android:visibility="visible" />-->
+
+<!--    <RelativeLayout-->
+<!--        android:id="@+id/rl_control_layout"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent">-->
+
+<!--        <com.slzhibo.library.ui.view.custom.MLVideoCallTopView-->
+<!--            android:id="@+id/view_top"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content" />-->
+
+<!--        <com.slzhibo.library.ui.view.custom.LiveAnimationView-->
+<!--            android:id="@+id/live_anim_view"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent" />-->
+
+<!--        <TextView-->
+<!--            android:id="@+id/tv_warning_tips"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_above="@+id/view_bottom"-->
+<!--            android:layout_marginStart="10dp"-->
+<!--            android:layout_marginEnd="100dp"-->
+<!--            android:layout_marginBottom="20dp"-->
+<!--            android:background="@drawable/fq_shape_msg_bg_gray"-->
+<!--            android:lineSpacingExtra="1.2dp"-->
+<!--            android:text="@string/fq_ml_video_calling_warning_tips"-->
+<!--            android:textColor="@color/fq_ml_warm_reminder_text"-->
+<!--            android:textSize="13sp" />-->
+
+<!--        <com.slzhibo.library.ui.view.custom.MLMLVideoCallBottomView-->
+<!--            android:id="@+id/view_bottom"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginBottom="12dp" />-->
+
+<!--        <com.slzhibo.library.ui.view.custom.BluetoothVerticalSeekBar-->
+<!--            android:id="@+id/bvsb"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignParentRight="true"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginRight="8dp"-->
+<!--            android:layout_marginBottom="60dp" />-->
+<!--    </RelativeLayout>-->
+
+<!--    <com.slzhibo.library.ui.view.custom.MLBalanceDeficiencyView-->
+<!--        android:id="@+id/bd_view"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent" />-->
+
+<!--    <com.slzhibo.library.ui.view.custom.VideoSmallWindowView-->
+<!--        android:id="@+id/vs_video_small_window_view"-->
+<!--        android:layout_width="96dp"-->
+<!--        android:layout_height="133dp"-->
+<!--        android:layout_alignParentRight="true"-->
+<!--        android:layout_marginTop="117dp"-->
+<!--        android:layout_marginRight="20dp" />-->
+</RelativeLayout>

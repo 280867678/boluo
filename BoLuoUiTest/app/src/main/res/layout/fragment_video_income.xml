@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@mipmap/bg_income_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:layout_marginBottom="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_30sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_balance" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_25dp" android:layout_marginRight="@dimen/dimen_25dp" android:text="0" android:lines="1" android:includeFontPadding="false" />
+        <TextView android:textSize="@dimen/sub_third_text_size" android:textColor="@color/color_9fff" android:ellipsize="end" android:id="@id/tv_income_balance_hint" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_25dp" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginRight="@dimen/dimen_25dp" android:lines="1" android:includeFontPadding="false" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.blmvl.blvl.view.CustomTextView
+                    android:textSize="@dimen/primary_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_total_income" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sub_third_text_size" android:textColor="@color/color_9fff" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:text="@string/str_cumulative_income" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+            <View android:background="@color/color_1fff" android:layout_width="@dimen/dimen_1dp" android:layout_height="@dimen/dimen_20dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.blmvl.blvl.view.CustomTextView
+                    android:textSize="@dimen/primary_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_today_income" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/sub_third_text_size" android:textColor="@color/color_9fff" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:text="@string/str_today_income" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/layout_withdraw" android:background="@drawable/bg_income_detail_selector" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_15dp" android:paddingEnd="@dimen/dimen_15dp">
+                    <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_9e6d1f" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_to_withdraw" android:lines="1" android:includeFontPadding="false" />
+                    <ImageView android:layout_width="@dimen/dimen_6dp" android:layout_height="@dimen/dimen_10dp" android:src="@mipmap/ic_income_detail_arrow_right" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_3dp" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_become_video_maker" android:background="@drawable/bg_rectangle_color_e0bd94_gradient_corner_5" android:padding="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_12dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_c17a28" android:ellipsize="end" android:id="@id/tv_mul" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_10dp" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_c17a28" android:ellipsize="end" android:id="@id/tv_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_marginEnd="@dimen/dimen_10dp" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_orange_arrow_right" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_white_top_corner_10" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+        <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="center" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_30dp" android:layout_marginTop="@dimen/dimen_25dp" android:layout_marginBottom="@dimen/dimen_10dp" />
+        <com.blmvl.blvl.view.MyViewPager
+            android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</LinearLayout>

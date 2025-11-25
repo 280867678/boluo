@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rl_user_download" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="110.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_edit" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="12.0dip" android:src="@mipmap/common_tick_nor_gray" android:layout_centerVertical="true" />
+    <androidx.cardview.widget.CardView android:id="@id/cv_view" android:layout_width="150.0dip" android:layout_height="100.0dip" android:layout_marginLeft="12.0dip" android:layout_toRightOf="@id/img_edit" app:cardCornerRadius="4.0dip">
+        <FrameLayout android:id="@id/fl_poster" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_poster" android:background="@color/black" android:layout_width="150.0dip" android:layout_height="100.0dip" />
+            <TextView android:textSize="@dimen/public_font_12dp" android:textColor="@color/public_white" android:layout_gravity="end|bottom|center" android:id="@id/tv_card_video_duration" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dip" android:layout_marginBottom="2.0dip" />
+            <LinearLayout android:gravity="center" android:id="@id/ll_play" android:background="@drawable/down_play_background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ImageView android:layout_gravity="center" android:id="@id/iv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/my_download_cover_ic_play" />
+            </LinearLayout>
+            <ImageView android:id="@id/iv_label" android:layout_width="56.0dip" android:layout_height="56.0dip" />
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <RelativeLayout android:id="@id/rl_movie_info_containers" android:layout_width="fill_parent" android:layout_height="100.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="12.0dip" android:layout_toRightOf="@id/cv_view">
+        <TextView android:textAppearance="@style/text_main_14_regular" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="大圣归来: 大圣归来大圣归来大圣归来wewerwer" android:maxLines="2" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:gravity="right" android:layout_gravity="right" android:id="@id/tv_user_status" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="暂停" />
+            <ProgressBar android:id="@id/pb_user" android:layout_width="fill_parent" android:layout_height="2.0dip" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:max="100" android:progress="10" android:progressDrawable="@drawable/bar_color_blue" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:gravity="end" android:id="@id/tv_new_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.5M" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_9f" android:gravity="end" android:id="@id/tv_total_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/20.7M" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:id="@id/v_edit" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

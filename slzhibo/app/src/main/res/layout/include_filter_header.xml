@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_filter_header" android:background="@color/public_white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.widget.filter.FilterLabelView android:id="@id/flv_movie_filter" android:paddingLeft="@dimen/public_pad_horizontal_12dp" android:paddingRight="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.5dip" />
+    <View android:id="@id/v_line" android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_line" android:layout_marginTop="@dimen/dp_10" />
+</LinearLayout>

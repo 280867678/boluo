@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/bg_result_top" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_50dp" android:src="@mipmap/bg_result_top" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/dimen_20sp" android:textStyle="bold" android:textColor="@color/primary_text_color" android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_40dp" android:text="@string/str_withdraw_apply_success" android:includeFontPadding="true" />
+        <FrameLayout android:layout_gravity="bottom|center" android:layout_width="@dimen/dimen_150dp" android:layout_height="@dimen/dimen_150dp" android:layout_marginBottom="@dimen/dimen_80dp">
+            <ImageView android:layout_gravity="center" android:layout_width="@dimen/dimen_100dp" android:layout_height="@dimen/dimen_100dp" android:src="@mipmap/ic_result_center" android:scaleType="fitCenter" />
+            <ProgressBar android:layout_gravity="center_horizontal" android:layout_width="@dimen/dimen_150dp" android:layout_height="@dimen/dimen_150dp" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/result_progress_anim" android:indeterminateBehavior="repeat" style="?progressBarStyle" />
+        </FrameLayout>
+    </FrameLayout>
+    <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/second_text_color" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_40dp" android:text="@string/str_result_hint" android:lineSpacingMultiplier="1.1" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp" />
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/btn_finish" android:background="@drawable/bg_rectangle_color_fcd935_radius_5_selector" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_40dp" android:scaleType="fitCenter" android:text="@string/str_finish" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp" />
+</LinearLayout>

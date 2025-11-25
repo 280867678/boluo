@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/lv_black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="152.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="16.0dip" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip">
+        <ImageView android:id="@id/img_banneer" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/iv_hot_banner" android:scaleType="centerCrop" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_hot" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white_transparent_50" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="人气热榜" android:drawableLeft="@mipmap/iv_hot_icon_star" android:drawablePadding="4.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_hot1" android:background="@mipmap/iv_hot_bg_upload_user" android:layout_width="0.0dip" android:layout_height="96.0dip" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="@color/white_transparent_60" android:gravity="center_vertical" android:id="@id/text_hot_type1" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:text="上传大神" android:drawableRight="@mipmap/common_arrow_12_white_50" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="12.0dip">
+                    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_hot_head1" android:background="@drawable/head_grey_bg" android:layout_width="44.0dip" android:layout_height="44.0dip" app:civ_border_color="@color/white" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/white_transparent_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NO.1" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/white_transparent_40" android:ellipsize="end" android:id="@id/text_hot_name1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="用户昵称" android:maxLines="1" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:layout_width="7.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_hot2" android:background="@mipmap/iv_hot_bg_like_user" android:layout_width="0.0dip" android:layout_height="96.0dip" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="@color/white_transparent_60" android:gravity="center_vertical" android:id="@id/text_hot_type2" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:text="点赞大神" android:drawableRight="@mipmap/common_arrow_12_white_50" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="4.0dip" android:layout_marginRight="12.0dip">
+                    <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_hot_head2" android:background="@drawable/head_grey_bg" android:layout_width="44.0dip" android:layout_height="44.0dip" app:civ_border_color="@color/white" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/white_transparent_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NO.1" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/white_transparent_40" android:ellipsize="end" android:id="@id/text_hot_name2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="用户昵称" android:maxLines="1" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_rank" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white_transparent_50" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="最热排行" android:drawableLeft="@mipmap/iv_hot_icon_ranking" android:drawablePadding="4.0dip" />
+        <com.seven.movie.commonres.widget.HorizontalRecyclerView android:id="@id/recycler_rank" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center" android:id="@id/layout_full_rank" android:background="@drawable/white_10_r2" android:layout_width="fill_parent" android:layout_height="36.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/white_transparent_50" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看完整榜单" android:drawableRight="@mipmap/common_arrow_12_white_50" android:drawablePadding="4.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white_transparent_50" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="热门榜单" android:drawableLeft="@mipmap/iv_hot_icon_fire" android:drawablePadding="4.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:id="@id/layout_top1" android:background="@mipmap/iv_hot_bg_ranking_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="@color/white_transparent_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最多点赞" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:src="@mipmap/common_arrow_12_white_50" />
+            </LinearLayout>
+            <View android:layout_width="8.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:gravity="center" android:id="@id/layout_top2" android:background="@mipmap/iv_hot_bg_ranking_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="@color/white_transparent_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最多评论" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:src="@mipmap/common_arrow_12_white_50" />
+            </LinearLayout>
+            <View android:layout_width="8.0dip" android:layout_height="fill_parent" />
+            <LinearLayout android:gravity="center" android:id="@id/layout_top3" android:background="@mipmap/iv_hot_bg_ranking_3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="@color/white_transparent_60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最新上传" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="4.0dip" android:src="@mipmap/common_arrow_12_white_50" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_found" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="16.0sp" android:textColor="@color/white_transparent_50" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="精彩发现" android:drawableLeft="@mipmap/iv_hot_icon_find" android:drawablePadding="4.0dip" />
+    </LinearLayout>
+</LinearLayout>

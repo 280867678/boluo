@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/surface_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/img_thumb" android:background="@drawable/lv_video_page_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/iv_player_img_default" android:scaleType="fitCenter" />
+    <ProgressBar android:id="@id/loading" android:visibility="invisible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_centerHorizontal="true" android:layout_centerVertical="true" style="?android:progressBarStyleLarge" />
+    <ImageView android:id="@id/img_start" android:visibility="invisible" android:layout_width="60.0dip" android:layout_height="60.0dip" android:src="@mipmap/iv_ic_play" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_lv_time_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="72.0dip" android:layout_alignParentBottom="true">
+        <TextView android:textSize="20.0sp" android:textColor="@color/white" android:id="@id/current" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+        <TextView android:textSize="20.0sp" android:textColor="@color/white_transparent_50" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" / " />
+        <TextView android:textSize="20.0sp" android:textColor="@color/white_transparent_50" android:id="@id/total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/view_seek" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_alignParentBottom="true">
+        <SeekBar android:id="@id/progress" android:background="@null" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="1.0dip" android:max="100" android:progressDrawable="@drawable/h_video_seek_progress_white" android:minHeight="1.0dip" android:thumb="@drawable/l_video_seek_thumb" android:layout_alignParentBottom="true" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" />
+        <View android:id="@id/view_loading" android:background="@drawable/view_loading_style" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginBottom="2.5dip" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <com.seven.movie.player.mvp.ui.widget.PlayerDialogFrameLayout android:orientation="vertical" android:id="@id/player_dialog_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

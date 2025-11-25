@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:background="@drawable/tv_game_title_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip">
+            <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/cv_icon" android:layout_width="fill_parent" android:layout_height="92.0dip" android:layout_margin="1.0dip" app:cardCornerRadius="10.0dip" app:cardElevation="0.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/cv_game_icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@color/underline" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <ImageView android:layout_gravity="right" android:id="@id/iv_tags" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/game_tag_3" />
+    </FrameLayout>
+    <TextView android:textAppearance="@style/text_main_14_regular" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="4.0dip" android:singleLine="true" />
+</LinearLayout>

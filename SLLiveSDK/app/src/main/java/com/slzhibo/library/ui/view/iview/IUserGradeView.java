@@ -1,0 +1,8 @@
+package com.slzhibo.library.ui.view.iview;
+
+import com.slzhibo.library.base.BaseView;
+import com.slzhibo.library.model.UserEntity;
+
+public interface IUserGradeView extends BaseView {
+    void onDataSuccess(UserEntity userEntity);
+}

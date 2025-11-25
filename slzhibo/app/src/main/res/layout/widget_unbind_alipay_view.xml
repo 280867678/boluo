@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.BuyView android:id="@id/bv_alipay_account" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:buy_chinese_character="false" app:buy_hint="@string/alipay_account_info" app:buy_max_num="50" app:buy_name="@string/alipay_account" />
+    <com.seven.movie.commonres.widget.BuyView android:id="@id/bv_alipay_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" app:buy_hint="@string/alipay_account_name" app:buy_max_num="20" app:buy_name="@string/alipay_name" />
+    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="20.0dip" android:text="提现提示：" />
+    <TextView android:textAppearance="@style/text_66_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:text="1.支付宝账号与姓名需要匹配，否则提现会失败。" style="@style/withdraw_tips_style" />
+    <TextView android:textAppearance="@style/text_66_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:text="2.支付宝账号是您注册支付宝的邮箱或手机号。" style="@style/withdraw_tips_style" />
+    <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/text_apply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:text="3.一旦提交后不能修改，如需要修改请联系客服" style="@style/withdraw_tips_style" />
+    <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/tv_tips_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginRight="30.0dip" style="@style/withdraw_tips_style" />
+    <TextView android:id="@id/tv_pay" android:layout_width="fill_parent" android:layout_marginLeft="30.0dip" android:layout_marginTop="60.0dip" android:layout_marginRight="30.0dip" android:text="绑定支付宝" style="@style/btn_defualt_enable_black_false" />
+</LinearLayout>

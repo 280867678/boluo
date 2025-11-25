@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="Gradle: com.zhy:okhttputils:2.6.2@aar">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../AndroidSDK/sdk/caches/transforms-3/4256b51aa04f7cfe51aea920d95dd817/transformed/jetified-okhttputils-2.6.2/res" />
+      <root url="file://$PROJECT_DIR$/../../Android Studio/gradle/caches/transforms-3/4256b51aa04f7cfe51aea920d95dd817/transformed/jetified-okhttputils-2.6.2/res" />
+      <root url="file://$PROJECT_DIR$/../../Android Studio/gradle/caches/transforms-3/4256b51aa04f7cfe51aea920d95dd817/transformed/jetified-okhttputils-2.6.2/AndroidManifest.xml" />
+      <root url="jar://$PROJECT_DIR$/../../Android Studio/gradle/caches/transforms-3/4256b51aa04f7cfe51aea920d95dd817/transformed/jetified-okhttputils-2.6.2/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../Android Studio/gradle/caches/modules-2/files-2.1/com.zhy/okhttputils/2.6.2/cb703a1f90cb621feef7fb85793cd631e97813b/okhttputils-2.6.2-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../Android Studio/gradle/caches/modules-2/files-2.1/com.zhy/okhttputils/2.6.2/a23d2e96bf2ff8235f01215e3ce0ceb3cdddff32/okhttputils-2.6.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

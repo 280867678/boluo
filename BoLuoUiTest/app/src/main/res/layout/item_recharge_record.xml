@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_color_white_radius_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp" android:layout_marginEnd="@dimen/dimen_10dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_order" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="--" android:lines="1" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_copy" android:background="@drawable/bg_rectangle_color_fcd935_radius_20_selector" android:paddingTop="@dimen/dimen_5dp" android:paddingBottom="@dimen/dimen_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copy" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <View android:background="#ffebebeb" android:layout_width="fill_parent" android:layout_height="0.100000024dip" />
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_20sp" android:textStyle="bold" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_type" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="--" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/dimen_20sp" android:textStyle="bold" android:textColor="@color/primary_text_color" android:id="@id/tv_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/second_text_color" android:id="@id/tv_pay_type" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_ff4a4a" android:id="@id/tv_pay_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/dimen_20dp" android:paddingBottom="@dimen/dimen_20dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:id="@id/tv_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_contact" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="@dimen/dimen_10dp" android:layout_height="@dimen/dimen_10dp" android:src="@mipmap/ic_contact_customer_service" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_10dp" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/primary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contact_customer_service" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_3dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

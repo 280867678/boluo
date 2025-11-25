@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:orientation="vertical" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_promotion_bg" android:background="@drawable/tv_promotion_vip_bg" android:layout_width="fill_parent" android:layout_height="354.0dip" android:layout_marginTop="28.0dip">
+                    <TextView android:textAppearance="@style/text_main_17_bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_promotion_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="44.0dip" android:lineSpacingExtra="4.0dip" />
+                    <androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="136.0dip" android:layout_height="136.0dip" android:layout_marginTop="16.0dip" app:cardBackgroundColor="@color/color_main" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip">
+                        <ImageView android:layout_gravity="center" android:id="@id/iv_qr" android:background="@color/color_bg" android:layout_width="120.0dip" android:layout_height="120.0dip" />
+                    </androidx.cardview.widget.CardView>
+                    <TextView android:textAppearance="@style/text_main_14_regular" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="我的推广码：" />
+                    <TextView android:textAppearance="@style/text_main_20_bold" android:layout_gravity="center" android:id="@id/tv_invitation_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+                </LinearLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:src="@mipmap/prom_vip_title" android:layout_centerHorizontal="true" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-26.0dip" android:layout_below="@id/ll_promotion_bg" android:layout_centerHorizontal="true">
+                    <TextView android:textAppearance="@style/text_theme2_15_regular" android:gravity="center" android:id="@id/tv_copy_link" android:background="@drawable/tv_promotion_btn_bg" android:layout_width="130.0dip" android:layout_height="52.0dip" android:text="复制推广链接" />
+                    <TextView android:textAppearance="@style/text_theme2_15_regular" android:gravity="center" android:id="@id/tv_save_qr" android:background="@drawable/tv_promotion_btn_bg" android:layout_width="130.0dip" android:layout_height="52.0dip" android:layout_marginLeft="24.0dip" android:text="保存二维码" />
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="12.0dip">
+                <LinearLayout android:background="@mipmap/prom_vip_bg" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_alignParentBottom="true">
+                    <TextView android:textAppearance="@style/text_main_16_bold" android:layout_gravity="center" android:id="@id/tv_day_promotion_person" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="108.0dip" android:layout_marginBottom="2.0dip" />
+                </LinearLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:src="@mipmap/prom_vip_reward" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/tv_promotion_vip_2_bg" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="20.0dip">
+                <TextView android:textAppearance="@style/text_main_17_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="VIP特权" android:drawableLeft="@mipmap/prom_vip_decoration_left" android:drawableRight="@mipmap/prom_vip_decoration_right" android:drawablePadding="8.0dip" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="102.0dip" android:layout_weight="1.0">
+                        <TextView android:textAppearance="@style/text_33_13_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无限观影" android:drawableTop="@mipmap/prom_vip_unlimitedviewing" android:drawablePadding="12.0dip" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="102.0dip" android:layout_weight="1.0">
+                        <TextView android:textAppearance="@style/text_33_13_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="蓝光画质" android:drawableTop="@mipmap/prom_vip_hd" android:drawablePadding="12.0dip" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:orientation="vertical" android:id="@id/rl_live" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="102.0dip" android:layout_weight="1.0">
+                        <TextView android:textAppearance="@style/text_33_13_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="观看直播" android:drawableTop="@mipmap/prom_vip_live" android:drawablePadding="12.0dip" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="102.0dip" android:layout_weight="1.0">
+                        <TextView android:textAppearance="@style/text_33_13_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无限缓存" android:drawableTop="@mipmap/prom_vip_unlimiteddownload" android:drawablePadding="12.0dip" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <TextView android:textAppearance="@style/text_main_17_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="如何推广" android:drawableLeft="@mipmap/prom_vip_decoration_left" android:drawableRight="@mipmap/prom_vip_decoration_right" android:drawablePadding="8.0dip" />
+                <TextView android:textAppearance="@style/text_33_14_regular" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="将您的推广链接或是二维码发给好友，好友下载并注册成功即推广成功。" />
+                <TextView android:textAppearance="@style/text_main_17_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="链接打开方式" android:drawableLeft="@mipmap/prom_vip_decoration_left" android:drawableRight="@mipmap/prom_vip_decoration_right" android:drawablePadding="8.0dip" />
+                <TextView android:textAppearance="@style/text_33_14_regular" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="如果使用微信、qq浏览器无法打开，请更换其他浏览器。如谷歌、搜狗等。" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

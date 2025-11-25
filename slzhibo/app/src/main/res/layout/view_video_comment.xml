@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:id="@id/abl_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.Design.AppBarLayout">
+            <FrameLayout android:id="@id/fl_comment_header_container" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="enterAlwaysCollapsed|scroll" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_comment_tip" android:background="@color/color_com_prompt_bg" android:paddingLeft="16.0dip" android:paddingRight="36.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip">
+                <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/com_prompt_bells" />
+                <com.seven.movie.commonres.widget.AutoMarqueeTextView android:textAppearance="@style/text_red_12_regular" android:id="@id/amtv_comment_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="请勿相信评论中的网址，已经多人受骗！请勿相信评论中的网址，已经多人受骗！请勿相信评论中的网址，已经多人受骗！" />
+            </LinearLayout>
+            <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

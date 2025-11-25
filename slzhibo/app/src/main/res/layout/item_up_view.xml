@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="72.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/fl_actress_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.seven.movie.commonres.widget.avatar.AvatarView android:id="@id/civ_actress_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" app:avatar_width="42.0dip" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_actress_name" android:layout_width="wrap_content" android:layout_height="42.0dip" android:layout_marginLeft="8.0dip" android:layout_toRightOf="@id/fl_actress_avatar" android:layout_centerVertical="true">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/text_main_14_regular" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_actress_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="爱音麻里亚利" android:singleLine="true" />
+            <ImageView android:layout_gravity="center" android:id="@id/iv_sign" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:src="@mipmap/common_tag_official" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/text_99_11_regular" android:id="@id/tv_actress_movie_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="47部作品" />
+    </LinearLayout>
+    <com.flyco.roundview.RoundLinearLayout android:id="@id/rll_actress_attention" android:layout_width="72.0dip" android:layout_height="28.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="20.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:rv_cornerRadius="15.0dip" app:rv_strokeColor="@color/color_theme1" app:rv_strokeWidth="1.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/iv_actress_attention" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@mipmap/common_btn_ic_add" />
+            <TextView android:textAppearance="@style/text_theme1_13_regular" android:id="@id/tv_actress_attention" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关注" />
+        </LinearLayout>
+    </com.flyco.roundview.RoundLinearLayout>
+</RelativeLayout>

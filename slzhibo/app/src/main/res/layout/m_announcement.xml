@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="@dimen/dialog_announcement_window_with" android:layout_height="@dimen/dialog_announcement_window_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@mipmap/pop_news_bg" android:layout_width="@dimen/dialog_announcement_window_with" android:layout_height="@dimen/dialog_announcement_height">
+        <com.seven.movie.commonres.widget.PMWebview android:id="@id/wvNotice" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip" android:layout_marginTop="@dimen/dialog_announcement_top" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip" android:fadeScrollbars="false" android:overScrollMode="never" />
+        <ImageView android:id="@id/ivShadow" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="60.0dip" android:src="@drawable/iv_notice_shaw_bg" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/ivClose" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/common_pop_close" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

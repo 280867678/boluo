@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/fq_include_activity_title_bar"/>
+    <include layout="@layout/fq_include_divider_view"/>
+    <android.support.p001v4.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:orientation="vertical" android:background="@color/fq_colorBgPrimary_2" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:text="@string/fq_hj_add_product_name" android:layout_marginEnd="20dp" style="@style/fq_product_add_item_text_style"/>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.slzhibo.library.ui.view.widget.ClearEditText
+                        android:id="@+id/et_product_name" android:background="@null" android:layout_width="match_parent" android:hint="@string/fq_hj_add_product_name_hint" android:maxLines="1" android:singleLine="true" android:maxLength="20" android:textCursorDrawable="@drawable/fq_cursor" style="@style/fq_product_add_item_text_style"/>
+                    <TextView android:textSize="12sp" android:textColor="@color/fq_text_gray" android:id="@+id/tv_name_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="0/20" android:layout_below="@+id/et_product_name" android:layout_alignParentRight="true"/>
+                </RelativeLayout>
+            </LinearLayout>
+            <include layout="@layout/fq_include_divider_view"/>
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:text="@string/fq_hj_add_product_desc" android:layout_marginEnd="20dp" style="@style/fq_product_add_item_text_style"/>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <EditText android:gravity="top|left" android:id="@+id/et_product_desc" android:background="@null" android:layout_width="match_parent" android:layout_height="60dp" android:minHeight="60dp" android:hint="@string/fq_hj_add_product_desc_hint" android:maxLength="50" android:textCursorDrawable="@drawable/fq_cursor" style="@style/fq_product_add_item_text_style"/>
+                    <TextView android:textSize="12sp" android:textColor="@color/fq_text_gray" android:id="@+id/tv_desc_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="0/20" android:layout_below="@+id/et_product_desc" android:layout_alignParentRight="true"/>
+                </RelativeLayout>
+            </LinearLayout>
+            <include layout="@layout/fq_include_divider_view"/>
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:layout_width="0dp" android:text="@string/fq_hj_add_product_price" android:layout_weight="1" android:layout_marginEnd="20dp" style="@style/fq_product_add_item_text_style"/>
+                <EditText android:gravity="end" android:id="@+id/et_product_price" android:background="@null" android:layout_width="120dp" android:hint="@string/fq_hj_add_product_price_hint" android:inputType="numberDecimal" android:textCursorDrawable="@drawable/fq_cursor" style="@style/fq_product_add_item_text_style"/>
+            </LinearLayout>
+            <include layout="@layout/fq_include_divider_view"/>
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:layout_width="0dp" android:text="@string/fq_hj_add_enable_promotion" android:layout_weight="1" android:layout_marginEnd="20dp" style="@style/fq_product_add_item_text_style"/>
+                <CheckBox android:id="@+id/cb_promotion" android:background="@drawable/fq_hj_checkbox_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null"/>
+            </LinearLayout>
+            <include layout="@layout/fq_include_divider_view"/>
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:id="@+id/tv_promotion_price_title" android:layout_width="0dp" android:text="@string/fq_hj_add_promotion_price" android:layout_weight="1" android:layout_marginEnd="20dp" style="@style/fq_product_add_item_text_style"/>
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <EditText android:gravity="end" android:id="@+id/et_promotion_price" android:background="@null" android:visibility="gone" android:layout_width="120dp" android:hint="@string/fq_hj_add_product_price_hint" android:inputType="numberDecimal" android:textCursorDrawable="@drawable/fq_cursor" style="@style/fq_product_add_item_text_style"/>
+                    <TextView android:textColor="@color/fq_text_gray" android:gravity="end" android:id="@+id/tv_promotion_price_tips" android:background="@null" android:visibility="visible" android:layout_width="wrap_content" android:text="@string/fq_hj_add_no_enable_promotion" style="@style/fq_product_add_item_text_style"/>
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_marginTop="12dp" style="@style/fq_product_add_item_bg_style">
+                <TextView android:text="@string/fq_hj_add_product_cover" style="@style/fq_product_add_item_text_style"/>
+                <ImageView android:id="@+id/iv_product_cover" android:layout_width="88dp" android:layout_height="88dp" android:layout_marginTop="12dp" android:src="@drawable/fq_ic_hj_img_add"/>
+            </LinearLayout>
+            <LinearLayout android:gravity="start" android:layout_marginTop="12dp" style="@style/fq_product_add_item_bg_style">
+                <TextView android:layout_width="0dp" android:text="@string/fq_hj_add_is_up_shelf" android:layout_weight="1" style="@style/fq_product_add_item_text_style"/>
+                <CheckBox android:id="@+id/cb_up_shelf" android:background="@drawable/fq_hj_checkbox_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null"/>
+            </LinearLayout>
+            <include layout="@layout/fq_include_divider_view"/>
+            <LinearLayout android:gravity="start" style="@style/fq_product_add_item_bg_style">
+                <TextView android:id="@+id/tv_content_manage_title" android:layout_width="0dp" android:layout_weight="1" style="@style/fq_product_add_item_text_style"/>
+                <TextView android:textColor="@color/fq_hj_status_yellow" android:gravity="center_vertical" android:id="@+id/tv_content_manage" android:hint="@string/fq_hj_add_manage_content" android:drawableRight="@drawable/fq_ic_arrow_right_gray" android:drawablePadding="6dp" style="@style/fq_product_add_item_text_style"/>
+            </LinearLayout>
+        </LinearLayout>
+    </android.support.p001v4.widget.NestedScrollView>
+    <RelativeLayout android:id="@+id/rl_bottom_bg" android:background="@drawable/fq_shape_white_top_shadow_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-10dp">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="15dp" android:paddingTop="13dp" android:paddingRight="15dp" android:paddingBottom="13dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <CheckBox android:id="@+id/cb_protocol" android:background="@drawable/fq_yx_check_selector" android:layout_width="16dp" android:layout_height="16dp" android:checked="false" android:button="@null" android:layout_marginEnd="5dp"/>
+                <TextView android:textSize="12sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_protocol" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <TextView android:enabled="false" android:textSize="14dp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_submit_modify" android:background="@drawable/fq_btn_round_red_selector" android:layout_width="132dp" android:layout_height="38dp" android:layout_marginTop="10dp" android:text="@string/fq_hj_submit_modify"/>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

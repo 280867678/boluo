@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@mipmap/reg_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sb="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_user_title" android:layout_width="fill_parent" android:layout_height="wrap_content" sb:sb_right="@string/user_login" sb:sb_title="@string/user_register" />
+    <ScrollView android:scrollbars="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_user_register" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/img_user_icon" android:layout_width="88.0dip" android:layout_height="88.0dip" android:layout_marginTop="50.0dip" android:src="@mipmap/reg_logo" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.seven.movie.user.widget.RegisterView android:id="@id/rv_register" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.seven.movie.user.widget.VerficationCodeView android:id="@id/vc_verfication" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.seven.movie.user.widget.LoginView android:id="@id/lv_login" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

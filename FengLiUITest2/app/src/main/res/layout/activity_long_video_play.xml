@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LongVideoPlayer android:id="@id/videoPlayer" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="@dimen/dimen_50dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_80dp" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/dimen_8dp" android:layout_alignParentEnd="true">
+        <FrameLayout android:layout_width="@dimen/dimen_50dp" android:layout_height="@dimen/dimen_55dp">
+            <RoundedImageView android:layout_gravity="center" android:id="@id/img_avatar" android:layout_width="@dimen/dimen_45dp" android:layout_height="@dimen/dimen_45dp" android:src="@mipmap/ic_default_avatar" android:scaleType="centerCrop" app:riv_oval="true" />
+            <ImageView android:layout_gravity="bottom|center" android:id="@id/image_following" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/icon_home_follow_red" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_35dp" android:layout_marginTop="@dimen/dimen_15dp">
+            <Button android:layout_gravity="center" android:id="@id/likeBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" app:anim_scale_factor="2.0" app:icon_size="@dimen/dimen_26dp" app:icon_type="heart" app:like_drawable="@mipmap/icon_heart_check" app:unlike_drawable="@mipmap/icon_heart_uncheck" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:gravity="center" android:id="@id/text_like_num" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0" android:includeFontPadding="false" android:shadowColor="#22000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/image_msg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp">
+            <ImageView android:padding="@dimen/dimen_5dp" android:layout_width="@dimen/dimen_36dp" android:layout_height="@dimen/dimen_36dp" android:src="@mipmap/icon_msg" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:gravity="center" android:id="@id/text_comment_num" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0" android:includeFontPadding="false" android:shadowColor="#22000000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/image_share" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp">
+            <ImageView android:padding="@dimen/dimen_5dp" android:layout_width="@dimen/dimen_36dp" android:layout_height="@dimen/dimen_36dp" android:src="@mipmap/icon_share" android:scaleType="fitCenter" />
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/str_share_watch" android:includeFontPadding="false" android:shadowColor="@color/color_2000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_more" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:src="@mipmap/ic_more" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/linear_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_90dp" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_80dp">
+        <AutoFlowLayout android:id="@id/layout_tags" android:layout_width="fill_parent" android:layout_height="wrap_content" app:singleLine="true" />
+        <TextView android:textSize="@dimen/dimen_16sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:lines="1" android:includeFontPadding="false" android:shadowColor="@color/color_2000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" />
+        <TextView android:textSize="@dimen/dimen_14sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/text_video_desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:maxLines="2" android:includeFontPadding="false" android:shadowColor="@color/color_2000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" android:lineSpacingMultiplier="1.1" />
+    </LinearLayout>
+</RelativeLayout>

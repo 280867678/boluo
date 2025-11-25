@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="gray_line">
+        <item name="android:background">#fff5f5f5</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">0.100000024dip</item>
+    </style>
+
+    <style name="ExoMediaButton.Shuffle" parent="@style/ExoMediaButton">
+        <item name="android:src">@drawable/exo_controls_shuffle</item>
+        <item name="android:contentDescription">Shuffle</item>
+    </style>
+
+
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:rv="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/empty_net" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="网络异常" />
+    <com.flyco.roundview.RoundFrameLayout android:gravity="center" android:layout_gravity="center" android:id="@id/rfl_btn_click" android:layout_width="120.0dip" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" rv:rv_backgroundColor="@color/theme" rv:rv_cornerRadius="18.0dip">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/public_white" android:layout_gravity="center" android:id="@id/btn_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading_click_retry" />
+    </com.flyco.roundview.RoundFrameLayout>
+</LinearLayout>

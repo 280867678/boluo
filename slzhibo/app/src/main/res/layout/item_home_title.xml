@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center_vertical" android:id="@id/tv_home_tab_channel" android:layout_width="fill_parent" android:layout_height="@dimen/dp38" android:text="精品频道"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

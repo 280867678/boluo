@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="12.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_head" android:layout_width="72.0dip" android:layout_height="72.0dip" android:src="@mipmap/air_img_avatar" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="20.0dip">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="17.0sp" android:textColor="#ff303133" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="佐佐木明晰" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/tv_cup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="罩杯：C" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/tv_birth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="出身年份：1998" />
+                </LinearLayout>
+                <com.flyco.roundview.RoundFrameLayout android:gravity="center" android:id="@id/rfl_avatar_collect_contains" android:layout_width="72.0dip" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" rv:rv_cornerRadius="13.0dip" rv:rv_strokeColor="@color/theme" rv:rv_strokeWidth="1.0dip" xmlns:rv="http://schemas.android.com/apk/res-auto">
+                    <TextView android:textSize="@dimen/sp_13" android:textColor="@color/theme" android:layout_gravity="center" android:id="@id/tv_av_collect" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="收藏" />
+                </com.flyco.roundview.RoundFrameLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="20.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="#ff303133" android:gravity="center_vertical" android:id="@id/tv_works" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="所有作品" />
+        <LinearLayout android:layout_gravity="right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="70.0dip" android:layout_height="29.0dip">
+                <TextView android:textSize="17.0sp" android:textColor="@color/tab_title_color" android:gravity="center_vertical" android:id="@id/tv_most_play" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="最多播放" />
+                <View android:layout_gravity="bottom|center" android:id="@id/v_underline_1" android:background="@drawable/underline_bg" android:layout_width="40.0dip" android:layout_height="3.0dip" android:layout_marginTop="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_marginLeft="22.0dip">
+                <TextView android:textSize="17.0sp" android:textColor="@color/tab_title_color" android:gravity="center_vertical" android:id="@id/tv_latest" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="最新更新" />
+                <View android:layout_gravity="bottom|center" android:id="@id/v_underline_2" android:background="@drawable/underline_bg" android:visibility="invisible" android:layout_width="40.0dip" android:layout_height="3.0dip" android:layout_marginTop="2.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="20.0dip" />
+</LinearLayout>

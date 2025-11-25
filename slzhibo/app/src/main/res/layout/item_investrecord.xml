@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_layout" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip">
+        <View android:background="@color/color_e5e5e5" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="fill_parent" android:maxEms="8" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:gravity="center" android:id="@id/tv_invitation" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:gravity="center" android:id="@id/tv_money" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <View android:background="@color/color_e5e5e5" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+    </LinearLayout>
+    <include android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" layout="@layout/include_line_no_padding" />
+</LinearLayout>

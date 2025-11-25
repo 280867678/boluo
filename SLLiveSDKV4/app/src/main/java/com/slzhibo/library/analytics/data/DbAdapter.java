@@ -1,0 +1,472 @@
+package com.slzhibo.library.analytics.data;
+
+import android.content.ContentProviderOperation;
+import android.content.ContentResolver;
+import android.content.ContentValues;
+import android.content.Context;
+import android.content.OperationApplicationException;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteException;
+import android.os.RemoteException;
+import android.text.TextUtils;
+import android.util.Log;
+import com.j256.ormlite.field.FieldType;
+import com.slzhibo.library.analytics.SensorsDataAPI;
+import java.io.File;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import org.json.JSONObject;
+
+/* loaded from: classes3.dex */
+public class DbAdapter {
+    private static DbAdapter instance;
+    private ContentResolver contentResolver;
+    private final Context mContext;
+    private final File mDatabaseFile;
+    private final DbParams mDbParams;
+    private int mSessionTime = 30000;
+    private long mAppEndTime = 0;
+
+    private DbAdapter(Context context, String str) {
+        this.mContext = context.getApplicationContext();
+        this.contentResolver = this.mContext.getContentResolver();
+        this.mDatabaseFile = context.getDatabasePath("sensorsdata");
+        this.mDbParams = DbParams.getInstance(str);
+    }
+
+    public static DbAdapter getInstance(Context context, String str) {
+        if (instance == null) {
+            instance = new DbAdapter(context, str);
+        }
+        return instance;
+    }
+
+    public static DbAdapter getInstance() {
+        DbAdapter dbAdapter = instance;
+        if (dbAdapter != null) {
+            return dbAdapter;
+        }
+        throw new IllegalStateException("The static method getInstance(Context context, String packageName) should be called before calling getInstance()");
+    }
+
+    private long getMaxCacheSize(Context context) {
+        try {
+            return SensorsDataAPI.sharedInstance(context).getMaxCacheSize();
+        } catch (Exception unused) {
+            return 33554432L;
+        }
+    }
+
+    private boolean belowMemThreshold() {
+        return this.mDatabaseFile.exists() && this.mDatabaseFile.length() >= getMaxCacheSize(this.mContext);
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:14:0x007a, code lost:
+        if (r1 != null) goto L15;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:15:0x007c, code lost:
+        r1.close();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x0088, code lost:
+        if (r1 == null) goto L22;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:22:0x008b, code lost:
+        return r0;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public int addJSON(JSONObject jSONObject) {
+        String[] generateDataString;
+        int i = -1;
+        Cursor cursor = null;
+        try {
+            if (belowMemThreshold() && ((generateDataString = generateDataString("events", 100)) == null || (i = cleanupEvents(generateDataString[0])) <= 0)) {
+                return -2;
+            }
+            ContentValues contentValues = new ContentValues();
+            contentValues.put("data", jSONObject.toString() + "\t" + jSONObject.toString().hashCode());
+            contentValues.put("created_at", Long.valueOf(System.currentTimeMillis()));
+            this.contentResolver.insert(this.mDbParams.getEventUri(), contentValues);
+            cursor = this.contentResolver.query(this.mDbParams.getEventUri(), null, null, null, null);
+            if (cursor != null) {
+                i = cursor.getCount();
+            }
+        } catch (Exception unused) {
+        } catch (Throwable th) {
+            if (cursor != null) {
+                cursor.close();
+            }
+            throw th;
+        }
+    }
+
+    public void deleteAllEvents() {
+        try {
+            this.contentResolver.delete(this.mDbParams.getEventUri(), null, null);
+        } catch (Exception unused) {
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:12:0x0039, code lost:
+        if (r0 != null) goto L16;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:13:0x003c, code lost:
+        return r1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:6:0x002c, code lost:
+        if (r0 != null) goto L16;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:7:0x002e, code lost:
+        r0.close();
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public int cleanupEvents(String str) {
+        Cursor cursor = null;
+        int i = -1;
+        try {
+            this.contentResolver.delete(this.mDbParams.getEventUri(), "_id <= ?", new String[]{str});
+            cursor = this.contentResolver.query(this.mDbParams.getEventUri(), null, null, null, null);
+            if (cursor != null) {
+                i = cursor.getCount();
+            }
+        } catch (Exception unused) {
+        } catch (Throwable th) {
+            if (cursor != null) {
+                try {
+                    cursor.close();
+                } catch (Exception unused2) {
+                }
+            }
+            throw th;
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x0053, code lost:
+        if (r11 != null) goto L27;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x0066, code lost:
+        if (r11 == null) goto L20;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public int cleanupEvents(List<String> list) {
+        ArrayList<ContentProviderOperation> arrayList = new ArrayList<>();
+        Iterator<String> it2 = list.iterator();
+        while (it2.hasNext()) {
+            arrayList.add(ContentProviderOperation.newDelete(this.mDbParams.getEventUri()).withSelection("_id = ?", new String[]{it2.next()}).build());
+        }
+        Cursor cursor = null;
+        int i = -1;
+        try {
+            try {
+                try {
+                    this.contentResolver.applyBatch(SensorsDataContentProvider.authority, arrayList);
+                    cursor = this.contentResolver.query(this.mDbParams.getEventUri(), null, null, null, null);
+                    if (cursor != null) {
+                        i = cursor.getCount();
+                    }
+                } catch (RemoteException e) {
+                    e.printStackTrace();
+                    if (cursor != null) {
+                        try {
+                            cursor.close();
+                        } catch (Exception unused) {
+                            Log.i("meme", "数据库剩余：" + i);
+                            return i;
+                        }
+                    }
+                    Log.i("meme", "数据库剩余：" + i);
+                    return i;
+                }
+            } catch (OperationApplicationException e2) {
+                e2.printStackTrace();
+            }
+        } catch (Throwable th) {
+            if (cursor != null) {
+                try {
+                    cursor.close();
+                } catch (Exception unused2) {
+                }
+            }
+            throw th;
+        }
+    }
+
+    public void commitActivityCount(int i) {
+        ContentValues contentValues = new ContentValues();
+        contentValues.put("activity_started_count", Integer.valueOf(i));
+        this.contentResolver.insert(this.mDbParams.getActivityStartCountUri(), contentValues);
+    }
+
+    public int getActivityCount() {
+        Cursor query = this.contentResolver.query(this.mDbParams.getActivityStartCountUri(), null, null, null, null);
+        int i = 0;
+        if (query != null && query.getCount() > 0) {
+            int i2 = 0;
+            while (query.moveToNext()) {
+                i2 = query.getInt(0);
+            }
+            i = i2;
+        }
+        if (query != null) {
+            query.close();
+        }
+        return i;
+    }
+
+    public void commitAppStartTime(long j) {
+        ContentValues contentValues = new ContentValues();
+        contentValues.put("app_start_time", Long.valueOf(j));
+        this.contentResolver.insert(this.mDbParams.getAppStartTimeUri(), contentValues);
+    }
+
+    public long getAppStartTime() {
+        Cursor query = this.contentResolver.query(this.mDbParams.getAppStartTimeUri(), null, null, null, null);
+        long j = 0;
+        if (query != null && query.getCount() > 0) {
+            while (query.moveToNext()) {
+                j = query.getLong(0);
+            }
+        }
+        if (query != null) {
+            query.close();
+        }
+        return j;
+    }
+
+    public void commitAppEndTime(long j) {
+        try {
+            ContentValues contentValues = new ContentValues();
+            contentValues.put("app_end_time", Long.valueOf(j));
+            this.contentResolver.insert(this.mDbParams.getAppPausedUri(), contentValues);
+        } catch (Exception unused) {
+        }
+        this.mAppEndTime = j;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:12:0x0035, code lost:
+        if (r0 != null) goto L19;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:18:0x0040, code lost:
+        if (r0 == null) goto L20;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x0042, code lost:
+        r0.close();
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public long getAppEndTime() {
+        if (System.currentTimeMillis() - this.mAppEndTime > this.mSessionTime) {
+            Cursor cursor = null;
+            try {
+                cursor = this.contentResolver.query(this.mDbParams.getAppPausedUri(), null, null, null, null);
+                if (cursor != null && cursor.getCount() > 0) {
+                    while (cursor.moveToNext()) {
+                        this.mAppEndTime = cursor.getLong(0);
+                    }
+                }
+            } catch (Exception unused) {
+            } catch (Throwable th) {
+                if (cursor != null) {
+                    cursor.close();
+                }
+                throw th;
+            }
+        }
+        return this.mAppEndTime;
+    }
+
+    public void commitAppEndData(String str) {
+        ContentValues contentValues = new ContentValues();
+        contentValues.put("app_end_data", str);
+        this.contentResolver.insert(this.mDbParams.getAppEndDataUri(), contentValues);
+    }
+
+    public String getAppEndData() {
+        Cursor query = this.contentResolver.query(this.mDbParams.getAppEndDataUri(), null, null, null, null);
+        String str = "";
+        if (query != null && query.getCount() > 0) {
+            while (query.moveToNext()) {
+                str = query.getString(0);
+            }
+        }
+        if (query != null) {
+            query.close();
+        }
+        return str;
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:10:0x0027, code lost:
+        if (r0 != null) goto L17;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:16:0x0032, code lost:
+        if (r0 == null) goto L18;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:17:0x0034, code lost:
+        r0.close();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x0039, code lost:
+        return r7.mSessionTime;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public int getSessionIntervalTime() {
+        Cursor cursor = null;
+        try {
+            cursor = this.contentResolver.query(this.mDbParams.getSessionTimeUri(), null, null, null, null);
+            if (cursor != null && cursor.getCount() > 0) {
+                while (cursor.moveToNext()) {
+                    this.mSessionTime = cursor.getInt(0);
+                }
+            }
+        } catch (Exception unused) {
+        } catch (Throwable th) {
+            if (cursor != null) {
+                cursor.close();
+            }
+            throw th;
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:40:0x00cd  */
+    /* JADX WARN: Removed duplicated region for block: B:42:0x00d5 A[RETURN] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public String[] generateDataString(String str, int i) {
+        String str2;
+        String str3;
+        Cursor cursor;
+        Throwable th;
+        try {
+            cursor = this.contentResolver.query(this.mDbParams.getEventUri(), null, null, null, "created_at ASC LIMIT " + i);
+            if (cursor != null) {
+                try {
+                    try {
+                        StringBuilder sb = new StringBuilder();
+                        String str4 = ",";
+                        sb.append("[");
+                        str3 = null;
+                        while (cursor.moveToNext()) {
+                            if (cursor.isLast()) {
+                                str4 = "]";
+                                str3 = cursor.getString(cursor.getColumnIndex(FieldType.FOREIGN_ID_FIELD_SUFFIX));
+                            }
+                            try {
+                                String string = cursor.getString(cursor.getColumnIndex("data"));
+                                if (!TextUtils.isEmpty(string)) {
+                                    int lastIndexOf = string.lastIndexOf("\t");
+                                    if (lastIndexOf > -1) {
+                                        String replaceFirst = string.substring(lastIndexOf).replaceFirst("\t", "");
+                                        string = string.substring(0, lastIndexOf);
+                                        if (!TextUtils.isEmpty(string) && !TextUtils.isEmpty(replaceFirst) && replaceFirst.equals(String.valueOf(string.hashCode()))) {
+                                        }
+                                    }
+                                    sb.append((CharSequence) string, 0, string.length() - 1);
+                                    sb.append("}");
+                                    sb.append(str4);
+                                }
+                            } catch (Exception unused) {
+                            }
+                        }
+                        str2 = sb.toString();
+                    } catch (SQLiteException unused2) {
+                        if (cursor != null) {
+                            cursor.close();
+                        }
+                        str2 = null;
+                        str3 = null;
+                        if (str3 == null) {
+                        }
+                    }
+                } catch (Throwable th2) {
+                    th = th2;
+                    if (cursor != null) {
+                        cursor.close();
+                    }
+                    throw th;
+                }
+            } else {
+                str2 = null;
+                str3 = null;
+            }
+            if (cursor != null) {
+                cursor.close();
+            }
+        } catch (SQLiteException unused3) {
+            cursor = null;
+        } catch (Throwable th3) {
+            th = th3;
+            cursor = null;
+        }
+        if (str3 == null) {
+            return new String[]{str3, str2};
+        }
+        return null;
+    }
+
+    public List<JSONObject> generateDataEntity() {
+        Cursor cursor;
+        Throwable th;
+        JSONObject jSONObject;
+        ArrayList arrayList = new ArrayList();
+        Cursor cursor2 = null;
+        try {
+            cursor = this.contentResolver.query(this.mDbParams.getEventUri(), null, null, null, null);
+            if (cursor != null) {
+                while (cursor.moveToNext()) {
+                    try {
+                        try {
+                            try {
+                                String string = cursor.getString(cursor.getColumnIndex("data"));
+                                String string2 = cursor.getString(cursor.getColumnIndex(FieldType.FOREIGN_ID_FIELD_SUFFIX));
+                                if (!TextUtils.isEmpty(string)) {
+                                    int lastIndexOf = string.lastIndexOf("\t");
+                                    if (lastIndexOf > -1) {
+                                        String replaceFirst = string.substring(lastIndexOf).replaceFirst("\t", "");
+                                        String substring = string.substring(0, lastIndexOf);
+                                        if (!TextUtils.isEmpty(substring) && !TextUtils.isEmpty(replaceFirst) && replaceFirst.equals(String.valueOf(substring.hashCode()))) {
+                                            jSONObject = new JSONObject(substring);
+                                            jSONObject.put("DB_ID_KEY", string2);
+                                        }
+                                    } else {
+                                        jSONObject = null;
+                                    }
+                                    arrayList.add(jSONObject);
+                                }
+                            } catch (Exception unused) {
+                            }
+                        } catch (Throwable th2) {
+                            th = th2;
+                            if (cursor != null) {
+                                cursor.close();
+                            }
+                            throw th;
+                        }
+                    } catch (SQLiteException unused2) {
+                        cursor2 = cursor;
+                        if (cursor2 != null) {
+                            cursor2.close();
+                        }
+                        return arrayList;
+                    }
+                }
+            }
+            if (cursor != null) {
+                cursor.close();
+            }
+        } catch (SQLiteException unused3) {
+        } catch (Throwable th3) {
+            th = th3;
+            cursor = null;
+        }
+        return arrayList;
+    }
+}

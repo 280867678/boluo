@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_f5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_view_common_title" />
+    <RelativeLayout android:gravity="center" android:id="@id/layout_avatar" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_120dp">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_60dp" android:layout_height="@dimen/dimen_60dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" app:riv_oval="true" />
+        <TextView android:textSize="@dimen/second_text_size" android:textStyle="bold" android:textColor="@color/color_1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:text="@string/edit_profile_avatar" android:layout_below="@id/img_avatar" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_name" android:background="@color/white" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_32" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_nickname" />
+        <EditText android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:textColorHint="@color/third_text_color" android:id="@id/et_name" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/str_nickname_hint" android:singleLine="true" android:maxLength="10" android:layout_marginStart="@dimen/dimen_30dp" />
+    </LinearLayout>
+    <View style="@style/gray_line" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_sign" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp">
+        <EditText android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:textColorHint="@color/third_text_color" android:gravity="start" android:id="@id/et_sign" android:background="@null" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/str_sign_hint" android:lines="5" android:maxLength="40" android:layout_marginEnd="@dimen/dimen_6dp" />
+    </LinearLayout>
+</LinearLayout>

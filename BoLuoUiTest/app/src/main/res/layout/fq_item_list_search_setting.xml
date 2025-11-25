@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingRight="16.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="15.0sp" android:textColor="@color/fq_text_black" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_keyword" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:drawableLeft="@drawable/fq_ic_search_gray" android:drawableRight="@drawable/fq_ic_search_arrow" android:drawablePadding="10.0dip" />
+    <View android:background="@color/fq_view_divider_color" android:layout_width="fill_parent" android:layout_height="@dimen/fq_divider_height" android:layout_marginTop="10.0dip" android:layout_below="@id/tv_keyword" />
+</RelativeLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="14dp" android:paddingTop="10dp" android:paddingRight="14dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/iv_sort_choose" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_yx_check_selector" android:layout_marginEnd="15dp"/>
+    <FrameLayout android:layout_width="88dp" android:layout_height="88dp" android:layout_marginEnd="15dp">
+        <ImageView android:id="@+id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_hj_cover_shadow_bg"/>
+        <TextView android:textSize="11sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_promotion" android:background="@drawable/fq_hj_product_update_bg" android:paddingLeft="9dp" android:paddingTop="2dp" android:paddingRight="9dp" android:paddingBottom="2dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_promotion" android:includeFontPadding="false"/>
+    </FrameLayout>
+    <RelativeLayout android:layout_width="0dp" android:layout_height="88dp" android:layout_weight="1">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/ll_product_name_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_product_name" android:layout_width="0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1" android:layout_marginEnd="8dp"/>
+            <TextView android:textSize="12sp" android:id="@+id/tv_product_status" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/ll_label_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="5dp" android:layout_below="@+id/ll_product_name_bg">
+            <TextView android:textSize="10sp" android:textColor="@color/fq_colorRed" android:id="@+id/tv_rebate" android:background="@drawable/fq_hj_label_red_bg" android:paddingLeft="3dp" android:paddingTop="1dp" android:paddingRight="3dp" android:paddingBottom="1dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_rebate" android:includeFontPadding="false" android:layout_marginEnd="4dp"/>
+            <TextView android:textSize="10sp" android:textColor="@color/fq_msg_gray_AEAEAE" android:id="@+id/tv_tag" android:background="@drawable/fq_hj_label_gray_bg" android:paddingLeft="3dp" android:paddingTop="1dp" android:paddingRight="3dp" android:paddingBottom="1dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <TextView android:textSize="12sp" android:textColor="@color/fq_colorRed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_sl_money_str" android:includeFontPadding="false" android:layout_marginEnd="2dp"/>
+            <TextView android:textSize="16sp" android:textColor="@color/fq_colorRed" android:id="@+id/tv_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginEnd="6dp"/>
+            <TextView android:textSize="12sp" android:textColor="#bfbfbf" android:id="@+id/tv_rebate_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false"/>
+        </LinearLayout>
+        <ImageView android:id="@+id/iv_more" android:paddingLeft="5dp" android:paddingTop="3dp" android:paddingRight="5dp" android:paddingBottom="3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_hj_more" android:layout_alignParentRight="true" android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+</LinearLayout>

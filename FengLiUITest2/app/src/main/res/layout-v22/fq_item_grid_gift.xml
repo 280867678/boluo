@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ll_item_layout" android:background="@drawable/fq_shape_gift_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/fq_gift_panel_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/iv_item_logo" android:layout_width="@dimen/fq_gift_panel_logo_size" android:layout_height="@dimen/fq_gift_panel_logo_size" android:scaleType="centerCrop" />
+        <TextView android:textSize="10.0dip" android:textColor="@color/fq_colorWhite" android:ellipsize="end" android:id="@id/tv_item_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="2.0dip" android:maxLines="1" android:includeFontPadding="false" android:layout_marginHorizontal="2.0dip" />
+        <TextView android:textSize="9.0dip" android:textColor="#ff666666" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_item_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:maxLines="1" android:includeFontPadding="false" android:drawablePadding="2.0dip" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_label" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_gift_broadcast" />
+    <TextView android:textSize="10.0sp" android:textColor="@color/fq_colorWhite" android:id="@id/tv_cur_week_star" android:background="@drawable/fq_week_star_shape" android:paddingLeft="6.0dip" android:paddingTop="1.0dip" android:paddingRight="6.0dip" android:paddingBottom="1.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dip" android:text="@string/fq_week_star" android:includeFontPadding="false" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_last_week_anchor_head" android:layout_width="23.0dip" android:layout_height="23.0dip" android:layout_margin="1.0dip" android:layout_alignParentRight="true" />
+    <com.slzhibo.library.ui.view.custom.LYThermometerView android:id="@id/ly_thermometer_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0dip" android:layout_alignParentRight="true" android:layout_marginEnd="1.0dip" />
+</RelativeLayout>

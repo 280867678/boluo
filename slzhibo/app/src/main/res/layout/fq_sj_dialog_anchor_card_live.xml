@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/fq_sj_anchor_card_root_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:background="@drawable/fq_ic_sj_anchor_card_top_bg" android:layout_width="fill_parent" android:layout_height="174.0dip">
+            <ImageView android:id="@id/iv_close" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/fq_ic_sj_anchor_card_close" android:layout_alignParentRight="true" />
+            <ImageView android:id="@id/iv_avatar" android:layout_width="75.0dip" android:layout_height="75.0dip" android:layout_marginTop="27.0dip" android:src="@drawable/fq_ic_placeholder_avatar_white" android:layout_centerHorizontal="true" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/iv_avatar" android:layout_centerHorizontal="true">
+                <TextView android:textSize="14.0dip" android:textStyle="bold" android:textColor="@color/fq_colorRed" android:id="@id/tv_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="3.0dip" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/fq_achieve_gray_131313" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_sj_anchor_card_name_end" android:maxLines="1" />
+            </LinearLayout>
+            <TextView android:textSize="12.0dip" android:textColor="@color/fq_ml_text_gray_9D" android:id="@id/tv_anchor_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:maxLines="1" android:maxEms="25" android:layout_below="@id/ll_anchor_name" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/fq_sj_anchor_card_number" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip">
+            <ImageView android:id="@id/iv_anchor_icon" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/fq_ic_sj_card_default" android:layout_marginEnd="12.0dip" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/fq_yy_393939" android:ellipsize="end" android:id="@id/tv_anchor_info" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/fq_sj_anchor_card_unknow" android:maxLines="2" android:layout_weight="1.0" android:layout_marginEnd="12.0dip" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@id/tv_anchor_card_unlock" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="@dimen/view_margin_15" android:paddingRight="@dimen/view_margin_15" android:layout_width="wrap_content" android:layout_height="30.0dip" android:text="@string/fq_sj_unlock_now" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/fq_sj_anchor_card_bottom_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dip" android:layout_marginTop="@dimen/view_margin_16" android:layout_marginRight="14.0dip" android:layout_marginBottom="@dimen/view_margin_20">
+            <TextView android:textSize="14.0dip" android:textColor="@color/fq_achieve_gray_131313" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/view_margin_12" android:layout_marginTop="@dimen/dp_10" android:text="@string/fq_sj_anchor_card_progress" android:maxLines="1" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="14.0dip" android:layout_marginLeft="@dimen/view_margin_12" android:layout_marginTop="9.0dip" android:layout_marginRight="9.0dip">
+                <ProgressBar android:id="@id/progress_card_type" android:layout_width="fill_parent" android:layout_height="fill_parent" android:progressDrawable="@drawable/fq_sj_anchor_card_progress_bg" style="@android:style/Widget.ProgressBar.Horizontal" />
+                <TextView android:textSize="10.0dip" android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@id/tv_progress_count" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="6.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <com.slzhibo.library.ui.view.widget.Html5WebView android:id="@id/web_view" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="13.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="9.0dip" android:layout_marginBottom="10.0dip" android:layerType="software" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

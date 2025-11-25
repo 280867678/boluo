@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:id="@id/tv_arrival_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" />
+        <TextView android:textSize="15.0sp" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:id="@id/tv_account" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" />
+        <TextView android:textSize="12.0sp" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="手续费：" />
+        <TextView android:textSize="12.0sp" android:id="@id/tv_tax" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="14.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_9f" android:id="@id/tv_order" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="提现订单:1234567890987909862546" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/theme" android:id="@id/tv_copy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  复制" android:layout_toRightOf="@id/tv_order" />
+        <TextView android:textSize="@dimen/public_font_11sp" android:textColor="@color/text_title" android:id="@id/tv_reason" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:text="@string/show_reason" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

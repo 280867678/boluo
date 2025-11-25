@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:background="#19ff7d1a" android:layout_width="fill_parent" android:layout_height="33.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_orange" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="启动APP后需要输入手势密码才能进入" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:background="@color/public_white" android:paddingLeft="12.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+            <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="手势密码" android:layout_weight="1.0" />
+            <LinearLayout android:gravity="center" android:id="@id/layout_sb" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.kyleduo.switchbutton.SwitchButton android:id="@id/sb_lock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" app:kswTintColor="@color/theme" style="@style/SwitchButtonStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

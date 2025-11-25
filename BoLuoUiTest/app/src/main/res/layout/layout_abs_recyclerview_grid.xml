@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.blmvl.blvl.view.MultipleStatusLayout android:id="@id/multipleStatusLayout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:srlEnableOverScrollBounce="false">
+        <com.cooltechworks.views.shimmer.ShimmerRecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" app:shimmer_demo_layout_manager_type="grid" app:shimmer_demo_shimmer_color="@color/color_6fff" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</com.blmvl.blvl.view.MultipleStatusLayout>

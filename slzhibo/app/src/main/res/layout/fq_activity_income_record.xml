@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_title_top_bg" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <com.slzhibo.library.ui.view.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="40.0dip" android:layout_marginRight="40.0dip" android:layout_centerHorizontal="true" />
+        <androidx.appcompat.widget.AppCompatCheckedTextView android:textSize="16.0sp" android:textColor="@android:color/black" android:ellipsize="end" android:gravity="center" android:id="@id/ctv_back" android:background="@android:color/transparent" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="85.0dip" android:singleLine="true" android:drawableLeft="@drawable/fq_ic_title_back" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <include layout="@layout/fq_include_divider_view" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+</LinearLayout>

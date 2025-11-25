@@ -1,0 +1,17 @@
+package com.slzhibo.library.http;
+
+import javax.net.ssl.HostnameVerifier;
+import javax.net.ssl.SSLSession;
+
+/* renamed from: com.slzhibo.library.http.-$$Lambda$StatisticsApiRetrofit$6xUMh0QTYm6XTv874NZ4hx1jDfg  reason: invalid class name */
+/* compiled from: lambda */
+public final /* synthetic */ class $$Lambda$StatisticsApiRetrofit$6xUMh0QTYm6XTv874NZ4hx1jDfg implements HostnameVerifier {
+    public static final /* synthetic */ $$Lambda$StatisticsApiRetrofit$6xUMh0QTYm6XTv874NZ4hx1jDfg INSTANCE = new $$Lambda$StatisticsApiRetrofit$6xUMh0QTYm6XTv874NZ4hx1jDfg();
+
+    private /* synthetic */ $$Lambda$StatisticsApiRetrofit$6xUMh0QTYm6XTv874NZ4hx1jDfg() {
+    }
+
+    public final boolean verify(String str, SSLSession sSLSession) {
+        return StatisticsApiRetrofit.lambda$new$0(str, sSLSession);
+    }
+}

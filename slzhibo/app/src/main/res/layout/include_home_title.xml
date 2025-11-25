@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/white" android:paddingTop="@dimen/public_pad_top_24dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:paddingLeft="@dimen/public_mar_top_16dp" android:paddingRight="@dimen/public_mar_top_16dp" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_44dp">
+        <ImageView android:id="@id/iv_home_logo" android:layout_width="@dimen/public_width_32dp" android:layout_height="@dimen/public_height_32dp" android:src="@mipmap/common_logo_1" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_home_title" android:paddingLeft="@dimen/public_pad_left_4dp" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toEndOf="@id/iv_home_logo">
+            <TextView android:textAppearance="@style/text_main_14_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/public_app_name" />
+            <TextView android:textAppearance="@style/text_main_10_bold" android:id="@id/tv_home_sub_web" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/home_sub_title" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/dp10" android:textColor="#ff999999" android:gravity="center" android:id="@id/tv_home_copy_share" android:background="@drawable/bg_home_copy_share" android:layout_width="@dimen/public_width_48dp" android:layout_height="@dimen/public_height_18dp" android:layout_marginLeft="@dimen/public_mar_left_8dp" android:text="复制分享" android:layout_centerVertical="true" android:layout_toEndOf="@id/ll_home_title" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <TextView android:textAppearance="@style/text_main_15_bold" android:id="@id/tv_home_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dp_4" android:src="@mipmap/actress_nav_back" android:text="@string/home_nai_reg_login" />
+            <ImageView android:id="@id/iv_home_feedback" android:visibility="gone" android:layout_width="@dimen/public_height_24dp" android:layout_height="@dimen/public_width_24dp" android:src="@mipmap/home_nav_service" android:layout_centerVertical="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

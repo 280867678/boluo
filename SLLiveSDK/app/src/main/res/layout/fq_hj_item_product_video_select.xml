@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto" android:id="@+id/root" android:layout_width="80dp" android:layout_height="80dp">
+    <com.slzhibo.library.ui.view.widget.SquareWidthRelativeLayout
+        android:background="@drawable/fq_hj_selector_product_content_bg" android:layout_width="70dp" android:layout_height="70dp" android:layout_margin="5dp">
+        <ImageView android:id="@+id/iv_product_img" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_ic_gift_default" android:scaleType="center" android:layout_centerVertical="true"/>
+        <TextView android:textSize="10sp" android:textColor="@color/fq_colorWhite" android:id="@+id/tv_time" android:background="@drawable/fq_hj_radius_black_bg" android:paddingLeft="8dp" android:paddingTop="3dp" android:paddingRight="8dp" android:paddingBottom="3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5dp" android:minWidth="36dp" android:minHeight="16dp" android:layout_alignParentBottom="true"/>
+    </com.slzhibo.library.ui.view.widget.SquareWidthRelativeLayout>
+    <ImageView android:id="@+id/iv_del" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_hj_icon_close_small" android:layout_alignParentRight="true"/>
+</RelativeLayout>

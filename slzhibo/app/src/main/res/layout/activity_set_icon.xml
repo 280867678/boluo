@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/text_orange" android:gravity="center" android:background="@color/color_orange_10" android:layout_width="fill_parent" android:layout_height="33.0dip" android:text="将APP的桌面图标和名称换成其他样式" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:layout_weight="1.0">
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_one" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/app_icon" app:is_check="true" app:is_show_dufualt="true" app:name="@string/public_app_name" />
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_two" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/my_set_desk_ic_1" app:name="@string/set_icon_name_1" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:layout_weight="1.0">
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_three" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/my_set_desk_ic_2" app:name="@string/set_icon_name_2" />
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_four" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/my_set_desk_ic_3" app:name="@string/set_icon_name_3" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="1.0dip" android:layout_marginRight="1.0dip" android:layout_weight="1.0">
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_five" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/my_set_desk_ic_4" app:name="@string/set_icon_name_4" />
+        <com.seven.movie.commonres.widget.SetIconView android:id="@id/sv_six" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_weight="1.0" app:icon="@mipmap/my_set_desk_ic_5" app:name="@string/set_icon_name_5" />
+    </LinearLayout>
+</LinearLayout>

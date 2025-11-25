@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:sb="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_user_title" android:layout_width="fill_parent" android:layout_height="wrap_content" sb:sb_icon="@mipmap/common_nav_back_black" sb:sb_right="@string/user_my_promotion" sb:sb_title="推广领特权" />
+    <androidx.core.widget.NestedScrollView android:id="@id/sv_user_promotion" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/sb_user_title" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="36.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="6.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="282.0dip">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="170.0dip" android:layout_marginTop="28.0dip">
+                    <com.seven.movie.commonres.widget.PromotionLevelPanelView android:id="@id/pv_user_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginTop="-25.0dip" android:layout_marginRight="25.0dip" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/public_font_12dp" android:textColor="@color/promotion_level_text" android:layout_gravity="center" android:id="@id/tv_user_tips_person" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="10.0dip" android:text="您当前推广等级为新手，再推广99人可升到下一级" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dip" android:layout_marginRight="22.0dip">
+                <TextView android:textSize="15.0dip" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="如何提升观影特权：" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="1.将推广链接发给好友，或者让他扫描二维码。" />
+                <TextView android:textSize="14.0dip" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="2.好友下载安装后，成功注册账号。" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textSize="14.0dip" android:textColor="@color/text_button_change" android:gravity="center_horizontal" android:id="@id/iv_copy_link" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="复制推广链接" />
+                    <TextView android:textSize="14.0dip" android:textColor="@color/text_button_change" android:gravity="center_horizontal" android:id="@id/iv_scan_code" android:paddingTop="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="保存二维码" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_user_day_task" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="29.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:paddingTop="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center|left" android:paddingLeft="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/user_promotion_task" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_user_function" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_user_task" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <ImageView android:paddingTop="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center|left" android:paddingLeft="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/user_task" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_user_task" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_blue" android:id="@id/tv_watch_max" android:paddingLeft="24.0dip" android:paddingRight="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="32.0dip" android:text="@string/invitation_watch_max" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

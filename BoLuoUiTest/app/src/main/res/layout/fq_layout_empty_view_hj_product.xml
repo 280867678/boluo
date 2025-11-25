@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="#ff878787" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="100.0dip" android:text="@string/fq_hj_no_add_product_tips" android:drawableTop="@drawable/fq_ic_hj_default_shopping" android:drawablePadding="10.0dip" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@id/tv_add_product" android:background="@drawable/fq_btn_round_red_selector" android:layout_width="130.0dip" android:layout_height="38.0dip" android:layout_marginTop="28.0dip" android:text="@string/fq_hj_go_add_product" />
+</LinearLayout>

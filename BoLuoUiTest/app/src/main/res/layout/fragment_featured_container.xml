@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.blmvl.blvl.view.MyViewPager
+        android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="center_horizontal" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_40dp" android:layout_marginBottom="@dimen/dimen_5dp" />
+    <FrameLayout android:layout_gravity="end" android:id="@id/layout_search" android:layout_width="@dimen/dimen_45dp" android:layout_height="@dimen/dimen_45dp" android:layout_marginEnd="@dimen/dimen_10dp">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_search_white" android:scaleType="fitCenter" />
+    </FrameLayout>
+</FrameLayout>

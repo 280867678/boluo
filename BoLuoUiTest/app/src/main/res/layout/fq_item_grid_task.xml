@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item_layout" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_item_icon" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/fq_task" android:scaleType="centerCrop" />
+    <TextView android:textSize="9.0sp" android:textColor="@color/fq_colorWhite" android:ellipsize="end" android:gravity="center" android:id="@id/tv_item_name" android:background="@drawable/fq_btn_round_blue_selector" android:paddingLeft="@dimen/view_margin_8" android:paddingTop="@dimen/view_margin_3" android:paddingRight="@dimen/view_margin_8" android:paddingBottom="@dimen/view_margin_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="@string/fq_please_wait" android:maxLines="1" android:includeFontPadding="false" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_colorBlack" android:ellipsize="end" android:id="@id/tv_item_num" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="1" android:includeFontPadding="false" />
+</LinearLayout>

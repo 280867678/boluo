@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/lv_black" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.loading.LVLoadingView android:id="@id/lv_loading_ball" android:layout_width="40.0dip" android:layout_height="40.0dip" app:color1="@color/video_loading_left" app:color2="@color/video_loading_right" />
+    <View android:layout_width="fill_parent" android:layout_height="10.0dip" />
+</LinearLayout>

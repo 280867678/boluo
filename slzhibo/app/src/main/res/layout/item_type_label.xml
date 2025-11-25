@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:background="@drawable/type_label_bg" android:paddingLeft="@dimen/public_width_24dp" android:paddingTop="@dimen/dp_4" android:paddingRight="@dimen/public_width_24dp" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="本土" />
+</LinearLayout>

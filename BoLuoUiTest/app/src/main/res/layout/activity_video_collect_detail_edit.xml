@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_view_common_title" />
+    <include layout="@layout/layout_video_collect_detail_top" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_12dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_ff7e00" android:gravity="center" android:id="@id/btn_add_video" android:background="@drawable/bg_rectangle_color_fff2e5_corner_5_selector" android:padding="@dimen/dimen_10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_add_video" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_6dp" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_fa5c5c" android:gravity="center" android:id="@id/btn_remove_video" android:background="@drawable/bg_rectangle_color_fcf0f0_corner_5_selector" android:padding="@dimen/dimen_10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_remove_video" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_6dp" android:layout_marginEnd="@dimen/dimen_6dp" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_428af7" android:gravity="center" android:id="@id/btn_adjust_order" android:background="@drawable/bg_rectangle_color_ecf3fe_corner_5_selector" android:padding="@dimen/dimen_10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_adjust_order" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_6dp" />
+    </LinearLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+</LinearLayout>

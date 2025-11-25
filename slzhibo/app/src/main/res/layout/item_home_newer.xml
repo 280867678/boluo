@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/public_mar_left_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/cv_home_newer_container" android:layout_width="fill_parent" android:layout_height="@dimen/dp88" app:cardBackgroundColor="@color/color_ee" app:cardCornerRadius="@dimen/dp_4" app:cardElevation="0.0dip">
+        <ImageView android:id="@id/iv_home_newer_container" android:layout_width="fill_parent" android:layout_height="@dimen/dp88" />
+        <ImageView android:id="@id/iv_label" android:layout_width="56.0dip" android:layout_height="56.0dip" />
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:id="@id/ll_poster_info_container" android:background="@drawable/poster_sharp_bottom" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_alignParentBottom="true">
+                <TextView android:textSize="10.0sp" android:textColor="@color/public_white" android:id="@id/tv_home_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <TextView android:textSize="@dimen/public_font_12dp" android:textColor="@color/text_title" android:id="@id/tv_home_newer_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dp2" android:singleLine="true" />
+</LinearLayout>

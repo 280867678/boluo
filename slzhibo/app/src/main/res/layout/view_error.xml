@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rl_error" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center" android:id="@id/img_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/empty_net" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="网络异常" />
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/public_white" android:layout_gravity="center" android:id="@id/tv_btn_error" android:layout_width="120.0dip" android:layout_height="32.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="40.0dip" android:text="@string/loading_click_retry" style="@style/btn_dl" />
+    </LinearLayout>
+</RelativeLayout>

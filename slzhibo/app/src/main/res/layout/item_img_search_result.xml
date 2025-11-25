@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="138.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_img_search_poster" android:layout_width="110.0dip" android:layout_height="110.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:scaleType="centerCrop" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="110.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip">
+        <TextView android:textAppearance="@style/text_main_15_bold" android:id="@id/tv_img_search_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ssss" />
+        <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/tv_img_search_other_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="别名：%s" android:layout_below="@id/tv_img_search_name" />
+        <TextView android:textAppearance="@style/text_66_13_regular" android:id="@id/tv_img_search_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="相似度：%s" android:layout_below="@id/tv_img_search_other_name" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_alignParentBottom="true">
+            <com.flyco.roundview.RoundFrameLayout android:id="@id/rfl_img_search" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:rv_backgroundColor="@color/color_theme2" app:rv_cornerRadius="22.0dip">
+                <TextView android:textAppearance="@style/text_btn_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="搜索她的影片" />
+            </com.flyco.roundview.RoundFrameLayout>
+            <com.flyco.roundview.RoundFrameLayout android:id="@id/rfl_img_search_show_info" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" app:rv_cornerRadius="22.0dip" app:rv_strokeColor="@color/color_main" app:rv_strokeWidth="0.5dip">
+                <TextView android:textAppearance="@style/text_main_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看她的信息" />
+            </com.flyco.roundview.RoundFrameLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

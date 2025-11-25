@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/tv_upload_bg" android:layout_width="280.0dip" android:layout_height="204.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_gravity="right" android:id="@id/rl_close" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/common_bottom_pop_close" />
+    </RelativeLayout>
+    <com.seven.movie.commonres.widget.DonutProgress android:layout_gravity="center" android:id="@id/cpb_bar" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="8.0dip" app:donut_finished_color="@color/text_title" app:donut_finished_stroke_width="3.0dip" app:donut_show_text="false" app:donut_unfinished_color="@color/bg_color" app:donut_unfinished_stroke_width="3.0dip" />
+    <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/text_title" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_progress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="附件上传中...0％\n请耐心等候 " />
+</LinearLayout>

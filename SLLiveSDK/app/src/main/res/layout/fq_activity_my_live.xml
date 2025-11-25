@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/fq_include_activity_title_bar" />
+
+    <FrameLayout
+        android:id="@+id/fl_content_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fq_colorBgPrimary_2">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/ll_nobility_car_bg"
+                    style="@style/fq_setting_item_bg_style"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal"
+                    android:paddingTop="20dp"
+                    android:paddingBottom="20dp">
+
+                    <FrameLayout
+                        android:id="@+id/rl_my_nobility"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="25dp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:id="@+id/iv_badge"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_marginBottom="5dp"
+                                android:src="@drawable/fq_ic_my_live_default_nobility" />
+
+                            <TextView
+                                android:id="@+id/tv_my_nobility"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/fq_nobility_my"
+                                android:textColor="@color/fq_text_black"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/iv_dot"
+                            android:layout_width="8dp"
+                            android:layout_height="8dp"
+                            android:layout_gravity="right"
+                            android:src="@drawable/fq_view_pager_red_dot"
+                            android:visibility="invisible" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_my_car"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="25dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_marginBottom="5dp"
+                            android:src="@drawable/fq_ic_my_live_default_car" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/fq_my_live_my_car"
+                            android:textColor="@color/fq_text_black"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/ll_buy_product"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:layout_marginBottom="5dp"
+                            android:src="@drawable/fq_ic_hj_shelf" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/fq_hj_buy_product_title"
+                            android:textColor="@color/fq_text_black"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <RelativeLayout
+                    android:id="@+id/rl_live_grade"
+                    style="@style/fq_setting_item_bg_style"
+                    android:layout_marginTop="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/fq_ic_my_live_grade"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_live_grade"
+                        android:textColor="@color/fq_colorTextTitlePrimary"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_live_grade"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:textColor="@color/fq_colorTextTitlePrimary_2"
+                        android:textSize="13sp" />
+                </RelativeLayout>
+
+                <include layout="@layout/fq_include_divider_view" />
+
+                <RelativeLayout
+                    android:id="@+id/rl_auth"
+                    style="@style/fq_setting_item_bg_style">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:drawableLeft="@drawable/fq_ic_my_live_auth"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_anchor_identy"
+                        android:textColor="@color/fq_colorTextTitlePrimary"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/tv_auth"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:layout_centerVertical="true"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:textColor="@color/fq_colorTextTitlePrimary_2"
+                        android:textSize="13sp" />
+                </RelativeLayout>
+
+                <include layout="@layout/fq_include_divider_view" />
+
+                <TextView
+                    android:id="@+id/tv_income_record"
+                    style="@style/fq_setting_item_text_bg_style"
+                    android:drawableLeft="@drawable/fq_ic_my_live_income_record"
+                    android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                    android:drawablePadding="10dp"
+                    android:text="@string/fq_my_account" />
+
+                <include layout="@layout/fq_include_divider_view" />
+
+                <TextView
+                    android:id="@+id/tv_watch_record"
+                    style="@style/fq_setting_item_text_bg_style"
+                    android:drawableLeft="@drawable/fq_ic_my_live_watch"
+                    android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                    android:drawablePadding="10dp"
+                    android:text="@string/fq_my_live_watch_record" />
+
+                <include layout="@layout/fq_include_divider_view" />
+
+                <TextView
+                    android:id="@+id/tv_my_title"
+                    style="@style/fq_setting_item_text_bg_style"
+                    android:drawableLeft="@drawable/fq_achieve_ic_my_live_my_title"
+                    android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                    android:drawablePadding="10dp"
+                    android:text="@string/fq_my_live_my_title" />
+
+                <include layout="@layout/fq_include_divider_view" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/fq_list_view_item_selector"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingRight="16dp"
+                    android:paddingBottom="12dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@drawable/fq_ic_my_live_banned"
+                            android:drawablePadding="10dp"
+                            android:text="@string/fq_yx_background_play"
+                            android:textColor="@color/fq_text_black"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="32dp"
+                            android:layout_marginTop="3dp"
+                            android:text="@string/fq_yx_background_play_tips"
+                            android:textColor="@color/fq_text_gray"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <CheckBox
+                        android:id="@+id/cb_background_play"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/selector_checkbox_bg"
+                        android:button="@null" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <LinearLayout
+                    android:id="@+id/ll_my_ticket_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_my_ticket"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_ticket"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_lottery_my_ticket"
+                        android:visibility="visible" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <LinearLayout
+                        android:id="@+id/tv_awards"
+                        style="@style/fq_setting_item_bg_style"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <RelativeLayout
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:layout_marginEnd="10dp">
+
+                            <ImageView
+                                android:layout_width="23dp"
+                                android:layout_height="23dp"
+                                android:src="@drawable/fq_hd_awards" />
+
+                            <ImageView
+                                android:id="@+id/iv_awards_red"
+                                android:layout_width="8dp"
+                                android:layout_height="8dp"
+                                android:layout_alignParentRight="true"
+                                android:src="@drawable/fq_view_pager_red_dot"
+                                android:visibility="invisible" />
+                        </RelativeLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                            android:text="@string/fq_hd_awards_history"
+                            android:textColor="@color/fq_colorTextTitlePrimary"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_my_clan_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tv_my_clan"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_family"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_clan" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_clan_business_income"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_business_income"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_yx_business_activity_income"
+                        android:visibility="visible" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="10dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_anchor_grade_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="invisible">
+
+                    <TextView
+                        android:id="@+id/tv_anchor_college"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_anchor_college"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_anchor_college" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <RelativeLayout
+                        android:id="@+id/rl_live_anchor_grade"
+                        style="@style/fq_setting_item_bg_style">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@drawable/fq_ic_my_live_anchor_grade"
+                            android:drawablePadding="10dp"
+                            android:text="@string/fq_my_live_anchor_grade"
+                            android:textColor="@color/fq_colorTextTitlePrimary"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:id="@+id/tv_live_anchor_grade"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                            android:drawablePadding="10dp"
+                            android:textColor="@color/fq_colorTextTitlePrimary_2"
+                            android:textSize="13sp" />
+                    </RelativeLayout>
+
+                    <include layout="@layout/fq_include_divider_view" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_my_income"
+                    style="@style/fq_setting_item_text_bg_style"
+                    android:drawableLeft="@drawable/fq_ic_my_live_my_income"
+                    android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                    android:drawablePadding="10dp"
+                    android:text="@string/fq_my_live_my_income"
+                    android:visibility="invisible" />
+
+                <LinearLayout
+                    android:id="@+id/ll_anchor_bg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="invisible">
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_anchor_business_income"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_business_income"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_yx_business_activity_income"
+                        android:visibility="visible" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_dedicate"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_rankinglist"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_live_dedicate" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_house_setting"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_house"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_live_house_setting" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_banned_setting"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_banned"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_live_banned_setting" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <TextView
+                        android:id="@+id/tv_live_pre_notice"
+                        style="@style/fq_setting_item_text_bg_style"
+                        android:drawableLeft="@drawable/fq_ic_my_live_pre_notice"
+                        android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                        android:drawablePadding="10dp"
+                        android:text="@string/fq_my_live_pre_notice" />
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <RelativeLayout
+                        android:id="@+id/rl_live_hj"
+                        style="@style/fq_setting_item_bg_style">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:drawableLeft="@drawable/fq_ic_my_live_hj"
+                            android:drawablePadding="10dp"
+                            android:text="@string/fq_hj_live_shelf_title"
+                            android:textColor="@color/fq_colorTextTitlePrimary"
+                            android:textSize="15sp" />
+
+                        <TextView
+                            android:id="@+id/tv_live_shelf"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                            android:drawablePadding="10dp"
+                            android:textColor="@color/fq_colorTextTitlePrimary_2"
+                            android:textSize="13sp" />
+                    </RelativeLayout>
+
+                    <include layout="@layout/fq_include_divider_view" />
+
+                    <LinearLayout
+                        android:id="@+id/tv_live_give_awards"
+                        style="@style/fq_setting_item_bg_style"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <RelativeLayout
+                            android:layout_width="23dp"
+                            android:layout_height="23dp"
+                            android:layout_marginEnd="10dp">
+
+                            <ImageView
+                                android:layout_width="23dp"
+                                android:layout_height="23dp"
+                                android:src="@drawable/fq_ic_hd_give_awards" />
+
+                            <ImageView
+                                android:id="@+id/iv_give_awards_red"
+                                android:layout_width="8dp"
+                                android:layout_height="8dp"
+                                android:layout_alignParentRight="true"
+                                android:src="@drawable/fq_view_pager_red_dot"
+                                android:visibility="invisible" />
+                        </RelativeLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:drawableRight="@drawable/fq_ic_arrow_right_gray"
+                            android:text="@string/fq_my_live_give_awards"
+                            android:textColor="@color/fq_colorTextTitlePrimary"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+</LinearLayout>

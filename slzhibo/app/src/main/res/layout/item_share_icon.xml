@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_share_item" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.widget.RoundedRectangleImageView android:id="@id/iv_share_icon" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/dtl_share_wechat" android:scaleType="centerCrop" />
+    <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_share_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="微信好友" android:maxLines="1" />
+</LinearLayout>

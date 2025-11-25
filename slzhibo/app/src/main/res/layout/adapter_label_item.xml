@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_label" android:background="@color/white" android:paddingLeft="24.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginBottom="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/select_text_4c_title" android:gravity="center" android:id="@id/tv_label" android:background="@drawable/select_search_label_bg" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="\# q122344" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/theme" android:gravity="center" android:id="@id/tv_new_label" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="24.0dip" android:text="点击添加“多人运动”此标签" />
+</LinearLayout>

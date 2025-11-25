@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="@dimen/fq_yy_link_seat_view_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_link_seat_bg_2" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="10.0dip" android:textColor="@color/fq_text_white_color" android:id="@id/tv_anchor_name_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_below="@id/rl_anchor_seat_num_bg" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_white_color" android:gravity="center_vertical" android:id="@id/tv_anchor_like_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:includeFontPadding="false" android:drawableLeft="@drawable/fq_ic_yy_link_like" android:drawablePadding="2.0dip" android:layout_below="@id/tv_anchor_name_2" android:layout_centerHorizontal="true" />
+                <com.slzhibo.library.ui.view.widget.MicVoiceView android:id="@id/anchor_mic_view" android:visibility="invisible" android:layout_width="86.0dip" android:layout_height="86.0dip" android:layout_centerHorizontal="true" app:diffuse_color="#ffffffff" app:diffuse_coreRadius="35.0dip" app:diffuse_speed="0.5" />
+                <RelativeLayout android:id="@id/rl_anchor_avatar_bg" android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@id/iv_anchor_avatar_2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ImageView android:id="@id/iv_anchor_mute_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_yy_link_mute_transparent_bg" />
+                    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@drawable/fq_ic_live_msg_anchor_big" android:layout_alignParentRight="true" />
+                    <ImageView android:id="@id/iv_anchor_mute" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/fq_ic_yy_link_mute" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/rl_anchor_seat_num_bg" android:layout_width="14.0dip" android:layout_height="11.0dip" android:layout_marginTop="-6.0dip" android:layout_below="@id/rl_anchor_avatar_bg" android:layout_centerHorizontal="true">
+                    <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_ic_yy_link_diamond" />
+                    <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="10.0dip" android:textColor="@color/fq_text_white_color" android:id="@id/tv_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_below="@id/rl_user_seat_num_bg" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_white_color" android:gravity="center_vertical" android:id="@id/tv_user_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:includeFontPadding="false" android:drawableLeft="@drawable/fq_ic_yy_link_like" android:drawablePadding="2.0dip" android:layout_below="@id/tv_user_name" android:layout_centerHorizontal="true" />
+                <com.slzhibo.library.ui.view.widget.MicVoiceView android:id="@id/user_mic_view" android:visibility="invisible" android:layout_width="86.0dip" android:layout_height="86.0dip" android:layout_centerHorizontal="true" app:diffuse_color="#ffffffff" app:diffuse_coreRadius="35.0dip" app:diffuse_speed="0.5" />
+                <RelativeLayout android:id="@id/rl_user_avatar_bg" android:layout_width="70.0dip" android:layout_height="70.0dip" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@id/iv_user_avatar" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <ImageView android:id="@id/iv_mute_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_yy_link_mute_transparent_bg" />
+                    <ImageView android:id="@id/iv_mute" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/fq_ic_yy_link_mute" android:layout_centerInParent="true" />
+                    <ImageView android:id="@id/iv_lock" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/fq_ic_yy_link_lock" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <RelativeLayout android:id="@id/rl_user_seat_num_bg" android:layout_width="14.0dip" android:layout_height="11.0dip" android:layout_marginTop="-6.0dip" android:layout_below="@id/rl_user_avatar_bg" android:layout_centerHorizontal="true">
+                    <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_ic_yy_link_diamond" />
+                    <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_link_seat_bg_1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="10.0dip" android:textColor="@color/fq_text_white_color" android:id="@id/tv_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_below="@id/rl_single_seat_num_bg" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_white_color" android:gravity="center_vertical" android:id="@id/tv_anchor_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:includeFontPadding="false" android:drawableLeft="@drawable/fq_ic_yy_link_like" android:drawablePadding="2.0dip" android:layout_below="@id/tv_anchor_name" android:layout_centerHorizontal="true" />
+            <com.slzhibo.library.ui.view.widget.MicVoiceView android:id="@id/single_mic_view" android:visibility="invisible" android:layout_width="102.0dip" android:layout_height="102.0dip" android:layout_centerHorizontal="true" app:diffuse_color="#ffffffff" app:diffuse_coreRadius="44.0dip" app:diffuse_speed="0.8" />
+            <RelativeLayout android:id="@id/rl_single_avatar_bg" android:layout_width="88.0dip" android:layout_height="88.0dip" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true">
+                <ImageView android:id="@id/iv_anchor_avatar" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <ImageView android:id="@id/iv_single_mute_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_yy_link_mute_transparent_bg" />
+                <ImageView android:id="@id/iv_single_mute" android:visibility="invisible" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/fq_ic_yy_link_mute" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_single_seat_num_bg" android:layout_width="14.0dip" android:layout_height="11.0dip" android:layout_marginTop="-6.0dip" android:layout_below="@id/rl_single_avatar_bg" android:layout_centerHorizontal="true">
+                <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_ic_yy_link_diamond" />
+                <TextView android:textSize="8.0dip" android:textColor="@color/fq_text_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/rv_seat" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:overScrollMode="never" />
+</merge>

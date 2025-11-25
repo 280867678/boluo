@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:id="@id/fl_add" android:background="@drawable/tv_upload_recharge_upload_bg" android:layout_width="160.0dip" android:layout_height="160.0dip" android:layout_marginTop="120.0dip">
+        <ImageView android:id="@id/iv_icon" android:padding="2.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="right" android:id="@id/iv_delete" android:paddingLeft="10.0dip" android:paddingBottom="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_upload_cover_del" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/commu_post_attachment" />
+    </FrameLayout>
+    <TextView android:textAppearance="@style/text_33_14_regular" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="可上传一张充值证明" android:layout_weight="1.0" />
+    <TextView android:textAppearance="@style/text_btn_16_regular" android:gravity="center" android:id="@id/tv_submit" android:background="@drawable/btn_white_nomal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="32.0dip" android:text="提交" />
+</LinearLayout>

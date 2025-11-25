@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_8dp" android:paddingBottom="@dimen/dimen_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_rectangle_color_f6f7f8_corner_20" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/ic_search" android:scaleType="fitCenter" android:layout_marginStart="10.0dip" />
+            <EditText android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:textColorHint="@color/color_b3" android:id="@id/et_key_word" android:background="@null" android:paddingLeft="8.0dip" android:paddingTop="@dimen/dimen_8dp" android:paddingRight="10.0dip" android:paddingBottom="@dimen/dimen_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/str_search_hint" android:singleLine="true" android:imeOptions="actionSearch" android:imeActionLabel="@string/search" android:textCursorDrawable="@drawable/cursor_drawable" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/primary_text_size" android:textStyle="bold" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/btn_back" android:background="?selectableItemBackground" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/str_cancel" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

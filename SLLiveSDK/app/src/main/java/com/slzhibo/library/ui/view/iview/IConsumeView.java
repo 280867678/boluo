@@ -1,0 +1,8 @@
+package com.slzhibo.library.ui.view.iview;
+
+import com.slzhibo.library.base.BaseView;
+import com.slzhibo.library.model.ExpenseMenuEntity;
+
+public interface IConsumeView extends BaseView {
+    void onDataListSuccess(ExpenseMenuEntity expenseMenuEntity);
+}

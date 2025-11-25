@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_title_top_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="50.0dip">
+            <com.slzhibo.library.ui.view.widget.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/ctv_back" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/ctv_back" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/fq_ic_title_back" android:layout_alignParentLeft="true" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/fq_colorTextTitlePrimary" android:id="@id/tv_ml_title" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_home_tag_title" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_marquee" android:background="@color/marquee_view_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="32.0dip">
+        <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/marquee_new_text_color" android:gravity="center" android:id="@id/tv_marquee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_marquee_text" android:drawableLeft="@mipmap/rchg_ic_time" android:drawablePadding="8.0dip" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:id="@id/nsv_scrollview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ll_line" android:layout_below="@id/rl_marquee" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.seven.movie.pay.mvp.ui.widget.VipModelView android:id="@id/vmv_vip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.seven.movie.pay.mvp.ui.widget.SelectPayView android:id="@id/spv_pay" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/vmv_vip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/ll_line" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginBottom="60.5dip" android:layout_alignParentBottom="true" layout="@layout/include_line_nopadding" />
+    <include android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true" layout="@layout/include_pay_bottom" />
+</RelativeLayout>

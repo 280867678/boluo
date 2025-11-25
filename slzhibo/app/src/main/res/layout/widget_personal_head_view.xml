@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="62.0dip" android:layout_height="62.0dip">
+            <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_user_header" android:layout_width="58.0dip" android:layout_height="58.0dip" android:src="@color/underline" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:civ_border_color="@color/white_transparent_20" app:civ_border_width="3.0dip" />
+            <ImageView android:id="@id/iv_vip" android:visibility="visible" android:layout_width="44.0dip" android:layout_height="24.0dip" android:src="@mipmap/common_tag_svip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_login" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/public_white" android:id="@id/tv_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="登录" />
+                    <View android:layout_gravity="center" android:background="@color/public_white" android:layout_width="1.0dip" android:layout_height="15.0dip" android:layout_marginLeft="7.0dip" android:layout_marginRight="7.0dip" />
+                    <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/public_white" android:id="@id/tv_register" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注册" />
+                </LinearLayout>
+                <TextView android:textAppearance="@style/text_white_16_regular" android:ellipsize="end" android:id="@id/tv_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </RelativeLayout>
+            <TextView android:textAppearance="@style/text_white_11_regular_50" android:id="@id/tv_new_invitation" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+            <TextView android:textAppearance="@style/text_white_11_regular_50" android:id="@id/tv_vip_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/rl_promotion_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/rl_promotion_bg" android:paddingLeft="@dimen/public_height_18dp" android:paddingRight="@dimen/public_height_18dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_bg">
+                <TextView android:textAppearance="@style/text_my_agent_13_bold" android:layout_gravity="center" android:id="@id/tv_income" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" />
+                <TextView android:textAppearance="@style/text_my_agent_11_regular" android:layout_gravity="center" android:id="@id/tv_income_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <ImageView android:id="@id/iv_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="-20.0dip" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/layout_main" android:layout_width="fill_parent" android:layout_height="136.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="96.0dip" android:layout_height="fill_parent" app:cardCornerRadius="@dimen/dp2">
+        <ImageView android:id="@id/img_thumb" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <LinearLayout android:gravity="center" android:id="@id/layout_del" android:background="@color/underline" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:id="@id/img_del" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@mipmap/iv_tag_del" />
+        </LinearLayout>
+        <ImageView android:id="@id/img_rank" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_tag_top_1" />
+        <TextView android:textSize="13.0sp" android:textStyle="italic" android:textColor="@color/white" android:id="@id/text_rank" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="-1.0dip" android:text="No.1" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/text_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:text="标题" android:maxLines="2" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_99" android:ellipsize="end" android:layout_gravity="center" android:id="@id/text_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="上传者" android:maxLines="1" />
+            <ImageView android:layout_gravity="center" android:id="@id/iv_sign" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="6.0dip" android:src="@mipmap/common_tag_official" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip">
+            <ImageView android:id="@id/img_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:src="@mipmap/iv_cover_like_black" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_title" android:id="@id/text_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="999,999" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

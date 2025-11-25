@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_view_common_title" />
+    <ScrollView android:background="@color/color_e1463c" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/dimen_30dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_500dp">
+                <ImageView android:layout_width="fill_parent" android:layout_height="@dimen/dimen_450dp" android:src="@mipmap/bg_invite_earn_top" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:background="@drawable/bg_rectangle_white_corner_10" android:paddingLeft="@dimen/dimen_12dp" android:paddingTop="@dimen/dimen_15dp" android:paddingRight="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_15dp" android:layout_marginRight="@dimen/dimen_15dp">
+                    <TextView android:textSize="@dimen/dimen_16sp" android:textColor="@color/color_1a" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_my_invite" android:lines="1" android:includeFontPadding="false" />
+                    <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_666" android:id="@id/tv_invite_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:includeFontPadding="false" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip">
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_5dp">
+                            <com.blmvl.blvl.view.CustomTextView
+                                android:textSize="@dimen/dimen_24sp" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_invite_num" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" />
+                            <TextView android:textSize="@dimen/dimen_11sp" android:textColor="@color/third_text_color" android:ellipsize="end" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:text="@string/str_invite_success_num" android:lines="1" android:includeFontPadding="false" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_5dp">
+                            <com.blmvl.blvl.view.CustomTextView
+                                android:textSize="@dimen/dimen_24sp" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_register_num" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" />
+                            <TextView android:textSize="@dimen/dimen_11sp" android:textColor="@color/third_text_color" android:ellipsize="end" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:text="@string/str_register_num" android:lines="1" android:includeFontPadding="false" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <com.blmvl.blvl.view.CustomTextView
+                                android:textSize="@dimen/dimen_24sp" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:id="@id/tv_total_income" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" />
+                            <TextView android:textSize="@dimen/dimen_11sp" android:textColor="@color/third_text_color" android:ellipsize="end" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:text="@string/str_cumulative_income" android:lines="1" android:includeFontPadding="false" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_25dp">
+                        <ImageView android:id="@id/img_income_detail" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_income_detail" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_5dp" />
+                        <ImageView android:id="@id/img_promote_record" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_5dp" android:layout_marginRight="@dimen/dimen_5dp" android:src="@mipmap/ic_promote_record" android:scaleType="fitCenter" android:layout_weight="1.0" />
+                        <ImageView android:id="@id/img_go_promote" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_go_promote" android:scaleType="fitCenter" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_5dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_5dp" android:layout_marginTop="@dimen/dimen_30dp" android:layout_marginRight="@dimen/dimen_5dp" android:src="@mipmap/ic_choose_us" android:scaleType="fitCenter" />
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_5dp" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginRight="@dimen/dimen_5dp" android:src="@mipmap/img_invite_earn_bottom" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

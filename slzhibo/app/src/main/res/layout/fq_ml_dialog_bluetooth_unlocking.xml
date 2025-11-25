@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/fq_achieve_gray_131313" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="@string/fq_ml_text_bluetooth_title" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/fq_achieve_gray_131313" android:id="@id/tv_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="2.0dip" android:text="@string/fq_ml_text_bluetooth_content" android:layout_below="@id/tv_title" android:lineSpacingExtra="4.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_achieve_gray_878787" android:gravity="center" android:id="@id/tv_tips" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="23.0dip" android:text="@string/fq_ml_text_bluetooth_tips" android:layout_below="@id/tv_content" android:lineSpacingExtra="4.0dip" />
+    <View android:id="@id/v_divider" android:background="@color/fq_view_divider_color" android:layout_width="fill_parent" android:layout_height="@dimen/fq_divider_height" android:layout_below="@id/tv_tips" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="51.0dip" android:layout_below="@id/v_divider">
+        <TextView android:textSize="16.0sp" android:textColor="@color/fq_achieve_gray_131313" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/fq_ml_bluetooth_btn_cancel" android:layout_weight="1.0" />
+        <View android:background="@color/fq_view_divider_color" android:layout_width="@dimen/fq_divider_height" android:layout_height="fill_parent" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/fq_colorRed" android:gravity="center" android:id="@id/tv_sure" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/fq_ml_bluetooth_btn_sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

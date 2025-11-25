@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="36.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="@color/fq_text_black" android:gravity="center" android:id="@id/tv_content" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="52.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="32.0dip" android:text="@string/fq_yy_anchor_link_invite_tips" />
+        <View android:id="@id/v_divider" android:background="@color/fq_view_divider_color" android:layout_width="fill_parent" android:layout_height="@dimen/fq_divider_height" android:layout_below="@id/tv_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_below="@id/v_divider">
+            <TextView android:textSize="16.0sp" android:textColor="@color/fq_text_black" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+            <View android:background="@color/fq_view_divider_color" android:layout_width="@dimen/fq_divider_height" android:layout_height="fill_parent" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/fq_colorPrimary" android:gravity="center" android:id="@id/tv_sure" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/fq_yy_link_accept" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_anchor_avatar" android:layout_width="72.0dip" android:layout_height="72.0dip" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/app_video_box" android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true">
+    <View android:id="@+id/title_top_view" android:layout_width="match_parent" android:layout_height="0dp"/>
+    <ImageView android:id="@+id/iv_trumb" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/app_video_netTie" android:background="#33000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textColor="@android:color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="您正在使用移动网络播放视频\10可能产生较高流量费用"/>
+        <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/app_video_netTie_icon" android:background="@drawable/fq_btn_round_white_selector_frame" android:paddingLeft="20dp" android:paddingTop="4dp" android:paddingRight="20dp" android:paddingBottom="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="继续"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/app_video_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:layout_width="50dp" android:layout_height="50dp" android:indeterminateOnly="true" android:indeterminateBehavior="repeat"/>
+        <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@+id/app_video_speed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+    <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" layout="@layout/fq_hj_simple_player_touch_gestures"/>
+    <include android:layout_width="match_parent" android:layout_height="90dp" layout="@layout/fq_hj_simple_player_topbar"/>
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/fq_hj_simple_player_controlbar"/>
+    <LinearLayout android:orientation="vertical" android:id="@+id/simple_player_settings_container" android:background="@drawable/fq_hj_report_bg" android:visibility="gone" android:layout_width="278dp" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <TextView android:textSize="11sp" android:textColor="#aeaeae" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/fq_hj_detail"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_file_name"/>
+            <TextView android:textSize="12sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_video_name" android:paddingRight="10dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_publish_time"/>
+            <TextView android:textSize="12sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_video_time" android:paddingRight="10dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_file_size"/>
+            <TextView android:textSize="12sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_video_size" android:paddingRight="10dp" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+        </LinearLayout>
+        <TextView android:textSize="10sp" android:textColor="#aeaeae" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50dp" android:layout_marginBottom="20dp" android:text="@string/fq_hj_voice_light"/>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/simple_player_volume_controller_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_hj_icon_player_volume_off"/>
+            <SeekBar android:id="@+id/simple_player_volume_controller" android:background="@null" android:layout_width="190dp" android:layout_height="wrap_content" android:maxHeight="2dp" android:indeterminate="false" android:progressDrawable="@drawable/fq_hj_seekbar_progress_drawable" android:minHeight="2dp" android:thumb="@drawable/fq_hj_shape_seekbar_thumb"/>
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_hj_icon_player_volume_on"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/simple_player_brightness_controller_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp">
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_hj_icon_player_variability_off"/>
+            <SeekBar android:id="@+id/simple_player_brightness_controller" android:background="@null" android:layout_width="190dp" android:layout_height="wrap_content" android:maxHeight="2dp" android:max="10" android:indeterminate="false" android:progressDrawable="@drawable/fq_hj_seekbar_progress_drawable" android:minHeight="2dp" android:thumb="@drawable/fq_hj_shape_seekbar_thumb"/>
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/fq_hj_icon_player_variability_on"/>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@+id/rl_report" android:background="@drawable/fq_hj_report_bg" android:visibility="gone" android:layout_width="328dp" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <TextView android:textSize="11sp" android:textColor="#aeaeae" android:id="@+id/tv_report_title" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="93dp" android:layout_marginTop="36dp" android:text="@string/fq_hj_report"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/ry_report_content" android:paddingLeft="15dp" android:paddingRight="15dp" android:paddingBottom="10dp" android:visibility="visible" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="93dp" android:layout_above="@+id/tv_submit_report" android:layout_below="@+id/tv_report_title" android:overScrollMode="never"/>
+        <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@+id/tv_submit_report" android:background="@drawable/fq_hj_submit_report_bg" android:paddingLeft="10dp" android:paddingTop="5dp" android:paddingRight="10dp" android:paddingBottom="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20dp" android:layout_marginBottom="20dp" android:minWidth="72dp" android:minHeight="29dp" android:text="@string/fq_hj_submit_report" android:layout_alignParentRight="true" android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@+id/simple_player_select_stream_container" android:background="@drawable/fq_hj_report_bg" android:visibility="gone" android:layout_width="328dp" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/simple_player_select_streams_list" android:scrollbars="none" android:layout_width="150dp" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:overScrollMode="never"/>
+    </RelativeLayout>
+    <ImageView android:id="@+id/play_icon" android:layout_width="65dp" android:layout_height="65dp" android:src="@drawable/fq_hj_icon_player_play" android:layout_centerInParent="true"/>
+</RelativeLayout>

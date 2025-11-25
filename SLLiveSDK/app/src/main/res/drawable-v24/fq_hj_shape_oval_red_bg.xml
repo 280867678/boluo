@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <solid android:color="#ff5f51"/>
+        </shape>
+    </item>
+    <item>
+        <bitmap android:src="@drawable/fq_hj_icon_manage_frame_white"/>
+    </item>
+</selector>

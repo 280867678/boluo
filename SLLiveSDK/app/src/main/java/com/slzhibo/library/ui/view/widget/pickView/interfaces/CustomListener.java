@@ -1,0 +1,7 @@
+package com.slzhibo.library.ui.view.widget.pickView.interfaces;
+
+import android.view.View;
+
+public interface CustomListener {
+    void customLayout(View view);
+}

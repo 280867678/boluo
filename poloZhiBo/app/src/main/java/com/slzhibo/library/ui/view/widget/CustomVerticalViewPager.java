@@ -1,0 +1,33 @@
+package com.slzhibo.library.ui.view.widget;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+
+/* loaded from: classes2.dex */
+public class CustomVerticalViewPager extends VerticalViewPager {
+    private boolean isScroll = true;
+    private boolean disallowIntercept = false;
+
+    public CustomVerticalViewPager(Context context) {
+        super(context);
+    }
+
+    public CustomVerticalViewPager(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+
+    @Override // com.slzhibo.library.ui.view.widget.VerticalViewPager, android.view.View
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        return this.isScroll && super.onTouchEvent(motionEvent);
+    }
+
+    @Override // com.slzhibo.library.ui.view.widget.VerticalViewPager, android.view.ViewGroup
+    public boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        return !this.disallowIntercept && this.isScroll && super.onInterceptTouchEvent(motionEvent);
+    }
+
+    public void setScroll(boolean z) {
+        this.isScroll = z;
+    }
+}

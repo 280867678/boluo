@@ -1,0 +1,18 @@
+package com.slzhibo.library.ui.activity.mylive;
+
+import io.reactivex.functions.Function;
+import java.util.List;
+
+/* renamed from: com.slzhibo.library.ui.activity.mylive.-$$Lambda$AwardDetailActivity$erz4RlyhHAyFCy9VrCIPHW_evHg  reason: invalid class name */
+/* compiled from: lambda */
+public final /* synthetic */ class $$Lambda$AwardDetailActivity$erz4RlyhHAyFCy9VrCIPHW_evHg implements Function {
+    public static final /* synthetic */ $$Lambda$AwardDetailActivity$erz4RlyhHAyFCy9VrCIPHW_evHg INSTANCE = new $$Lambda$AwardDetailActivity$erz4RlyhHAyFCy9VrCIPHW_evHg();
+
+    private /* synthetic */ $$Lambda$AwardDetailActivity$erz4RlyhHAyFCy9VrCIPHW_evHg() {
+    }
+
+    @Override // io.reactivex.functions.Function
+    public final Object apply(Object obj) throws Exception {
+        return AwardDetailActivity.lambda$notifyDataSetChanged$2((List) obj);
+    }
+}

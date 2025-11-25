@@ -1,0 +1,47 @@
+package com.j256.ormlite.field;
+
+public class DatabaseFieldConfigLoader {
+    public static final String CONFIG_FILE_END_MARKER = "# --field-end--";
+    public static final String CONFIG_FILE_START_MARKER = "# --field-start--";
+//    public static final DataPersister DEFAULT_DATA_PERSISTER = DatabaseFieldConfig.DEFAULT_DATA_TYPE.getDataPersister();
+    public static final int DEFAULT_MAX_EAGER_FOREIGN_COLLECTION_LEVEL = 1;
+    public static final String FIELD_NAME_ALLOW_GENERATED_ID_INSERT = "allowGeneratedIdInsert";
+    public static final String FIELD_NAME_CAN_BE_NULL = "canBeNull";
+    public static final String FIELD_NAME_COLUMN_DEFINITION = "columnDefinition";
+    public static final String FIELD_NAME_COLUMN_NAME = "columnName";
+    public static final String FIELD_NAME_DATA_PERSISTER = "dataPersister";
+    public static final String FIELD_NAME_DEFAULT_VALUE = "defaultValue";
+    public static final String FIELD_NAME_FIELD_NAME = "fieldName";
+    public static final String FIELD_NAME_FOREIGN = "foreign";
+    public static final String FIELD_NAME_FOREIGN_AUTO_CREATE = "foreignAutoCreate";
+    public static final String FIELD_NAME_FOREIGN_AUTO_REFRESH = "foreignAutoRefresh";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION = "foreignCollection";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_COLUMN_NAME = "foreignCollectionColumnName";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_EAGER = "foreignCollectionEager";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_FOREIGN_FIELD_NAME = "foreignCollectionForeignFieldName";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_FOREIGN_FIELD_NAME_OLD = "foreignCollectionForeignColumnName";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_ORDER_ASCENDING = "foreignCollectionOrderAscending";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_ORDER_COLUMN_NAME = "foreignCollectionOrderColumnName";
+    public static final String FIELD_NAME_FOREIGN_COLLECTION_ORDER_COLUMN_NAME_OLD = "foreignCollectionOrderColumn";
+    public static final String FIELD_NAME_FOREIGN_COLUMN_NAME = "foreignColumnName";
+    public static final String FIELD_NAME_FORMAT = "format";
+    public static final String FIELD_NAME_GENERATED_ID = "generatedId";
+    public static final String FIELD_NAME_GENERATED_ID_SEQUENCE = "generatedIdSequence";
+    public static final String FIELD_NAME_ID = "id";
+    public static final String FIELD_NAME_INDEX = "index";
+    public static final String FIELD_NAME_INDEX_NAME = "indexName";
+    public static final String FIELD_NAME_MAX_EAGER_FOREIGN_COLLECTION_LEVEL = "foreignCollectionMaxEagerLevel";
+    public static final String FIELD_NAME_MAX_EAGER_FOREIGN_COLLECTION_LEVEL_OLD = "maxEagerForeignCollectionLevel";
+    public static final String FIELD_NAME_MAX_FOREIGN_AUTO_REFRESH_LEVEL = "maxForeignAutoRefreshLevel";
+    public static final String FIELD_NAME_PERSISTER_CLASS = "persisterClass";
+    public static final String FIELD_NAME_READ_ONLY = "readOnly";
+    public static final String FIELD_NAME_THROW_IF_NULL = "throwIfNull";
+    public static final String FIELD_NAME_UNIQUE = "unique";
+    public static final String FIELD_NAME_UNIQUE_COMBO = "uniqueCombo";
+    public static final String FIELD_NAME_UNIQUE_INDEX = "uniqueIndex";
+    public static final String FIELD_NAME_UNIQUE_INDEX_NAME = "uniqueIndexName";
+    public static final String FIELD_NAME_UNKNOWN_ENUM_VALUE = "unknownEnumValue";
+    public static final String FIELD_NAME_USE_GET_SET = "useGetSet";
+    public static final String FIELD_NAME_VERSION = "version";
+    public static final String FIELD_NAME_WIDTH = "width";
+}

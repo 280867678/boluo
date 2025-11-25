@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/fq_include_activity_title_bar" />
+    <FrameLayout android:id="@id/fl_content_view" android:background="@color/fq_colorBgPrimary_2" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <androidx.core.widget.NestedScrollView android:id="@id/nsv_auth_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_anchor_auth_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/fq_include_divider_view" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/fq_colorWhite" android:paddingLeft="35.0dip" android:paddingTop="20.0dip" android:paddingRight="35.0dip" android:paddingBottom="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="75.0dip" android:layout_height="75.0dip" android:src="@drawable/fq_ic_ml_setup_imgs" android:layout_marginEnd="16.0dip" />
+                        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:id="@id/tv_auth_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_anchor_auth_tips_1" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:gravity="center_vertical" android:id="@id/tv_guide_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/fq_ml_anchor_auth_tips_2" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_gray_9D" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="@string/fq_ml_user_identity_auth" android:layout_marginStart="10.0dip" />
+                    <RelativeLayout style="@style/fq_setting_item_bg_style">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_anchor_identity_auth" android:drawableLeft="@drawable/fq_ic_ml_setup_identity" android:drawablePadding="14.0dip" />
+                        <TextView android:textSize="14.0sp" android:textColor="#ff4add27" android:id="@id/tv_auth_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_order_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:visibility="gone" android:layout_marginTop="10.0dip" style="@style/fq_setting_item_bg_style">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_start_order" android:drawableLeft="@drawable/fq_ic_ml_setup_takeorders" android:drawablePadding="14.0dip" />
+                        <CheckBox android:id="@id/cb_take_orders" android:background="@drawable/fq_ml_selector_checkbox_bg" android:layout_width="40.0dip" android:layout_height="20.0dip" android:button="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_take_order" android:visibility="gone" style="@style/fq_setting_item_bg_style">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_grab_an_order" android:drawableLeft="@drawable/fq_ic_ml_setup_viefor" android:drawablePadding="14.0dip" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:id="@id/tv_order_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_order_price_edit_bg" android:layout_marginTop="10.0dip" style="@style/fq_setting_item_bg_style">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_order_price_edit" android:drawableLeft="@drawable/fq_ic_ml_setup_price" android:drawablePadding="14.0dip" />
+                        <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:id="@id/tv_price_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                    <include layout="@layout/fq_ml_include_setup_divider_view" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:id="@id/tv_order_record" android:text="@string/fq_ml_order_record" android:drawableLeft="@drawable/fq_ic_ml_setup_order" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="14.0dip" style="@style/fq_setting_item_text_bg_style" />
+                    <include layout="@layout/fq_ml_include_setup_divider_view" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:id="@id/tv_blacklist_management" android:text="@string/fq_ml_blacklist_management" android:drawableLeft="@drawable/fq_ic_ml_setup_blacklist" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="14.0dip" style="@style/fq_setting_item_text_bg_style" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_gray_9D" android:id="@id/tv_base_info_upload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="@string/fq_ml_base_info_upload" android:layout_marginStart="10.0dip" />
+                <View android:id="@id/v_portrait_bg_top" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="10.0dip" />
+                <RelativeLayout android:id="@id/rl_setup_portrait_bg" android:paddingTop="7.0dip" android:paddingBottom="7.0dip" style="@style/fq_setting_item_bg_style">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_avatar_setting" android:drawableLeft="@drawable/fq_ic_ml_setup_portrait" android:drawablePadding="14.0dip" android:layout_centerVertical="true" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                        <ImageView android:id="@id/iv_avatar" android:layout_width="30.0dip" android:layout_height="30.0dip" android:src="@drawable/fq_ic_ml_setup_default_photo" />
+                        <ImageView android:id="@id/iv_avatar_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_ml_setup_arrow_gray" android:layout_marginStart="12.0dip" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <include layout="@layout/fq_ml_include_setup_divider_view" />
+                <RelativeLayout android:id="@id/rl_setup_video_bg" style="@style/fq_setting_item_bg_style">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:id="@id/tv_setup_video_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_video_management" android:drawableLeft="@drawable/fq_ic_ml_setup_video" android:drawablePadding="14.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:id="@id/tv_video_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <include layout="@layout/fq_ml_include_setup_divider_view" />
+                <RelativeLayout android:id="@id/rl_setup_pic_bg" style="@style/fq_setting_item_bg_style">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:id="@id/tv_setup_pic_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_pic_management" android:drawableLeft="@drawable/fq_ic_ml_setup_pic" android:drawablePadding="14.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:id="@id/tv_pic_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_ml_setup_arrow_gray" android:drawablePadding="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <include layout="@layout/fq_ml_include_setup_divider_view" />
+                <RelativeLayout style="@style/fq_setting_item_bg_style">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_signature" android:drawableLeft="@drawable/fq_ic_ml_setup_signature" android:drawablePadding="14.0dip" />
+                    <ImageView android:id="@id/iv_signature_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_ic_ml_setup_edit" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <RelativeLayout android:background="@color/fq_colorWhite" android:paddingBottom="25.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="52.0dip" android:paddingEnd="16.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_37" android:id="@id/tv_signature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="@string/fq_ml_signature_tips" />
+                </RelativeLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_anchor_reject_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/fq_include_divider_view" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/fq_colorWhite" android:paddingLeft="35.0dip" android:paddingTop="20.0dip" android:paddingRight="35.0dip" android:paddingBottom="32.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="75.0dip" android:layout_height="75.0dip" android:src="@drawable/fq_ic_ml_setup_imgs" android:layout_marginEnd="16.0dip" />
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/fq_ml_text_black_37" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_anchor_auth_reject_tips" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_gray_A7" android:gravity="center_vertical" android:id="@id/tv_reject_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/fq_ml_anchor_auth_tips_2" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="bottom|center" android:orientation="vertical" android:background="@color/fq_colorWhite" android:paddingBottom="50.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip">
+                <TextView android:textSize="16.0dip" android:textColor="@color/fq_ml_text_black_39" android:gravity="center" android:id="@id/tv_back_home" android:background="@drawable/fq_ml_shape_black_btn_frame" android:paddingLeft="50.0dip" android:paddingTop="12.0dip" android:paddingRight="50.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:text="@string/fq_ml_back_home" />
+                <TextView android:textSize="16.0dip" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@id/tv_again_auth" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="50.0dip" android:paddingTop="12.0dip" android:paddingRight="50.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="25.0dip" android:text="@string/fq_ml_again_auth" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <RelativeLayout android:id="@id/rl_bottom_bg" android:background="@drawable/fq_shape_white_top_shadow_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:enabled="false" android:textSize="16.0dip" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@id/tv_submit" android:background="@drawable/fq_btn_round_red_selector" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="25.0dip" android:text="@string/fq_ml_submit_auth_apply" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_gray_9D" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/fq_ml_submit_auth_apply_tips" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

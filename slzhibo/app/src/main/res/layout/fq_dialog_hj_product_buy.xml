@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="330.0dip" android:layout_height="340.0dip">
+        <ImageView android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/fq_ic_hj_product_buy_behind" />
+        <ImageView android:layout_width="fill_parent" android:layout_height="140.0dip" android:src="@drawable/fq_ic_hj_product_buy_front" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/iv_buy" android:layout_width="200.0dip" android:layout_height="82.0dip" android:layout_marginBottom="24.0dip" android:src="@drawable/fq_ic_hj_product_buy_btn" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffd7967e" android:id="@id/tv_think" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:text="@string/fq_hj_buy_think" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="20.0dip" android:src="@drawable/fq_ic_h5_close" />
+</LinearLayout>

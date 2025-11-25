@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include layout="@layout/include_classification_type" />
+    <View android:id="@id/view_loading" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/ptr_recycler_view" />
+</RelativeLayout>

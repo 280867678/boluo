@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/dl_pattern_login_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:src="@mipmap/common_bottom_pop_close" android:layout_alignParentRight="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="76.0dip" android:text="验证登录密码以关闭手势密码" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/theme" android:id="@id/text_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:text="帐号：+86 " />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/edit_invitation_bg" android:layout_width="294.0dip" android:layout_height="40.0dip" android:layout_marginTop="32.0dip">
+            <EditText android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:textColorHint="@color/color_cc" android:id="@id/edt_password" android:background="@null" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="10.0dip" android:hint="请输入登录密码" android:singleLine="true" android:maxLength="12" android:layout_weight="1.0" android:inputType="numberPassword" android:textCursorDrawable="@drawable/edit_cursor" />
+            <ImageView android:id="@id/img_clear" android:layout_width="40.0dip" android:layout_height="fill_parent" android:src="@mipmap/common_input_clear" android:scaleType="center" />
+        </LinearLayout>
+        <TextView android:textSize="14.0sp" android:textColor="@color/text_red" android:id="@id/text_state" android:visibility="invisible" android:layout_width="294.0dip" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="密码错误" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/text_ok" android:background="@drawable/btn_modify_pressed" android:layout_width="315.0dip" android:layout_height="40.0dip" android:layout_marginTop="24.0dip" android:text="确定" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/text_9f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="提示：若忘记了登录密码，可卸载后重装APP" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/comm_titlebar_text_selector" android:id="@id/tv_official_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="官网：xxxx.yyyy.zzz" />
+    </LinearLayout>
+</RelativeLayout>

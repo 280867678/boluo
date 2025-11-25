@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/include_line_nopadding" />
+    <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="8.0dip" layout="@layout/include_line_nopadding" />
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:paddingBottom="12.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip">
+                    <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="标题" />
+                    <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_66" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="（4-24个字）" />
+                </LinearLayout>
+                <RelativeLayout android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+                    <EditText android:textSize="14.0sp" android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:gravity="top" android:id="@id/edtTitle" android:background="@null" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="请输入标题" android:maxLength="24" />
+                </RelativeLayout>
+            </LinearLayout>
+            <include layout="@layout/include_line_nopadding" />
+            <include android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="8.0dip" layout="@layout/include_line_nopadding" />
+            <com.seven.movie.lvideo.mvp.ui.widget.UpLoadVideoView android:id="@id/uploadView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <include layout="@layout/include_line_nopadding" />
+            <include android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="8.0dip" layout="@layout/include_line_nopadding" />
+            <LinearLayout android:orientation="vertical" android:id="@id/llPrice" android:background="@color/public_white" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="46.0dip">
+                    <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center|left" android:layout_gravity="center" android:paddingLeft="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设置价格" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/text_66" android:layout_gravity="center" android:id="@id/tvConfigInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <RelativeLayout android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+                    <EditText android:textSize="14.0sp" android:textColor="@color/text_title" android:textColorHint="@color/text_cc" android:gravity="top" android:id="@id/etPrice" android:background="@null" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="请输入金额(若不输入则视为免费)" android:digits="\ 1234567890" android:inputType="number" />
+                </RelativeLayout>
+                <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_66" android:id="@id/tvPriceInfo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/public_mar_top_16dp" android:layout_marginTop="@dimen/public_mar_top_16dp" android:layout_marginRight="@dimen/public_mar_top_16dp" android:text="@string/upload_price_tips_one" android:lineSpacingExtra="4.0dip" />
+                <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_66" android:id="@id/tvPriceInfoTwo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/public_mar_top_16dp" android:layout_marginTop="2.0dip" android:layout_marginRight="@dimen/public_mar_top_16dp" android:text="@string/upload_price_tips_two" android:lineSpacingExtra="4.0dip" />
+                <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_66" android:id="@id/tvPriceInfoThree" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/public_mar_top_16dp" android:layout_marginTop="2.0dip" android:layout_marginRight="@dimen/public_mar_top_16dp" android:text="@string/upload_price_tips_two" android:lineSpacingExtra="4.0dip" />
+            </LinearLayout>
+            <include layout="@layout/include_line_nopadding" />
+            <com.seven.movie.lvideo.mvp.ui.widget.UploadTimeView android:id="@id/uploadTime" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+            <include android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="8.0dip" layout="@layout/include_line_nopadding" />
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center|left" android:layout_gravity="center" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="同意开放已购买用户下载本视频" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <CheckedTextView android:textSize="13.0sp" android:textColor="@color/text_66" android:layout_gravity="center" android:id="@id/tvAgreeDownload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:button="@null" android:text="同意" android:drawableLeft="@drawable/tv_upload_check_bg" android:drawablePadding="6.0dip" />
+                    <CheckedTextView android:textSize="13.0sp" android:textColor="@color/text_66" android:layout_gravity="center" android:id="@id/tvNoAgreeDownload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:button="@null" android:text="不同意" android:drawableLeft="@drawable/tv_upload_check_bg" android:drawablePadding="6.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <include layout="@layout/include_line_nopadding" />
+            <include android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="8.0dip" layout="@layout/include_line_nopadding" />
+            <com.seven.movie.lvideo.mvp.ui.widget.VideoTagDialogView android:id="@id/videoTagView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <include layout="@layout/include_line_nopadding" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+                <RelativeLayout android:id="@id/rlAgree" android:paddingLeft="10.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center" android:id="@id/ivAgree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_rb_nor_gray" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_33" android:layout_gravity="center" android:id="@id/tvAgree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已阅读并同意" />
+                <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/red" android:layout_gravity="center" android:id="@id/tvUploadTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="《上传须知》" />
+            </LinearLayout>
+            <TextView android:enabled="false" android:id="@id/tvSubmit" android:background="@drawable/btn_white_enable_nomal" android:layout_marginTop="14.0dip" android:layout_marginBottom="50.0dip" android:text="提交" style="@style/btn_nomal" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

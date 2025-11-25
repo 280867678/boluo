@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0sp" android:textColor="@color/fq_text_white_color" android:gravity="left" android:id="@id/tv_voice_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toLeftOf="@id/iv_voice_close" android:lineSpacingMultiplier="1.1" />
+    <ImageView android:id="@id/iv_voice_close" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/fq_ic_live_voice_translation_close" android:layout_alignParentRight="true" />
+</merge>

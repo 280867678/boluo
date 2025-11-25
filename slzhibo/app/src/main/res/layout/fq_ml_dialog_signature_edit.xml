@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/fq_shape_top_corners_white_bg" android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/fq_ml_text_black_39" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_ml_signature_edit" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/fq_colorRed" android:id="@id/tv_submit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_btn_submit" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <EditText android:textSize="14.0sp" android:textColor="@color/fq_ml_text_black_27" android:gravity="center|left|top" android:id="@id/et_content" android:background="@drawable/fq_ml_shape_edt_bg_2" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="174.0dip" android:layout_marginTop="18.0dip" android:maxLength="20" android:textCursorDrawable="@drawable/fq_cursor" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_ml_text_black_27" android:layout_gravity="right" android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="0/20" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/st_refresh" android:layout_width="fill_parent" android:layout_height="fill_parent" app:srlDragRate="0.7" app:srlEnableOverScrollDrag="true">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rw_list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <ImageView android:id="@id/iv_share" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <include layout="@layout/include_my_title" />
+</RelativeLayout>

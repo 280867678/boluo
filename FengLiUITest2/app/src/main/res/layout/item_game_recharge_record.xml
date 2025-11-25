@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_color_fa_corner_5" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_recharge" android:lines="1" />
+        <com.comod.baselib.view.CustomTextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_f8c855" android:ellipsize="end" android:gravity="end" android:id="@id/tv_price" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <View android:background="@color/color_eee" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="@dimen/dimen_12dp" android:layout_marginBottom="@dimen/dimen_12dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="@dimen/dimen_12dp" android:layout_height="@dimen/dimen_12dp" android:src="@mipmap/ic_time" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_recharge_time" android:lines="1" android:layout_marginStart="@dimen/dimen_5dp" />
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:gravity="end" android:id="@id/tv_time" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp">
+        <ImageView android:layout_width="@dimen/dimen_12dp" android:layout_height="@dimen/dimen_12dp" android:src="@mipmap/ic_status_small" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_recharge_status" android:lines="1" android:layout_marginStart="@dimen/dimen_5dp" />
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_b3" android:ellipsize="end" android:gravity="end" android:id="@id/tv_status" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_10dp" />
+    </LinearLayout>
+</LinearLayout>

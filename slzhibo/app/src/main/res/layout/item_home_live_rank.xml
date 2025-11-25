@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/ll_rank" android:background="@mipmap/home_live_rank_bg" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/dp50" android:layout_marginTop="@dimen/dp8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_charm" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textAppearance="@style/text_main_14_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sp_12" android:layout_marginRight="2.0dip" android:text="魅力偶像" />
+        <RelativeLayout android:gravity="center" android:id="@id/rl_top_1" android:paddingBottom="7.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_top_1" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="1.0dip" android:layout_marginBottom="1.0dip" android:src="@drawable/circle_white" android:layout_alignBottom="@id/iv_top_bg" />
+            <ImageView android:id="@id/iv_top_bg" android:background="@mipmap/home_live_rank_headring" android:layout_width="28.0dip" android:layout_height="36.0dip" />
+        </RelativeLayout>
+        <ImageView android:id="@id/iv_top_2" android:visibility="invisible" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="-10.0dip" android:src="@drawable/circle_white" />
+        <ImageView android:id="@id/iv_top_3" android:visibility="invisible" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="-10.0dip" android:src="@drawable/circle_white" />
+    </LinearLayout>
+    <View android:background="#ff818289" android:layout_width="1.0dip" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dp15" android:layout_marginBottom="@dimen/dp15" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_strength" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <TextView android:textAppearance="@style/text_main_14_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sp_12" android:layout_marginRight="2.0dip" android:text="全站富豪" />
+        <RelativeLayout android:gravity="center" android:id="@id/rl_strength_1" android:paddingBottom="7.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_strength_1" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="1.0dip" android:layout_marginBottom="1.0dip" android:src="@drawable/circle_white" android:layout_alignBottom="@id/iv_top2_bg" />
+            <ImageView android:id="@id/iv_top2_bg" android:background="@mipmap/home_live_rank_headring" android:layout_width="28.0dip" android:layout_height="36.0dip" />
+        </RelativeLayout>
+        <ImageView android:id="@id/iv_strength_2" android:visibility="invisible" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="-10.0dip" android:src="@drawable/circle_white" />
+        <ImageView android:id="@id/iv_strength_3" android:visibility="invisible" android:layout_width="27.0dip" android:layout_height="27.0dip" android:layout_marginLeft="-10.0dip" android:src="@drawable/circle_white" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="16.0dip" android:paddingTop="16.0dip" android:paddingRight="26.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="#ff63487d" android:gravity="center_horizontal" android:id="@id/tv_top_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:minWidth="20.0dip" />
+    <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/tv_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/tv_top_number" />
+    <TextView android:textSize="12.0sp" android:textColor="#ff886f9e" android:id="@id/tv_anchor_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+    <View android:id="@id/v_divider" android:background="#ff321b55" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="16.0dip" android:layout_toRightOf="@id/tv_top_number" android:layout_below="@id/tv_top_number" />
+</RelativeLayout>

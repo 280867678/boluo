@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="150.0dip">
+        <FrameLayout android:background="@drawable/fq_login_white_shadow_bg" android:layout_width="90.0dip" android:layout_height="90.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/fq_ic_login_logo" />
+        </FrameLayout>
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dip" android:layout_marginRight="25.0dip" android:src="@drawable/fq_ic_login_point" />
+        <FrameLayout android:background="@drawable/fq_login_white_shadow_bg" android:layout_width="90.0dip" android:layout_height="90.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_type_logo" android:layout_width="48.0dip" android:layout_height="48.0dip" android:src="@drawable/fq_ic_login_logo" />
+        </FrameLayout>
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ff682020" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dip" android:text="@string/fq_fast_login_tips" />
+    <TextView android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@id/tv_auth_login" android:background="@drawable/fq_btn_attention_selector" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="30.0dip" android:text="@string/fq_fast_auth_login" />
+</LinearLayout>

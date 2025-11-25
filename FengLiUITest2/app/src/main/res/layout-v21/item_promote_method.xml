@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/dimen_20sp" android:textStyle="bold|italic" android:textColor="@color/color_ffd9a9" android:id="@id/tv_no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_12dp" />
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/dimen_12dp" android:paddingTop="@dimen/dimen_12dp" android:paddingRight="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/primary_text_size" android:textStyle="bold" android:textColor="@color/color_ffd9a9" android:id="@id/tv_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/layout_app_icons" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/img_app_icons_4" android:visibility="gone" android:layout_width="@dimen/dimen_30dp" android:layout_height="@dimen/dimen_30dp" android:scaleType="centerCrop" android:layout_marginEnd="-12.0dip" android:translationZ="1.0dip" />
+                <ImageView android:id="@id/img_app_icons_3" android:visibility="gone" android:layout_width="@dimen/dimen_30dp" android:layout_height="@dimen/dimen_30dp" android:scaleType="centerCrop" android:layout_marginEnd="-12.0dip" android:translationZ="2.0dip" />
+                <ImageView android:id="@id/img_app_icons_2" android:visibility="gone" android:layout_width="@dimen/dimen_30dp" android:layout_height="@dimen/dimen_30dp" android:scaleType="centerCrop" android:layout_marginEnd="-12.0dip" android:translationZ="3.0dip" />
+                <ImageView android:id="@id/img_app_icons_1" android:visibility="gone" android:layout_width="@dimen/dimen_30dp" android:layout_height="@dimen/dimen_30dp" android:scaleType="centerCrop" android:translationZ="4.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_b8c1cc" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:layout_marginBottom="@dimen/dimen_12dp" />
+        <View android:background="#11ffffff" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    </LinearLayout>
+</LinearLayout>

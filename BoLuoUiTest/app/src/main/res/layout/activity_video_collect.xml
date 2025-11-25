@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_cover" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_200dp" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_title" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_44dp">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/img_back" android:background="?selectableItemBackground" android:padding="@dimen/dimen_14dp" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dimen_44dp" android:layout_height="fill_parent" android:src="@mipmap/ic_back_white" android:scaleType="fitCenter" android:onClick="backClick" />
+                <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_44dp" android:layout_marginEnd="@dimen/dimen_44dp" />
+            </FrameLayout>
+            <View android:id="@id/line" android:background="@color/color_f5" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+        </LinearLayout>
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:orientation="vertical" android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/fq_colorBgPrimary_2" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/fq_include_activity_title_bar" />
+    <FrameLayout android:id="@id/fl_content_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/rl_content_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_tips_bg_1" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:paddingLeft="13.0dip" android:paddingTop="6.0dip" android:paddingRight="13.0dip" android:paddingBottom="13.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/fq_text_black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/fq_hj_open_receive_tips" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorGray66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/fq_hj_open_receive_tips_1" android:drawableLeft="@drawable/fq_hj_open_red_dot_tips" android:drawablePadding="6.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorGray66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/fq_hj_open_receive_tips_2" android:drawableLeft="@drawable/fq_hj_open_red_dot_tips" android:drawablePadding="6.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorGray66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/fq_hj_open_receive_tips_3" android:drawableLeft="@drawable/fq_hj_open_red_dot_tips" android:drawablePadding="6.0dip" />
+                </LinearLayout>
+                <ImageView android:layout_width="125.0dip" android:layout_height="125.0dip" android:src="@drawable/fq_ic_hj_gift_box" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:paddingLeft="13.0dip" android:paddingTop="10.0dip" android:paddingRight="13.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip" android:layout_below="@id/ll_tips_bg_1">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/fq_text_black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/fq_hj_open_incompatible_tips" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_black" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/fq_hj_reach_all_condition_tips" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dip" android:layout_marginBottom="8.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_black" android:id="@id/tv_fans_tips" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorRed" android:id="@id/tv_fans_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+                <include layout="@layout/fq_include_divider_view" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_black" android:id="@id/tv_time_tips" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/fq_colorRed" android:id="@id/tv_time_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip" android:layout_alignParentBottom="true">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip">
+                    <CheckBox android:id="@id/cb_protocol" android:background="@drawable/fq_yx_check_selector" android:layout_width="16.0dip" android:layout_height="16.0dip" android:checked="false" android:button="@null" android:layout_marginEnd="5.0dip" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/fq_text_black" android:id="@id/tv_protocol" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_white_color" android:id="@id/tv_apply_open" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="20.0dip" android:paddingTop="9.0dip" android:paddingRight="20.0dip" android:paddingBottom="9.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_apply_open" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_verify_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="14.0sp" android:textColor="@color/fq_text_gray" android:gravity="center" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="176.0dip" android:text="@string/fq_hj_apply_verify" android:drawableTop="@drawable/fq_ic_hj_default_rejected" android:drawablePadding="11.0dip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

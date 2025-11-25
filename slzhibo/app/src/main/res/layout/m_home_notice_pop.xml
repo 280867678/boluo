@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="312.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="284.0dip" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="284.0dip" android:layout_height="wrap_content">
+            <ImageView android:layout_width="fill_parent" android:layout_height="144.0dip" android:src="@mipmap/pop_news_bg" android:scaleType="fitXY" />
+            <com.seven.movie.commonres.widget.PMWebview android:id="@id/wv_notice" android:layout_width="fill_parent" android:layout_height="208.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="14.0dip" android:fadeScrollbars="false" android:overScrollMode="never" />
+            <View android:id="@id/v_notice_no_button" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="24.0dip" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_notice_has_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="14.0dip">
+                <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_16_regular" android:gravity="center" android:id="@id/rtv_notice_btn_one" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="按钮" android:layout_weight="1.0" app:rv_backgroundColor="@color/color_theme1" app:rv_cornerRadius="18.0dip" />
+                <View android:id="@id/v_notice_divide" android:layout_width="16.0dip" android:layout_height="1.0dip" />
+                <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_16_regular" android:gravity="center" android:id="@id/rtv_notice_btn_two" android:layout_width="fill_parent" android:layout_height="36.0dip" android:text="按钮" android:layout_weight="1.0" app:rv_backgroundColor="@color/color_theme1" app:rv_cornerRadius="18.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageView android:layout_gravity="center" android:id="@id/iv_close" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="24.0dip" android:src="@mipmap/common_pop_close" />
+</LinearLayout>

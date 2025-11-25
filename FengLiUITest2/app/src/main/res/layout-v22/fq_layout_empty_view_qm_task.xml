@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="300.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_hd_task_bg" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="12.0sp" android:textColor="@color/fq_qm_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_qm_publish_task_empty_tips" android:drawableTop="@drawable/fq_ic_qm_task_empty" android:drawablePadding="8.0dip" />
+        <FrameLayout android:id="@id/fl_btn_bg" android:background="@drawable/fq_qm_primary_btn_frame" android:paddingLeft="16.0dip" android:paddingTop="9.0dip" android:paddingRight="16.0dip" android:paddingBottom="9.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:minWidth="130.0dip" android:paddingHorizontal="16.0dip" android:paddingVertical="9.0dip">
+            <TextView android:textSize="14.0sp" android:textColor="@color/fq_qm_primary" android:layout_gravity="center" android:id="@id/tv_empty_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_qm_add_new_task" android:drawableLeft="@drawable/fq_ic_qm_task_add" android:drawablePadding="8.0dip" />
+        </FrameLayout>
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/fq_qm_gray" android:layout_gravity="center" android:id="@id/tv_task_list" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_qm_task_list_empty_tips" android:drawableTop="@drawable/fq_ic_qm_task_record_empty" android:drawablePadding="8.0dip" />
+</FrameLayout>

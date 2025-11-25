@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_bg" android:background="@drawable/tv_sesame_coin_selected_bg" android:layout_width="118.0dip" android:layout_height="154.0dip">
+        <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_vip_icon" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginTop="16.0dip" />
+            <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_vip_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            <TextView android:textSize="@dimen/public_font_14sp" android:textStyle="bold" android:textColor="@color/color_theme1" android:layout_gravity="center" android:id="@id/tv_special_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+            <com.seven.movie.commonres.widget.MiddleLineTextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_old_price" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginTop="6.0dip" android:src="@mipmap/rchg_tag_rec" />
+    </RelativeLayout>
+</LinearLayout>

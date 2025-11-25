@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_layout" android:background="@mipmap/gamepro_popup_bg_code" android:layout_width="300.0dip" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/public_font_24sp" android:textColor="@color/dividends_big_number" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="20.0dip" android:singleLine="true" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/gamepro_popup_left_line" />
+            <TextView android:textSize="@dimen/public_font_16sp" android:textColor="@color/public_color_fed4ff" android:id="@id/tv_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dip" android:layout_marginRight="7.0dip" android:text="@string/game_rate" />
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/gamepro_popup_right_line" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/public_white" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:text="邀请朋友扫码下载" />
+        <RelativeLayout android:layout_gravity="center" android:background="@drawable/tv_game_qr_bg" android:layout_width="160.0dip" android:layout_height="160.0dip" android:layout_marginTop="8.0dip">
+            <ImageView android:id="@id/iv_qr" android:layout_width="155.0dip" android:layout_height="155.0dip" android:src="@color/public_white" android:layout_centerInParent="true" />
+            <com.seven.movie.commonres.loading.LoadingView android:id="@id/loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_promotion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-24.0dip" android:src="@mipmap/gamepro_popup_copy" android:layout_below="@id/ll_layout" android:layout_centerHorizontal="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_close" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="24.0dip" android:src="@mipmap/common_pop_close" android:layout_below="@id/iv_promotion" android:layout_centerHorizontal="true" />
+</RelativeLayout>

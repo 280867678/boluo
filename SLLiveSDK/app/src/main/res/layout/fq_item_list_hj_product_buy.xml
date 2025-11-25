@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="horizontal" android:paddingLeft="13dp" android:paddingTop="10dp" android:paddingRight="13dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/fq_shape_dialog_white_corner_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="10dp" android:paddingTop="10dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@+id/iv_anchor_avatar" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="5dp"/>
+            <TextView android:textSize="14sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/fq_ic_hj_arrow_gray" android:drawablePadding="5dp"/>
+        </LinearLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="120dp" android:layout_marginTop="8dp">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="10dp" android:paddingRight="10dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="88dp">
+                    <FrameLayout android:layout_width="88dp" android:layout_height="match_parent" android:layout_marginEnd="15dp">
+                        <ImageView android:id="@+id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_hj_cover_shadow_bg"/>
+                        <TextView android:textSize="11sp" android:textColor="@color/fq_text_white_color" android:gravity="center" android:id="@+id/tv_product_update" android:background="@drawable/fq_hj_product_update_bg" android:paddingLeft="5dp" android:paddingTop="2dp" android:paddingRight="5dp" android:paddingBottom="2dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_buy_update" android:includeFontPadding="false"/>
+                    </FrameLayout>
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:textSize="14dp" android:textColor="@color/fq_text_black" android:id="@+id/tv_product_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2"/>
+                        <TextView android:textSize="12dp" android:textColor="@color/fq_text_gray" android:id="@+id/tv_buy_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_below="@+id/tv_product_name"/>
+                    </RelativeLayout>
+                </LinearLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="8dp">
+                    <TextView android:textSize="14dp" android:textColor="@color/fq_text_black" android:id="@+id/tv_buy_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true"/>
+                    <TextView android:textSize="14dp" android:textColor="@color/fq_text_gray" android:id="@+id/tv_original_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10dp" android:layout_toStartOf="@+id/tv_buy_price"/>
+                </RelativeLayout>
+            </LinearLayout>
+            <RelativeLayout android:id="@+id/rl_disable_bg" android:background="@drawable/fq_hj_product_disable_bg" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textSize="16sp" android:textColor="@color/fq_colorWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_product_disable_tips" android:drawableLeft="@drawable/fq_ic_hj_player_inform" android:drawablePadding="5dp" android:layout_centerInParent="true"/>
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

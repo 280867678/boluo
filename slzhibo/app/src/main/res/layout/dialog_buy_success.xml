@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="280.0dip" android:layout_height="400.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@mipmap/pop_buy_done_bg" android:layout_width="280.0dip" android:layout_height="320.0dip">
+        <TextView android:textSize="@dimen/public_font_20sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="160.0dip" android:text="@string/user_buy_success" />
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <View android:layout_gravity="center" android:background="@color/theme" android:layout_width="53.0dip" android:layout_height="1.0px" />
+            <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/theme" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:text="@string/dl_register_info" />
+            <View android:layout_gravity="center" android:background="@color/theme" android:layout_width="53.0dip" android:layout_height="1.0px" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="18.0dip" android:layout_marginRight="24.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_user_vip" android:layout_width="60.0dip" android:layout_height="60.0dip" />
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_weight="1.0">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/text_title" android:id="@id/tv_user_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="月卡" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:id="@id/tv_user_time_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_9f" android:id="@id/tv_user_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="180天无限观看 专属超清画质 \n缓存功能" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/iv_close" android:layout_width="32.0dip" android:layout_height="32.0dip" android:src="@mipmap/common_pop_close" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

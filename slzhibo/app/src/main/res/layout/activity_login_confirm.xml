@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/dp88" android:layout_height="@dimen/dp88" android:layout_marginTop="65.0dip" android:src="@mipmap/reg_scan_authorize_img" />
+    <TextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_height_32dp" android:text="@string/scan_login_tips" />
+    <TextView android:textAppearance="@style/text_99_14_regular" android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_mar_top_8dp" android:text="@string/scan_login_tips_warn" />
+    <Button android:textAppearance="@style/text_main_16_regular" android:id="@id/btn_login" android:background="@drawable/btn_login_confirm_bg" android:layout_width="fill_parent" android:layout_height="@dimen/dp40" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/public_width_48dp" android:layout_marginRight="16.0dip" android:text="@string/scan_login_confirm" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/btn_login_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp20" android:text="@string/scan_login_cancel" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="84.0dip" android:layout_height="114.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_image_tag" android:layout_width="@dimen/dp60" android:layout_height="@dimen/dp60" android:layout_marginTop="16.0dip" android:src="@drawable/bg_avtar" />
+    <TextView android:textAppearance="@style/text_white_13_regular_80" android:gravity="center" android:id="@id/tv_tag_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_width_12dp" />
+</LinearLayout>

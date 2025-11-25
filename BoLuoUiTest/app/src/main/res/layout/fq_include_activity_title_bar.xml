@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/title_top_view" android:layout_width="fill_parent" android:layout_height="0.0dip" />
+    <com.slzhibo.library.ui.view.widget.titlebar.BGATitleBar android:id="@id/tb_prepare_title_bar" style="@style/titleBar_style" />
+</LinearLayout>

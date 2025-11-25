@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_h_poster_container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:id="@id/fl_poster_poster_container" android:layout_width="fill_parent" android:layout_height="210.0dip" app:cardBackgroundColor="@color/color_ee" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip" />
+        <ImageView android:id="@id/iv_poster_tag" android:layout_width="34.0dip" android:layout_height="18.0dip" android:layout_marginRight="8.0dip" android:src="@mipmap/home_cover_tag_pay" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_poster_bottom_container" android:paddingBottom="@dimen/public_posterview_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/sp_14" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/tv_poster_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_posterview_top" android:layout_marginRight="8.0dip" android:text="IPZ-653XXXXXX123456789456456789653XXXXXX123456789456456789" android:maxLines="2" android:lineSpacingExtra="2.0dip" />
+        <TextView android:textSize="@dimen/sp_12" android:textColor="@color/text_9f" android:ellipsize="end" android:id="@id/tv_poster_sub_title" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:maxLines="1" />
+    </LinearLayout>
+    <View android:id="@id/v_poster_margin" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/public_pad_bottom_12dp" />
+</LinearLayout>

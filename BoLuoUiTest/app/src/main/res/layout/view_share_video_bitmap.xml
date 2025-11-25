@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/relative_root" android:background="@drawable/bg_video_share" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <ImageView android:layout_width="@dimen/dimen_50dp" android:layout_height="@dimen/dimen_50dp" android:src="@mipmap/ic_launcher" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dip" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_thumb" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_162dp" android:layout_marginTop="@dimen/dimen_15dp" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp" app:riv_corner_radius="5.0dip" />
+        <ImageView android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:src="@mipmap/ic_video_play" android:scaleType="fitCenter" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/linear_more" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginBottom="@dimen/dimen_30dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/image_qrcode" android:visibility="visible" android:layout_width="@dimen/dimen_100dp" android:layout_height="@dimen/dimen_100dp" android:scaleType="fitCenter" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_15dp">
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:gravity="center" android:id="@id/tv_share_code" android:background="@drawable/bg_rectangle_color_fcd935_radius_20_selector" android:paddingLeft="@dimen/dimen_12dp" android:paddingTop="@dimen/dimen_3dp" android:paddingRight="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/second_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:text="@string/open_link_hint" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_share_url" android:background="@drawable/bg_rectangle_color_fcd935_radius_5" android:paddingTop="@dimen/dimen_3dp" android:paddingBottom="@dimen/dimen_3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:maxLines="2" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

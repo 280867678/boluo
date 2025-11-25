@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/text_white_12_regular" android:gravity="center" android:background="@color/color_theme1" android:layout_width="fill_parent" android:layout_height="33.0dip" android:text="@string/with_record_tips" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_title" android:id="@id/tv_info" android:paddingLeft="16.0dip" android:paddingTop="14.0dip" android:paddingBottom="14.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="提现记录" />
+    <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

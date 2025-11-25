@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="60.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="12.0dip">
+        <ImageView android:id="@id/iv_chat_me_msg_status" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="8.0dip" android:src="@mipmap/common_rb_pre_main" android:layout_toLeftOf="@id/rtv_chat_me_content" android:layout_centerVertical="true" />
+        <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_15_regular" android:autoLink="web" android:linksClickable="true" android:id="@id/rtv_chat_me_content" android:paddingLeft="15.0dip" android:paddingTop="8.0dip" android:paddingRight="15.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="对话内容对话内容" android:layout_toLeftOf="@id/civ_chat_me_avatar" android:textIsSelectable="true" app:rv_backgroundColor="@color/color_theme2_90" app:rv_cornerRadius="8.0dip" />
+        <androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/civ_chat_me_avatar" app:cardCornerRadius="4.0dip" app:cardElevation="0.0dip">
+            <ImageView android:id="@id/rciv_chat_me_img" android:layout_width="136.0dip" android:layout_height="136.0dip" android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+        <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_chat_me_avatar" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:src="@mipmap/air_img_avatar" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

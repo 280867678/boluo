@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/nav_home_channel" android:id="@id/page_main_first" android:checked="true" android:title="@string/main_bottom_home" />
+    <item android:icon="@drawable/nav_little_video" android:id="@id/page_main_second" android:title="@string/main_bottom_video" />
+    <item android:icon="@drawable/nav_game_center" android:id="@id/page_main_third" android:title="游戏中心" />
+    <item android:icon="@drawable/nav_live" android:id="@id/page_main_fourth" android:title="@string/main_bottom_live" />
+    <item android:icon="@drawable/nav_community" android:id="@id/page_main_fifth" android:title="社区" />
+    <item android:icon="@drawable/nav_my" android:id="@id/page_main_sixth" android:title="@string/main_bottom_person" />
+</menu>

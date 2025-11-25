@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/st_user_cache" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginBottom="0.5dip" style="@style/collect_record_tab_style" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/vp_user_cache" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/tv_space_text" android:layout_below="@id/st_user_cache" />
+    <TextView android:gravity="center" android:id="@id/tv_space_text" android:visibility="visible" android:layout_width="fill_parent" android:text="正在计算缓存使用量..." android:layout_alignParentBottom="true" style="@style/space_text_view" />
+</RelativeLayout>

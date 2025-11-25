@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sb="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ll_bottom">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="center_vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="0.5dip">
+                <ImageView android:id="@id/iv_code_icon" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" />
+                <TextView android:textSize="17.0dip" android:textColor="@color/text_title" android:id="@id/tv_code_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/cash_poc_coin" android:layout_weight="1.0" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/theme" android:id="@id/tv_white_book" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/cash_white_book" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/white" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="19.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:id="@id/tv_input_add" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="（首次提现自动注册账号）" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="15.0dip">
+                    <LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="8.0dip">
+                        <TextView android:textSize="14.0sp" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="+86" android:drawablePadding="4.0dip" android:layout_centerInParent="true" />
+                        <TextView android:ellipsize="end" android:gravity="center|left" android:layout_gravity="center" android:id="@id/et_input_new_potato" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:singleLine="true" android:maxLength="12" android:layout_weight="1.0" style="@style/transfer_wallet_edt" />
+                    </LinearLayout>
+                </LinearLayout>
+                <include layout="@layout/include_line_no_padding" />
+                <LinearLayout android:gravity="right" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/theme" android:id="@id/tv_wallet_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cash_wallet_down" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="19.0dip">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:id="@id/tv_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cash_balance" android:layout_weight="1.0" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/theme" android:id="@id/tv_out_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cash_all_out" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="@drawable/edit_potato_bg" android:paddingLeft="@dimen/public_mar_left_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/text_66" android:layout_gravity="center" android:id="@id/tv_money_mark" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="¥" />
+                    <EditText android:id="@id/et_input_amount" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="4.0dip" android:hint="@string/cash_min_amount" android:maxLength="12" android:layout_weight="1.0" android:inputType="numberDecimal" style="@style/transfer_wallet_edt" />
+                    <ImageView android:id="@id/iv_amount_clear" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dip" android:src="@mipmap/common_input_clear" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:background="@drawable/code_amount_bg" android:layout_width="fill_parent" android:layout_height="34.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/text_66" android:id="@id/tv_code_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/cash_code_amount" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:gravity="right" android:id="@id/tv_rates" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:text="@string/cash_rates" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:id="@id/tv_poundage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginBottom="20.0dip" android:text="@string/cash_poundage" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="温馨提示:" android:lineSpacingMultiplier="1.3" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="1.提现仅支持提现到" android:lineSpacingMultiplier="1.3" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/theme" android:id="@id/tv_wallet_exchange" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:id="@id/tv_prompt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cash_prompt" android:lineSpacingMultiplier="1.3" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:id="@id/tv_prompt_two" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.3" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_bottom" android:background="@color/white" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_66" android:id="@id/tv_actual_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="@string/cash_actual_amount" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_define" android:background="@drawable/btn_cash_define_select" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip" android:text="@string/cash_define" />
+    </LinearLayout>
+</RelativeLayout>

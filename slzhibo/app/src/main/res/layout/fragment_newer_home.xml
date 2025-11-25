@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_common_home_tab" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/include_home_title" />
+    <com.mhlw.library.slide.SlideLayout android:id="@id/laySlide" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" app:widget_disable_slider_refresh="true">
+        <com.seven.movie.commonres.widget.floatView.slide.MinVerticalMarginFrameLayout android:id="@id/mmf_header" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" app:widget_min_vertical_margin="@dimen/public_height_144dp">
+            <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:background="@color/colorPrimaryDark" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/ll_banner" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.ms.banner.Banner android:id="@id/cb_ad_banner" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_144dp" app:indicator_drawable_selected="@mipmap/home_banner_dot_light" app:indicator_drawable_unselected="@mipmap/home_banner_dot_dark" app:indicator_height="5.0dip" app:indicator_margin="0.0dip" app:indicator_padding="2.0dip" app:indicator_width="5.0dip" app:title_textcolor="@color/white" app:title_textsize="15.0sp" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </com.seven.movie.commonres.widget.floatView.slide.MinVerticalMarginFrameLayout>
+        <com.seven.movie.commonres.widget.floatView.slide.MinVerticalMarginFrameLayout android:id="@id/laySlider" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <com.seven.movie.commonres.widget.floatView.slide.SlideBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_float_container" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <include layout="@layout/include_home_float_target" />
+                    </LinearLayout>
+                </com.seven.movie.commonres.widget.floatView.slide.SlideBarLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-88.0dip">
+                    <androidx.core.widget.NestedScrollView android:id="@id/nsv_left_menu" android:background="@drawable/bg_common_home_tab" android:layout_width="88.0dip" android:layout_height="fill_parent" android:overScrollMode="never">
+                        <LinearLayout android:orientation="vertical" android:id="@id/ll_left_menu" android:background="@drawable/bg_common_home_tab" android:layout_width="88.0dip" android:layout_height="fill_parent">
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_welfare_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_hundred_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_poker_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_fish_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_electron_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_camera_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_lottery_1" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_home_tab_qm_1" />
+                        </LinearLayout>
+                    </androidx.core.widget.NestedScrollView>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_home_content" android:background="@color/white" android:paddingRight="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dp88" android:overScrollMode="never" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.seven.movie.commonres.widget.floatView.slide.MinVerticalMarginFrameLayout>
+    </com.mhlw.library.slide.SlideLayout>
+    <View android:id="@id/v_loading" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

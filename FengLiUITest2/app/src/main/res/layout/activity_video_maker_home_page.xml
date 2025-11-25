@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="fill_parent" android:layout_height="@dimen/dimen_250dp" android:src="@mipmap/bg_video_maker_top" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/layout_view_common_title" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginBottom="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_60dp" android:layout_height="@dimen/dimen_60dp" android:scaleType="centerCrop" app:riv_border_color="@color/white" app:riv_border_width="@dimen/dimen_2dp" app:riv_oval="true" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp">
+                <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+                <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_6dp" layout="@layout/item_video_maker_level" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.comod.baselib.view.CustomTextView android:textSize="@dimen/dimen_20sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_cur_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_80fff" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:text="@string/str_cur_video_rate" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.comod.baselib.view.CustomTextView android:textSize="@dimen/dimen_20sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_next_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+                <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_80fff" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:text="@string/str_next_video_rate" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_color_white_top_radius_10" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dimen_15dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_violation_notice" android:background="@drawable/bg_rectangle_color_e0bd94_gradient_corner_5" android:padding="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+                <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_c17a28" android:ellipsize="end" android:id="@id/tv_warn_tips" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_10dp" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_orange_arrow_right" android:scaleType="fitCenter" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_30dp" android:text="@string/str_upgrade_rules" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp" />
+            <LinearLayout android:orientation="horizontal" android:background="@color/color_f6f7f8" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp">
+                <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_grade" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_vip_grade" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_cumulative_video_income" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_1a" android:ellipsize="end" android:gravity="center" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_share_ratio" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" />
+            </LinearLayout>
+            <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

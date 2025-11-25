@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/tv_question_tips" android:layout_width="fill_parent" android:layout_height="68.0dip">
+        <TextView android:textAppearance="@style/text_66_12_regular" android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:text="若尚无法解决您的问题，建议您可根据问题分类提交反馈意见" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip">
+        <TextView android:textAppearance="@style/text_red_16_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="*" />
+        <TextView android:textAppearance="@style/text_main_16_bold" android:layout_gravity="center" android:id="@id/tv_question_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="请选择问题分类：" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_question_type" android:background="@color/public_white" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    <View android:id="@id/view_line" android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="@dimen/public_mar_left_12dp" android:layout_marginRight="@dimen/public_mar_right_12dp" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_question_type_order" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="64.0dip">
+        <TextView android:textAppearance="@style/text_red_16_bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="*" />
+        <TextView android:textAppearance="@style/text_main_16_bold" android:layout_gravity="center" android:id="@id/tv_question_order_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="请选择订单：" android:layout_weight="1.0" />
+        <TextView android:textAppearance="@style/text_33_14_regular" android:layout_gravity="center" android:id="@id/tv_order_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" android:drawableRight="@mipmap/common_arrow_18_black" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="32.0dip" />
+    <TextView android:textSize="13.0dip" android:textColor="@color/white" android:gravity="center" android:id="@id/xx" android:background="@color/theme" android:layout_width="fill_parent" android:layout_height="32.0dip" android:text="@string/exchange_code_tips" android:layout_alignParentBottom="true" />
+</RelativeLayout>

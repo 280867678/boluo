@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/tv_creator_header_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_title" android:layout_width="fill_parent" android:layout_height="wrap_content" app:sb_title="人气榜" />
+    <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/st_tab" android:layout_width="fill_parent" android:layout_height="40.0dip" style="@style/creator_most_tab_style" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/vp_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

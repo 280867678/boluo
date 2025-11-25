@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rectangle_white_corner_5" android:padding="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_12dp" android:layout_marginEnd="@dimen/dimen_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="@dimen/dimen_176dp" android:layout_height="@dimen/dimen_99dp">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:background="@drawable/bg_cover_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_8dp">
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_d2a152" android:ellipsize="end" android:id="@id/tv_price" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:lines="1" android:includeFontPadding="false" />
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:id="@id/tv_video_duration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:lines="1" android:includeFontPadding="false" />
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:id="@id/tv_play_num" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:lines="1" android:includeFontPadding="false" />
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp" android:lines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@id/progress" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_3dp" android:layout_marginTop="@dimen/dimen_15dp" android:progressDrawable="@drawable/progressbar_gradient_color_yellow" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp">
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_fcd935" android:id="@id/tv_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <Space android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/color_fa5c5c" android:id="@id/tv_cancel" android:background="?selectableItemBackground" android:padding="@dimen/dimen_3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_cancel_upload" android:includeFontPadding="false" />
+    </LinearLayout>
+</LinearLayout>

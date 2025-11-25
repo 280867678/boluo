@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/public_mar_left_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.SquareCardView android:id="@id/cv_home_game_container" android:layout_width="fill_parent" android:layout_height="@dimen/dp85" app:cardCornerRadius="@dimen/dp8" app:cardElevation="0.0dip">
+        <ImageView android:id="@id/iv_home_game_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="right" android:id="@id/iv_tags" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/game_tag_4" android:layout_alignParentRight="true" />
+    </com.seven.movie.commonres.widget.SquareCardView>
+    <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_home_game_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/dp6" android:singleLine="true" />
+</LinearLayout>

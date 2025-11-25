@@ -1,0 +1,41 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+
+        maven { url 'https://jitpack.io' }
+        maven { url "https://maven.aliyun.com/repository/public" }
+
+        maven { url'https://maven.aliyun.com/repository/google/' }
+        maven { url'https://maven.aliyun.com/repository/jcenter/' }
+        maven { url'https://maven.aliyun.com/repository/central/' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+
+        maven { url 'https://jitpack.io' }
+        maven { url "https://maven.aliyun.com/repository/public" }
+
+        maven { url'https://maven.aliyun.com/repository/google/' }
+        maven { url'https://maven.aliyun.com/repository/jcenter/' }
+        maven { url'https://maven.aliyun.com/repository/central/' }
+    }
+}
+
+ext {
+    compileSdkVersion = 25
+    buildToolsVersion = "25.0.3"
+
+    targetSdkVersion = 25
+
+    versionCode = 800800
+    versionName = "0.8.8"
+}
+rootProject.name = "blvl2022-4"
+include ':app',':comod',':slzhibo',':tomato',':ijkplayer-java',':ijkplayer-exo',':ijkplayer-armv5',':ijkplayer-armv7a',
+':ijkplayer-x86', ':ijkplayer-armv5', ':ijkplayer-armv7a',':ijkplayer-arm64', ':ijkplayer-x86', ':ijkplayer-x86_64'

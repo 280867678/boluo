@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval" android:useLevel="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="#ffababd1" android:endColor="#ff757a8b" android:angle="270.0" android:centerColor="#ff8098bc" />
+    <size android:height="@dimen/fq_nobility_avatar_bg_size" android:width="@dimen/fq_nobility_avatar_bg_size" />
+</shape>

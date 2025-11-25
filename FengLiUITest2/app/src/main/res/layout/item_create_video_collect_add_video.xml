@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:background="@drawable/bg_cover_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:background="@drawable/img_rectangle_black_gradient_bottom_corner_5" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp">
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_play_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+            <com.comod.baselib.view.CustomTextView android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+        </LinearLayout>
+    </FrameLayout>
+    <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:lines="1" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+</LinearLayout>

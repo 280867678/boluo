@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.github.piasy.biv.indicator.progresspie.RotateLoadingView android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="40.0dip" app:loading_speed="11" app:loading_width="3.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

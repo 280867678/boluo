@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/app_video_top_box" android:background="@drawable/fq_hj_shape_video_top_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:id="@+id/app_video_finish" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_hj_icon_player_back"/>
+    <TextView android:textSize="14sp" android:textColor="@android:color/white" android:ellipsize="marquee" android:id="@+id/app_video_title" android:visibility="visible" android:layout_width="0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1" android:layout_marginEnd="15dp"/>
+    <LinearLayout android:gravity="center" android:id="@+id/ll_more_bg" android:background="@drawable/fq_hj_shape_video_more_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20dp" android:minWidth="112dp" android:minHeight="30dp">
+        <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@+id/tv_submit_top" android:padding="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10dp" android:layout_marginRight="10dp" android:text="@string/fq_hj_report" android:drawableLeft="@drawable/fq_hj_report_icon_player" android:drawablePadding="5dp"/>
+        <ImageView android:id="@+id/app_video_menu" android:paddingLeft="20dp" android:paddingTop="10dp" android:paddingRight="20dp" android:paddingBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fq_hj_more_icon_player"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+//倒计时
+    <declare-styleable name="CircleProgressbar">
+        <attr name="in_circle_color" format="color" />
+    </declare-styleable>
+
+
+
+    <attr name="riv_corner_radius" format="dimension" />
+    <attr name="riv_oval" format="boolean" />
+
+
+
+
+<!--    <attr name="contentView" format="reference" />-->
+
+
+    <declare-styleable name="MultipleStatusLayout">
+        <attr name="emptyView" format="reference" >
+        </attr>
+        <attr name="errorView" format="reference" >
+        </attr>
+        <attr name="loadingView" format="reference" >
+        </attr>
+        <attr name="noNetworkView" format="reference" >
+        </attr>
+        <attr name="contentView" format="reference" >
+        </attr>
+    </declare-styleable>
+
+
+
+</resources>

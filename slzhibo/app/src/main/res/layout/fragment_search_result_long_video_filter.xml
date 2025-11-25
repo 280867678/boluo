@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="48.0dip">
+        <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/stl_search_filter_tab" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="8.0dip" android:layout_centerInParent="true" app:stl_indicatorColor="@color/transparent" app:stl_underlineColor="@color/color_e5e5e5" app:stl_underlineThickness="0.5dip" style="@style/actress_tab_style" />
+    </LinearLayout>
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_search_result" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+</LinearLayout>

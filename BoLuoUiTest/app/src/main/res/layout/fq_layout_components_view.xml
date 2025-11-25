@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/rl_boom_bg" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.slzhibo.library.ui.view.custom.luckpan.ArcProgress android:id="@id/fq_arc_downcount" android:layout_width="fill_parent" android:layout_height="fill_parent" app:arc_angle="180.0" app:arc_max="100" app:arc_progress="100" app:arc_stroke_width="2.0dip" />
+        <ImageView android:id="@id/fq_gift_icon" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="2.0dip" android:src="@drawable/fq_ic_lottery_microphone" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="8.0sp" android:textColor="@color/fq_colorWhite" android:gravity="bottom|center|right" android:id="@id/tv_gift_boomMultiple" android:background="@drawable/fq_img_baolvbg" android:paddingRight="5.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="x5" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</merge>

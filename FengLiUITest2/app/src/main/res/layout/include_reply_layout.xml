@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_f6f7f8" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:textColorHint="@color/third_text_color" android:id="@id/et_comment" android:background="@null" android:paddingTop="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_12dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="@string/video_add_comment_hint" android:layout_weight="1.0" android:textCursorDrawable="@drawable/cursor_drawable" android:paddingStart="@dimen/dimen_15dp" android:paddingEnd="@dimen/dimen_15dp" />
+        <ImageView android:id="@id/img_mul" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_sao" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_10dp" />
+        <ImageView android:id="@id/img_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_yellow_send" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_15dp" />
+    </LinearLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

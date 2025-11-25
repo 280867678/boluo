@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/fq_colorWhite" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dip" android:textColor="@color/fq_text_gray_dark" android:gravity="center" android:id="@id/tv_num" android:layout_width="20.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/rl_avatar_grade_bg" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginLeft="20.0dip" android:layout_toRightOf="@id/tv_num">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_avatar" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginRight="7.0dip" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_rank_playing" android:background="@drawable/fq_sj_rank_tag_bg" android:layout_width="47.0dip" android:layout_height="18.0dip" android:layout_alignParentBottom="true">
+            <View android:layout_gravity="center_vertical" android:background="@drawable/fq_sj_rank_tag_oval" android:layout_width="4.0dip" android:layout_height="4.0dip" android:layout_marginLeft="4.0dip" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/fq_colorWhite" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_rank_playing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_content_bg" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="10.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_avatar" android:layout_centerVertical="true">
+            <TextView android:textSize="14.0dip" android:textColor="@color/fq_sj_rank_name_text" android:ellipsize="end" android:id="@id/tv_product_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <TextView android:textSize="12.0dip" android:textColor="@color/fq_sj_rank_product_text" android:ellipsize="end" android:id="@id/tv_product_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:maxLines="1" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0dip" android:textColor="@color/fq_sj_rank_name_text" android:id="@id/tv_hot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="@color/fq_view_divider_color" android:layout_width="fill_parent" android:layout_height="@dimen/fq_divider_height" android:layout_marginLeft="24.0dip" android:layout_toRightOf="@id/tv_num" android:layout_below="@id/rl_avatar_grade_bg" />
+</RelativeLayout>

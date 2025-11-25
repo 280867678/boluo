@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_tab_title" android:layout_width="@dimen/dimen_20dp" android:layout_height="@dimen/dimen_20dp" android:scaleType="fitCenter" />
+    <TextView android:textSize="@dimen/third_text_size" android:textStyle="bold" android:textColor="@color/tab_coin_video_title_selector" android:id="@id/tv_tab_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:includeFontPadding="false" />
+</LinearLayout>

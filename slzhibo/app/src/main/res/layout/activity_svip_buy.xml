@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/ll_layout" android:background="@drawable/tv_vip_new_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@mipmap/rchg_vip_top_bg" android:scaleType="fitXY" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nv_scroll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ll_line" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/fl_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="68.0dip">
+                <RelativeLayout android:id="@id/rl_marquee" android:background="@color/color_theme1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="30.0dip">
+                    <TextView android:textAppearance="@style/text_white_12_regular" android:gravity="center" android:id="@id/tv_marquee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_marquee_text" android:drawableLeft="@mipmap/rchg_ic_time" android:drawablePadding="8.0dip" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <com.seven.movie.commonres.widget.marquee.MarqueeLayout android:id="@id/marquee" android:background="@color/color_theme1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="30.0dip" />
+                <com.seven.movie.pay.mvp.ui.widget.VipModelNewView android:id="@id/vip_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+                <com.seven.movie.pay.mvp.ui.widget.WalletModelView android:id="@id/wallet_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_question" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:paddingBottom="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/fl_layout">
+                <TextView android:textAppearance="@style/text_white_16_bold_80" android:gravity="center|left" android:id="@id/tv_question" android:layout_width="fill_parent" android:layout_height="46.0dip" android:text="常见问题" />
+                <TextView android:textAppearance="@style/text_white_12_regular_50" android:id="@id/tv_sec" android:background="@drawable/tv_vip_tips_bg" android:padding="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/vip_des_info" android:lineSpacingExtra="4.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_title" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="68.0dip" app:sb_icon="@mipmap/common_nav_back_white" app:sb_right="充值订单" app:sb_title="充值中心" />
+    <include android:id="@id/ll_line" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginBottom="60.0dip" android:layout_alignParentBottom="true" layout="@layout/include_line_nopadding" />
+    <include android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_alignParentBottom="true" layout="@layout/include_pay_bottom" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_vertical" android:orientation="vertical" android:background="@color/fq_colorWhite" android:paddingLeft="15dp" android:paddingTop="10dp" android:paddingRight="15dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="88dp" android:layout_height="88dp" android:layout_marginEnd="20dp">
+            <ImageView android:id="@+id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent"/>
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/fq_hj_cover_shadow_bg"/>
+        </FrameLayout>
+        <TextView android:textSize="14sp" android:textColor="@color/fq_text_black" android:id="@+id/tv_product_name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

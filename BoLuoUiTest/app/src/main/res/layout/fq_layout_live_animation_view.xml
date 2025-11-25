@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.slzhibo.library.ui.view.widget.svga.SVGAImageView android:id="@id/sv_anim_big_gift" android:layout_width="fill_parent" android:layout_height="fill_parent" app:fq_base_antiAlias="true" app:fq_base_loopCount="1" />
+    <com.slzhibo.library.ui.view.widget.svga.SVGAImageView android:id="@id/sv_anim_car" android:layout_width="fill_parent" android:layout_height="128.0dip" android:layout_above="@id/sv_anim_enter" app:fq_base_antiAlias="true" app:fq_base_loopCount="1" />
+    <com.slzhibo.library.ui.view.widget.svga.SVGAImageView android:id="@id/sv_anim_enter" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_below="@id/ll_left_anim_bg" app:fq_base_loopCount="1" />
+    <RelativeLayout android:id="@id/ll_left_anim_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_left_anim_gift" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_left_anim" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_left_anim_gift" />
+    </RelativeLayout>
+</merge>

@@ -1,0 +1,14 @@
+package com.slzhibo.library.ui.view.iview;
+
+import com.slzhibo.library.base.BaseView;
+import com.slzhibo.library.model.HJProductUrlEntity;
+import java.util.List;
+
+/* loaded from: classes2.dex */
+public interface IVodPlayerView extends BaseView {
+    void alreadyReportSuccess();
+
+    void onUrlFail();
+
+    void onUrlSuccess(List<HJProductUrlEntity> list, boolean z);
+}

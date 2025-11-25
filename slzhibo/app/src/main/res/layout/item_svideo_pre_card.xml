@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.card.PosterCardView android:id="@id/sv_item" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardType="video" app:imageHeight="124.0dip" app:showSubTitle="false" app:titleLines="2" app:titleString="限免" app:titleTextDp="14.0dip" />
+</LinearLayout>

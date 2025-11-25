@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/white" android:padding="12.0dip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="12.0dip" android:textColor="@color/text_title" android:textColorHint="@color/text_66" android:id="@id/editComment" android:background="@drawable/comment_edit_bg" android:paddingLeft="12.0dip" android:paddingTop="6.0dip" android:paddingRight="12.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="" android:singleLine="true" android:maxLength="10" android:layout_weight="1.0" android:inputType="none" android:imeOptions="actionSend" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/text_title" android:gravity="center" android:layout_gravity="bottom" android:id="@id/tvSend" android:background="@drawable/btn_radius_them_select" android:layout_width="56.0dip" android:layout_height="28.0dip" android:layout_marginLeft="10.0dip" android:text="确定" />
+</LinearLayout>

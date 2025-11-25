@@ -1,0 +1,66 @@
+package com.slzhibo.library.analytics.data;
+
+import android.net.Uri;
+
+public class DbParams {
+    private static DbParams instance;
+    private final Uri mActivityStartCountUri;
+    private final Uri mAppEndDataUri;
+    private final Uri mAppEndUri;
+    private final Uri mAppStartTimeUri;
+    private final Uri mSessionTimeUri;
+    private final Uri mUri;
+
+    private DbParams(String str) {
+        this.mUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "events");
+        this.mActivityStartCountUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "activity_started_count");
+        this.mAppStartTimeUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "app_start_time");
+        this.mAppEndDataUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "app_end_data");
+        this.mAppEndUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "app_end_time");
+        this.mSessionTimeUri = Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "session_interval_time");
+        Uri.parse("content://" + str + ".SensorsDataContentProvider/" + "events_login_id");
+    }
+
+    public static DbParams getInstance(String str) {
+        if (instance == null) {
+            instance = new DbParams(str);
+        }
+        return instance;
+    }
+
+    public static DbParams getInstance() {
+        DbParams dbParams = instance;
+        if (dbParams != null) {
+            return dbParams;
+        }
+        throw new IllegalStateException("The static method getInstance(String packageName) should be called before calling getInstance()");
+    }
+
+    /* access modifiers changed from: package-private */
+    public Uri getEventUri() {
+        return this.mUri;
+    }
+
+    public Uri getActivityStartCountUri() {
+        return this.mActivityStartCountUri;
+    }
+
+    /* access modifiers changed from: package-private */
+    public Uri getAppStartTimeUri() {
+        return this.mAppStartTimeUri;
+    }
+
+    /* access modifiers changed from: package-private */
+    public Uri getAppPausedUri() {
+        return this.mAppEndUri;
+    }
+
+    /* access modifiers changed from: package-private */
+    public Uri getAppEndDataUri() {
+        return this.mAppEndDataUri;
+    }
+
+    public Uri getSessionTimeUri() {
+        return this.mSessionTimeUri;
+    }
+}

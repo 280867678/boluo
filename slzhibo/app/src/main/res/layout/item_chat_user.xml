@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_chat_user_check" android:layout_width="wrap_content" android:layout_height="68.0dip">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_chat_user_check" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="12.0dip" android:src="@mipmap/common_tick_nor_gray" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="vertical" android:id="@id/rl_chat_user_container" android:layout_width="wrap_content" android:layout_height="68.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+            <de.hdodenhof.circleimageview.CircleImageView android:id="@id/civ_chat_user_avatar" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@mipmap/my_profile_nor" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_chat_user_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_toLeftOf="@id/ll_chat_user_msg_container" android:layout_toRightOf="@id/civ_chat_user_avatar" android:layout_centerVertical="true">
+                <TextView android:textAppearance="@style/text_main_16_regular" android:ellipsize="end" android:id="@id/tv_chat_user_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户昵称8个字8个字" android:maxLines="1" android:maxEms="20" />
+                <TextView android:textAppearance="@style/text_99_13_regular" android:ellipsize="end" android:id="@id/tv_chat_user_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="" android:maxLines="1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_chat_user_msg_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <TextView android:textAppearance="@style/text_cc_11_regular" android:id="@id/tv_chat_user_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10分钟前" />
+                <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_12_regular" android:gravity="center" android:layout_gravity="end" android:id="@id/tv_chat_user_msg_count" android:paddingLeft="7.0dip" android:paddingRight="7.0dip" android:layout_width="wrap_content" android:layout_height="20.0dip" android:layout_marginTop="8.0dip" android:text="9" app:rv_backgroundColor="@color/red" app:rv_cornerRadius="10.0dip" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+</LinearLayout>

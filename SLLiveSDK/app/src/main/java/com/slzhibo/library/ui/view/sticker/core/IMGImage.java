@@ -1,0 +1,470 @@
+package com.slzhibo.library.ui.view.sticker.core;
+
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.CornerPathEffect;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PorterDuff;
+import android.graphics.PorterDuffXfermode;
+import android.graphics.RectF;
+//import android.support.v4.internal.view.SupportMenu;
+import android.util.Log;
+
+import androidx.core.internal.view.SupportMenu;
+
+import com.slzhibo.library.ui.view.sticker.core.clip.IMGClip;
+import com.slzhibo.library.ui.view.sticker.core.clip.IMGClipWindow;
+import com.slzhibo.library.ui.view.sticker.core.homing.IMGHoming;
+import com.slzhibo.library.ui.view.sticker.core.sticker.IMGSticker;
+import com.slzhibo.library.ui.view.sticker.core.util.IMGUtils;
+import java.util.ArrayList;
+import java.util.List;
+
+public class IMGImage {
+    private static final Bitmap DEFAULT_IMAGE = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888);
+    private final Matrix M;
+    private boolean isAnimCanceled = false;
+    private boolean isFreezing;
+    private boolean isInitialHoming;
+    private boolean isRequestToBaseFitting = false;
+    private boolean isSteady = true;
+    private IMGClip.Anchor mAnchor;
+    private final List<IMGSticker> mBackStickers;
+    private final RectF mBackupClipFrame = new RectF();
+    private final RectF mClipFrame = new RectF();
+    private final IMGClipWindow mClipWin = new IMGClipWindow();
+    private IMGSticker mForeSticker;
+    private final RectF mFrame = new RectF();
+    private Bitmap mImage;
+    private IMGMode mMode = IMGMode.NONE;
+    private Bitmap mMosaicImage;
+    private Paint mMosaicPaint;
+    private final Paint mPaint;
+    private float mRotate = 0.0f;
+    private final Path mShade = new Path();
+    private Paint mShadePaint;
+    private final float mTargetRotate = 0.0f;
+    private final RectF mTempClipFrame = new RectF();
+    private final RectF mWindow;
+
+    public void onScaleBegin() {
+    }
+
+    public void onScaleEnd() {
+    }
+
+    public IMGImage() {
+        this.isFreezing = this.mMode == IMGMode.CLIP;
+        this.mWindow = new RectF();
+        this.isInitialHoming = false;
+        this.mBackStickers = new ArrayList();
+        new ArrayList();
+        new ArrayList();
+        this.M = new Matrix();
+        this.mShade.setFillType(Path.FillType.WINDING);
+        this.mPaint = new Paint(1);
+        this.mPaint.setStyle(Paint.Style.STROKE);
+        this.mPaint.setStrokeWidth(20.0f);
+        this.mPaint.setColor(SupportMenu.CATEGORY_MASK);
+        this.mPaint.setPathEffect(new CornerPathEffect(20.0f));
+        this.mPaint.setStrokeCap(Paint.Cap.ROUND);
+        this.mPaint.setStrokeJoin(Paint.Join.ROUND);
+        this.mImage = DEFAULT_IMAGE;
+        if (this.mMode == IMGMode.CLIP) {
+            initShadePaint();
+        }
+    }
+
+    public void setBitmap(Bitmap bitmap) {
+        if (bitmap != null && !bitmap.isRecycled()) {
+            this.mImage = bitmap;
+            Bitmap bitmap2 = this.mMosaicImage;
+            if (bitmap2 != null) {
+                bitmap2.recycle();
+            }
+            this.mMosaicImage = null;
+            makeMosaicBitmap();
+            onImageChanged();
+        }
+    }
+
+    public IMGMode getMode() {
+        return this.mMode;
+    }
+
+    public void setMode(IMGMode iMGMode) {
+        if (this.mMode != iMGMode) {
+            moveToBackground(this.mForeSticker);
+            if (iMGMode == IMGMode.CLIP) {
+                setFreezing(true);
+            }
+            this.mMode = iMGMode;
+            IMGMode iMGMode2 = this.mMode;
+            if (iMGMode2 == IMGMode.CLIP) {
+                initShadePaint();
+                getRotate();
+                this.mBackupClipFrame.set(this.mClipFrame);
+                float scale = 1.0f / getScale();
+                Matrix matrix = this.M;
+                RectF rectF = this.mFrame;
+                matrix.setTranslate(-rectF.left, -rectF.top);
+                this.M.postScale(scale, scale);
+                this.M.mapRect(this.mBackupClipFrame);
+                this.mClipWin.reset(this.mClipFrame, getTargetRotate());
+                return;
+            }
+            if (iMGMode2 == IMGMode.MOSAIC) {
+                makeMosaicBitmap();
+            }
+            this.mClipWin.setClipping(false);
+        }
+    }
+
+    private void rotateStickers(float f) {
+        this.M.setRotate(f, this.mClipFrame.centerX(), this.mClipFrame.centerY());
+        for (IMGSticker iMGSticker : this.mBackStickers) {
+            this.M.mapRect(iMGSticker.getFrame());
+            iMGSticker.setRotation(iMGSticker.getRotation() + f);
+            iMGSticker.setX(iMGSticker.getFrame().centerX() - iMGSticker.getPivotX());
+            iMGSticker.setY(iMGSticker.getFrame().centerY() - iMGSticker.getPivotY());
+        }
+    }
+
+    private void initShadePaint() {
+        if (this.mShadePaint == null) {
+            this.mShadePaint = new Paint(1);
+            this.mShadePaint.setColor(-872415232);
+            this.mShadePaint.setStyle(Paint.Style.FILL);
+        }
+    }
+
+    public RectF getClipFrame() {
+        return this.mClipFrame;
+    }
+
+    public IMGHoming clip(float f, float f2) {
+        RectF offsetFrame = this.mClipWin.getOffsetFrame(f, f2);
+        this.M.setRotate(-getRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+        this.M.mapRect(this.mClipFrame, offsetFrame);
+        return new IMGHoming(f + (this.mClipFrame.centerX() - offsetFrame.centerX()), f2 + (this.mClipFrame.centerY() - offsetFrame.centerY()), getScale(), getRotate());
+    }
+
+    private void makeMosaicBitmap() {
+        Bitmap bitmap;
+        if (this.mMosaicImage == null && (bitmap = this.mImage) != null && this.mMode == IMGMode.MOSAIC) {
+            int round = Math.round(((float) bitmap.getWidth()) / 64.0f);
+            int round2 = Math.round(((float) this.mImage.getHeight()) / 64.0f);
+            int max = Math.max(round, 8);
+            int max2 = Math.max(round2, 8);
+            if (this.mMosaicPaint == null) {
+                this.mMosaicPaint = new Paint(1);
+                this.mMosaicPaint.setFilterBitmap(false);
+                this.mMosaicPaint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.SRC_IN));
+            }
+            this.mMosaicImage = Bitmap.createScaledBitmap(this.mImage, max, max2, false);
+        }
+    }
+
+    private void onImageChanged() {
+        Log.i("meme", "onImageChanged...mWindow.width=" + this.mWindow.width() + " mWindow.height" + this.mWindow.height());
+        this.isInitialHoming = false;
+        onWindowChanged(this.mWindow.width(), this.mWindow.height());
+        if (this.mMode == IMGMode.CLIP) {
+            this.mClipWin.reset(this.mClipFrame, getTargetRotate());
+        }
+    }
+
+    public boolean onClipHoming() {
+        return this.mClipWin.homing();
+    }
+
+    public IMGHoming getStartHoming(float f, float f2) {
+        return new IMGHoming(f, f2, getScale(), getRotate());
+    }
+
+    public IMGHoming getEndHoming(float f, float f2) {
+        IMGHoming iMGHoming = new IMGHoming(f, f2, getScale(), getTargetRotate());
+        if (this.mMode == IMGMode.CLIP) {
+            RectF rectF = new RectF(this.mClipWin.getTargetFrame());
+            rectF.offset(f, f2);
+            if (this.mClipWin.isResetting()) {
+                RectF rectF2 = new RectF();
+                this.M.setRotate(getTargetRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+                this.M.mapRect(rectF2, this.mClipFrame);
+                iMGHoming.rConcat(IMGUtils.fill(rectF, rectF2));
+            } else {
+                RectF rectF3 = new RectF();
+                if (this.mClipWin.isHoming()) {
+                    this.M.setRotate(getTargetRotate() - getRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+                    this.M.mapRect(rectF3, this.mClipWin.getOffsetFrame(f, f2));
+                    iMGHoming.rConcat(IMGUtils.fitHoming(rectF, rectF3, this.mClipFrame.centerX(), this.mClipFrame.centerY()));
+                } else {
+                    this.M.setRotate(getTargetRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+                    this.M.mapRect(rectF3, this.mFrame);
+                    iMGHoming.rConcat(IMGUtils.fillHoming(rectF, rectF3, this.mClipFrame.centerX(), this.mClipFrame.centerY()));
+                }
+            }
+        } else {
+            RectF rectF4 = new RectF();
+            this.M.setRotate(getTargetRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+            this.M.mapRect(rectF4, this.mClipFrame);
+            RectF rectF5 = new RectF(this.mWindow);
+            rectF5.offset(f, f2);
+            iMGHoming.rConcat(IMGUtils.fitHoming(rectF5, rectF4, this.isRequestToBaseFitting));
+            this.isRequestToBaseFitting = false;
+        }
+        return iMGHoming;
+    }
+
+    private void moveToForeground(IMGSticker iMGSticker) {
+        if (iMGSticker != null) {
+            moveToBackground(this.mForeSticker);
+            if (iMGSticker.isShowing()) {
+                this.mForeSticker = iMGSticker;
+                this.mBackStickers.remove(iMGSticker);
+                return;
+            }
+            iMGSticker.show();
+        }
+    }
+
+    private void moveToBackground(IMGSticker iMGSticker) {
+        if (iMGSticker != null) {
+            if (!iMGSticker.isShowing()) {
+                if (!this.mBackStickers.contains(iMGSticker)) {
+                    this.mBackStickers.add(iMGSticker);
+                }
+                if (this.mForeSticker == iMGSticker) {
+                    this.mForeSticker = null;
+                    return;
+                }
+                return;
+            }
+            iMGSticker.dismiss();
+        }
+    }
+
+    public void onDismiss(IMGSticker iMGSticker) {
+        moveToBackground(iMGSticker);
+    }
+
+    public void onShowing(IMGSticker iMGSticker) {
+        if (this.mForeSticker != iMGSticker) {
+            moveToForeground(iMGSticker);
+        }
+    }
+
+    public void onRemoveSticker(IMGSticker iMGSticker) {
+        if (this.mForeSticker == iMGSticker) {
+            this.mForeSticker = null;
+        } else {
+            this.mBackStickers.remove(iMGSticker);
+        }
+    }
+
+    public void onWindowChanged(float f, float f2) {
+        Log.i("meme", "onWindowChanged: width=" + f + " height=" + f2);
+        if (f != 0.0f && f2 != 0.0f) {
+            this.mWindow.set(0.0f, 0.0f, f, f2);
+            if (!this.isInitialHoming) {
+                onInitialHoming(f, f2);
+            } else {
+                this.M.setTranslate(this.mWindow.centerX() - this.mClipFrame.centerX(), this.mWindow.centerY() - this.mClipFrame.centerY());
+                this.M.mapRect(this.mFrame);
+                this.M.mapRect(this.mClipFrame);
+            }
+            this.mClipWin.setClipWinSize(f, f2);
+        }
+    }
+
+    private void onInitialHoming(float f, float f2) {
+        this.mFrame.set(0.0f, 0.0f, f, f2);
+        Log.i("meme", "onInitialHoming: mFrame ==> width=" + f + " height=" + f2);
+        this.mClipFrame.set(this.mFrame);
+        this.mClipWin.setClipWinSize(f, f2);
+        if (!this.mClipFrame.isEmpty()) {
+            toBaseHoming();
+            this.isInitialHoming = true;
+            onInitialHomingDone();
+        }
+    }
+
+    private void toBaseHoming() {
+        if (!this.mClipFrame.isEmpty()) {
+            float min = Math.min(this.mWindow.width() / this.mClipFrame.width(), this.mWindow.height() / this.mClipFrame.height());
+            this.M.setScale(min, min, this.mClipFrame.centerX(), this.mClipFrame.centerY());
+            this.M.postTranslate(this.mWindow.centerX() - this.mClipFrame.centerX(), this.mWindow.centerY() - this.mClipFrame.centerY());
+            this.M.mapRect(this.mFrame);
+            this.M.mapRect(this.mClipFrame);
+        }
+    }
+
+    private void onInitialHomingDone() {
+        if (this.mMode == IMGMode.CLIP) {
+            this.mClipWin.reset(this.mClipFrame, getTargetRotate());
+        }
+    }
+
+    public void onDrawStickerClip(Canvas canvas) {
+        this.M.setRotate(getRotate(), this.mClipFrame.centerX(), this.mClipFrame.centerY());
+        this.M.mapRect(this.mTempClipFrame, this.mClipWin.isClipping() ? this.mFrame : this.mClipFrame);
+        canvas.clipRect(this.mTempClipFrame);
+    }
+
+    public void onDrawStickers(Canvas canvas) {
+        if (!this.mBackStickers.isEmpty()) {
+            canvas.save();
+            for (IMGSticker iMGSticker : this.mBackStickers) {
+                if (!iMGSticker.isShowing()) {
+                    float x = iMGSticker.getX() + iMGSticker.getPivotX();
+                    float y = iMGSticker.getY() + iMGSticker.getPivotY();
+                    canvas.save();
+                    this.M.setTranslate(iMGSticker.getX(), iMGSticker.getY());
+                    this.M.postScale(iMGSticker.getScale(), iMGSticker.getScale(), x, y);
+                    this.M.postRotate(iMGSticker.getRotation(), x, y);
+                    canvas.concat(this.M);
+                    iMGSticker.onSticker(canvas);
+                    canvas.restore();
+                }
+            }
+            canvas.restore();
+        }
+    }
+
+    public void onDrawShade(Canvas canvas) {
+        if (this.mMode == IMGMode.CLIP && this.isSteady) {
+            this.mShade.reset();
+            Path path = this.mShade;
+            RectF rectF = this.mFrame;
+            path.addRect(rectF.left - 2.0f, rectF.top - 2.0f, rectF.right + 2.0f, rectF.bottom + 2.0f, Path.Direction.CW);
+            this.mShade.addRect(this.mClipFrame, Path.Direction.CCW);
+            canvas.drawPath(this.mShade, this.mShadePaint);
+        }
+    }
+
+    public void onDrawClip(Canvas canvas, float f, float f2) {
+        if (this.mMode == IMGMode.CLIP) {
+            this.mClipWin.onDraw(canvas);
+        }
+    }
+
+    public void onTouchDown(float f, float f2) {
+        this.isSteady = false;
+        moveToBackground(this.mForeSticker);
+        if (this.mMode == IMGMode.CLIP) {
+            this.mAnchor = this.mClipWin.getAnchor(f, f2);
+        }
+    }
+
+    public void onTouchUp(float f, float f2) {
+        if (this.mAnchor != null) {
+            this.mAnchor = null;
+        }
+    }
+
+    public void onSteady(float f, float f2) {
+        this.isSteady = true;
+        onClipHoming();
+        this.mClipWin.setShowShade(true);
+    }
+
+    public float getTargetRotate() {
+        return this.mTargetRotate;
+    }
+
+    public float getRotate() {
+        return this.mRotate;
+    }
+
+    public void setRotate(float f) {
+        this.mRotate = f;
+    }
+
+    public float getScale() {
+        return (this.mFrame.width() * 1.0f) / ((float) this.mImage.getWidth());
+    }
+
+    public void setScale(float f) {
+        setScale(f, this.mClipFrame.centerX(), this.mClipFrame.centerY());
+    }
+
+    public void setScale(float f, float f2, float f3) {
+        onScale(f / getScale(), f2, f3);
+    }
+
+    public void onScale(float f, float f2, float f3) {
+        if (f != 1.0f) {
+            if (Math.max(this.mClipFrame.width(), this.mClipFrame.height()) >= 10000.0f || Math.min(this.mClipFrame.width(), this.mClipFrame.height()) <= 500.0f) {
+                f += (1.0f - f) / 2.0f;
+            }
+            this.M.setScale(f, f, f2, f3);
+            this.M.mapRect(this.mFrame);
+            this.M.mapRect(this.mClipFrame);
+            this.mFrame.contains(this.mClipFrame);
+            for (IMGSticker iMGSticker : this.mBackStickers) {
+                this.M.mapRect(iMGSticker.getFrame());
+                float x = iMGSticker.getX() + iMGSticker.getPivotX();
+                float y = iMGSticker.getY() + iMGSticker.getPivotY();
+                iMGSticker.addScale(f);
+                iMGSticker.setX((iMGSticker.getX() + iMGSticker.getFrame().centerX()) - x);
+                iMGSticker.setY((iMGSticker.getY() + iMGSticker.getFrame().centerY()) - y);
+            }
+        }
+    }
+
+    public void onHomingStart(boolean z) {
+        this.isAnimCanceled = false;
+    }
+
+    public void onHoming(float f) {
+        this.mClipWin.homing(f);
+    }
+
+    public boolean onHomingEnd(float f, float f2, boolean z) {
+        if (this.mMode == IMGMode.CLIP) {
+            boolean z2 = !this.isAnimCanceled;
+            this.mClipWin.setHoming(false);
+            this.mClipWin.setClipping(true);
+            this.mClipWin.setResetting(false);
+            return z2;
+        }
+        if (this.isFreezing && !this.isAnimCanceled) {
+            setFreezing(false);
+        }
+        return false;
+    }
+
+    public boolean isFreezing() {
+        return this.isFreezing;
+    }
+
+    private void setFreezing(boolean z) {
+        if (z != this.isFreezing) {
+            rotateStickers(z ? -getRotate() : getTargetRotate());
+            this.isFreezing = z;
+        }
+    }
+
+    public void onHomingCancel(boolean z) {
+        this.isAnimCanceled = true;
+        Log.d("IMGImage", "Homing cancel");
+    }
+
+    public void release() {
+        Bitmap bitmap = this.mImage;
+        if (bitmap != null && !bitmap.isRecycled()) {
+            this.mImage.recycle();
+        }
+    }
+
+    /* access modifiers changed from: protected */
+    public void finalize() throws Throwable {
+        super.finalize();
+        Bitmap bitmap = DEFAULT_IMAGE;
+        if (bitmap != null) {
+            bitmap.recycle();
+        }
+    }
+}

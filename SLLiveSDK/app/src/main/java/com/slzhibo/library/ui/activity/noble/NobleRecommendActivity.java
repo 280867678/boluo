@@ -1,0 +1,254 @@
+package com.slzhibo.library.ui.activity.noble;
+
+import android.annotation.SuppressLint;
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.Html;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import com.blankj.utilcode.util.TimeUtils;
+//import com.slzhibo.library.R$id;
+//import com.slzhibo.library.R$layout;
+//import com.slzhibo.library.R$string;
+import com.slzhibo.library.R;
+import com.slzhibo.library.base.BaseActivity;
+import com.slzhibo.library.model.AnchorEntity;
+import com.slzhibo.library.model.MyNobilityEntity;
+import com.slzhibo.library.model.event.BaseEvent;
+import com.slzhibo.library.model.event.NobilityOpenEvent;
+import com.slzhibo.library.ui.presenter.NobleRecommendPresenter;
+import com.slzhibo.library.ui.view.dialog.NobilityGoldUseDescDialog;
+import com.slzhibo.library.ui.view.dialog.RecommendDialog;
+import com.slzhibo.library.ui.view.iview.IRecommendSearchView;
+import com.slzhibo.library.utils.AppUtils;
+import com.slzhibo.library.utils.ConstantUtils;
+import com.slzhibo.library.utils.NumberUtils;
+import java.util.concurrent.atomic.AtomicInteger;
+import org.greenrobot.eventbus.EventBus;
+
+public class NobleRecommendActivity extends BaseActivity<NobleRecommendPresenter> implements IRecommendSearchView {
+    private AnchorEntity anchorEntity;
+    private LinearLayout llSearchBg;
+    private EditText mEditTextSearchAnchor;
+    private TextView mRecommendAnonymous;
+    private TextView mRecommendCount;
+    private TextView mRecommendPublic;
+    private TextView mSearchAnchor;
+    private final AtomicInteger recommendCount = new AtomicInteger(0);
+    private TextView tvExpire;
+    private TextView tvLiving;
+    private TextView tvSearchResult;
+
+    @Override // com.slzhibo.library.ui.view.iview.IRecommendSearchView
+    public void onDataFail() {
+    }
+
+    /* access modifiers changed from: protected */
+    @Override // com.slzhibo.library.base.BaseActivity
+    public NobleRecommendPresenter createPresenter() {
+        return new NobleRecommendPresenter(this.mContext, this);
+    }
+
+    /* access modifiers changed from: protected */
+    @Override // com.slzhibo.library.base.BaseActivity
+    public int getLayoutId() {
+        return R.layout.fq_activity_nobility_recommended_top;
+    }
+
+    @Override // com.slzhibo.library.base.BaseActivity
+    public void initView(Bundle bundle) {
+        Intent intent = getIntent();
+        this.recommendCount.set(NumberUtils.string2int(intent.getStringExtra("recommend_number")));
+        String stringExtra = intent.getStringExtra("recommend_end_time");
+        setActivityTitle(R.string.fq_text_recommended_top);
+        this.tvExpire = (TextView) findViewById(R.id.fq_noble_recommend_expire);
+        this.tvExpire.setText(Html.fromHtml(getString(R.string.fq_text_expired_time, TimeUtils.millis2String(NumberUtils.string2long(stringExtra) * 1000))));
+        this.mRecommendCount = (TextView) findViewById(R.id.fq_noble_recommend_count);
+        this.mRecommendCount.setText(Html.fromHtml(getString(R.string.fq_text_remain_recommend_times, String.valueOf(this.recommendCount))));
+        this.mRecommendAnonymous = (TextView) findViewById(R.id.fq_tv_recommend_anonymous);
+        this.mRecommendPublic = (TextView) findViewById(R.id.fq_tv_recommend_public);
+        this.mSearchAnchor = (TextView) findViewById(R.id.fq_noble_recommend_search_anchor);
+        this.mEditTextSearchAnchor = (EditText) findViewById(R.id.fq_et_search);
+        this.tvSearchResult = (TextView) findViewById(R.id.fq_text_search_item);
+        this.tvLiving = (TextView) findViewById(R.id.tv_living);
+        this.llSearchBg = (LinearLayout) findViewById(R.id.ll_search_bg);
+    }
+
+    @Override // com.slzhibo.library.base.BaseActivity
+    public void initListener() {
+        this.mRecommendAnonymous.setOnClickListener(new View.OnClickListener() {
+            /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$YxKohvpz7mXm6OaWC9WyDh5HWok */
+
+            public final void onClick(View view) {
+                NobleRecommendActivity.this.lambda$initListener$0$NobleRecommendActivity(view);
+            }
+        });
+        this.mRecommendPublic.setOnClickListener(new View.OnClickListener() {
+            /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$JWeLl1UidR9KvuFOFNIl1BYA_Oo */
+
+            public final void onClick(View view) {
+                NobleRecommendActivity.this.lambda$initListener$1$NobleRecommendActivity(view);
+            }
+        });
+        this.mSearchAnchor.setOnClickListener(new View.OnClickListener() {
+            /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$tTrstQsplo5puiimTyoIj7wl700 */
+
+            public final void onClick(View view) {
+                NobleRecommendActivity.this.lambda$initListener$3$NobleRecommendActivity(view);
+            }
+        });
+        findViewById(R.id.tv_watch_record).setOnClickListener(new View.OnClickListener() {
+            /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$xRrIyifLDVnEk7pGoC7ylq6ccpo */
+
+            public final void onClick(View view) {
+                NobleRecommendActivity.this.lambda$initListener$4$NobleRecommendActivity(view);
+            }
+        });
+        findViewById(R.id.iv_help).setOnClickListener(new View.OnClickListener() {
+            /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$T5y8gAKqp3zucFGHYaWMZBn0OOs */
+
+            public final void onClick(View view) {
+                NobleRecommendActivity.this.lambda$initListener$5$NobleRecommendActivity(view);
+            }
+        });
+    }
+
+    public /* synthetic */ void lambda$initListener$0$NobleRecommendActivity(View view) {
+        showDialog("RECOMMEND_ANONYMOUS");
+    }
+
+    public /* synthetic */ void lambda$initListener$1$NobleRecommendActivity(View view) {
+        showDialog("RECOMMEND_PUBLIC");
+    }
+
+    public /* synthetic */ void lambda$initListener$3$NobleRecommendActivity(View view) {
+        if (this.recommendCount.get() == 0) {
+            RecommendDialog.newInstance("RECOMMEND_FAIL_2", getString(R.string.fq_text_recommend_count_fail_title_tips), getString(R.string.fq_text_recommend_count_fail_tips)).setOnSureListener(new RecommendDialog.OnRecommendListener() {
+                /* class com.slzhibo.library.ui.activity.noble.$$Lambda$NobleRecommendActivity$151vV0jmV0Ckcq2WrEi9KeBho */
+
+                @Override // com.slzhibo.library.ui.view.dialog.RecommendDialog.OnRecommendListener
+                public final void onRecommend() {
+                    NobleRecommendActivity.this.lambda$null$2$NobleRecommendActivity();
+                }
+            }).show(getSupportFragmentManager());
+        } else if (TextUtils.isEmpty(this.mEditTextSearchAnchor.getText().toString().trim())) {
+            showToast(R.string.fq_text_input_live_no);
+        } else {
+            ((NobleRecommendPresenter) this.mPresenter).searchAnchor(this.mEditTextSearchAnchor.getText().toString());
+        }
+    }
+
+    public /* synthetic */ void lambda$null$2$NobleRecommendActivity() {
+        AppUtils.toNobilityOpenActivity(this.mContext, null);
+    }
+
+    public /* synthetic */ void lambda$initListener$4$NobleRecommendActivity(View view) {
+        startActivity(NobilityRecommendHistoryActivity.class);
+    }
+
+    public /* synthetic */ void lambda$initListener$5$NobleRecommendActivity(View view) {
+        NobilityGoldUseDescDialog.newInstance("typeRecommend").show(getSupportFragmentManager());
+    }
+
+    private void showDialog(String str) {
+        if (TextUtils.isEmpty(this.mEditTextSearchAnchor.getText().toString().trim())) {
+            showToast(R.string.fq_text_input_live_no);
+        } else if (this.anchorEntity == null) {
+            showToast(R.string.fq_text_recommend_search_empty);
+        } else if (this.recommendCount.get() == 0) {
+            RecommendDialog.newInstance("RECOMMEND_FAIL_2", getString(R.string.fq_text_recommend_count_fail_title_tips), getString(R.string.fq_text_recommend_count_fail_tips)).setOnSureListener(new RecommendDialog.OnRecommendListener() { // from class: com.slzhibo.library.ui.activity.noble.-$$Lambda$NobleRecommendActivity$tC9vxNqCzpG0oj8FjYvABLDX8a8
+                @Override // com.slzhibo.library.ui.view.dialog.RecommendDialog.OnRecommendListener
+                public final void onRecommend() {
+                    NobleRecommendActivity.this.lambda$showDialog$6$NobleRecommendActivity();
+                }
+            }).show(getSupportFragmentManager());
+        } else {
+            final String str2 = str.equals("RECOMMEND_PUBLIC") ? "0" : "1";
+            RecommendDialog.newInstance(str, this.anchorEntity.nickname).setOnSureListener(new RecommendDialog.OnRecommendListener() { // from class: com.slzhibo.library.ui.activity.noble.-$$Lambda$NobleRecommendActivity$5_2k6Klfousta42kp0roG5Jsdbc
+                @Override // com.slzhibo.library.ui.view.dialog.RecommendDialog.OnRecommendListener
+                public final void onRecommend() {
+                    NobleRecommendActivity.this.lambda$showDialog$7$NobleRecommendActivity(str2);
+                }
+            }).show(getSupportFragmentManager());
+        }
+    }
+
+    public /* synthetic */ void lambda$showDialog$6$NobleRecommendActivity() {
+        AppUtils.toNobilityOpenActivity(this.mContext, null);
+    }
+
+    public /* synthetic */ void lambda$showDialog$7$NobleRecommendActivity(String str) {
+        ((NobleRecommendPresenter) this.mPresenter).recommend(str, this.anchorEntity.liveId);
+    }
+
+    @SuppressLint("WrongConstant")
+    @Override // com.slzhibo.library.ui.view.iview.IRecommendSearchView
+    public void onDataSuccess(AnchorEntity anchorEntity2) {
+        int i = 0;
+        this.llSearchBg.setVisibility(View.VISIBLE);
+        if (TextUtils.isEmpty(anchorEntity2.nickname)) {
+            this.anchorEntity = null;
+            this.tvSearchResult.setText(R.string.fq_text_recommend_search_empty);
+            this.tvLiving.setVisibility(View.INVISIBLE);
+            return;
+        }
+        this.anchorEntity = anchorEntity2;
+        this.tvSearchResult.setText(this.mContext.getString(R.string.fq_text_live_id, anchorEntity2.expGrade, anchorEntity2.nickname));
+        TextView textView = this.tvLiving;
+        if (!TextUtils.equals(anchorEntity2.liveStatus, "1")) {
+            i = 4;
+        }
+        textView.setVisibility(i);
+    }
+
+    @Override // com.slzhibo.library.ui.view.iview.IRecommendSearchView
+    public void onRecommendSuccess() {
+        EventBus.getDefault().post(new NobilityOpenEvent());
+        showToast(R.string.fq_text_recommend_success);
+        this.recommendCount.decrementAndGet();
+        this.mRecommendCount.setText(Html.fromHtml(getString(R.string.fq_text_remain_recommend_times, String.valueOf(this.recommendCount))));
+    }
+
+    @Override // com.slzhibo.library.ui.view.iview.IRecommendSearchView
+    public void onRecommendFail(int i, String str) {
+        String str2;
+        String str3;
+        switch (i) {
+            case ConstantUtils.NOBILITY_RECOMMEND_STATUS_ERROR_CODE /*{ENCODED_INT: 200111}*/:
+                str2 = getString(R.string.fq_text_recommend_count_fail_title_tips_2);
+                str = getString(R.string.fq_text_recommend_is_not_living);
+                str3 = "RECOMMEND_FAIL";
+                break;
+            case ConstantUtils.NOBILITY_RECOMMEND_USED_ERROR_CODE /*{ENCODED_INT: 200112}*/:
+                str2 = getString(R.string.fq_text_recommend_count_fail_title_tips_3);
+                str3 = "RECOMMEND_FAIL_3";
+                break;
+            default:
+                return;
+        }
+        RecommendDialog.newInstance(str3, str2, str).show(getSupportFragmentManager());
+    }
+
+    @Override // com.slzhibo.library.ui.view.iview.IRecommendSearchView
+    public void onRecommendCount(MyNobilityEntity myNobilityEntity) {
+        this.recommendCount.set(NumberUtils.string2int(myNobilityEntity.recommendNumber));
+        this.mRecommendCount.setText(Html.fromHtml(getString(R.string.fq_text_remain_recommend_times, String.valueOf(this.recommendCount))));
+        this.tvExpire.setText(Html.fromHtml(getString(R.string.fq_text_expired_time, TimeUtils.millis2String(NumberUtils.string2long(myNobilityEntity.endTime) * 1000))));
+    }
+
+    @Override // com.slzhibo.library.base.BaseActivity
+    public void onEventMainThread(BaseEvent baseEvent) {
+        super.onEventMainThread(baseEvent);
+        if (baseEvent instanceof NobilityOpenEvent) {
+            ((NobleRecommendPresenter) this.mPresenter).getRecommendCount();
+        }
+    }
+
+    @Override
+    public void onResultError(int i) {
+
+    }
+}

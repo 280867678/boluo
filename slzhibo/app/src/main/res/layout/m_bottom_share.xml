@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dl_pattern_login_bg" android:layout_width="fill_parent" android:layout_height="148.5dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_copy" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_copy" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="复制链接" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_report" android:visibility="gone" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_report" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="举报" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_down_app" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_down_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_dl_app_nor" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_select_66_cc" android:id="@id/tv_down_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="缓存至APP" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_down_album" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_down_album" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_dl_local_nor" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_select_66_cc" android:id="@id/tv_down_album" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="下载到相册" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_change_user_line" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_change_user_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_line" />
+            <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_change_user_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="切换线路" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_change_user_post" android:layout_width="1.0dip" android:layout_height="104.0dip" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_change_user_post" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/iv_share_post" />
+            <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_change_user_post" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="发帖推荐" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/underline" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <TextView android:textSize="16.0dip" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="取消" />
+</LinearLayout>

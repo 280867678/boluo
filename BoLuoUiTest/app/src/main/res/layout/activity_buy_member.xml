@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="fill_parent" android:layout_height="@dimen/dimen_180dp" android:src="@drawable/bg_rectangle_color_272a2e_gradient" android:scaleType="centerCrop" />
+        <FrameLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/img_back" android:background="?selectableItemBackground" android:padding="@dimen/dimen_13dp" android:layout_width="@dimen/dimen_44dp" android:layout_height="@dimen/dimen_44dp" android:src="@mipmap/icon_back_white" android:scaleType="fitCenter" android:onClick="backClick" />
+            <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/str_vv_member" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_44dp" android:layout_marginEnd="@dimen/dimen_44dp" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end" android:id="@id/tv_recharge_record" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/str_recharge_record" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="bottom|center" android:layout_width="315.0dip" android:layout_height="wrap_content">
+            <ImageView android:layout_width="315.0dip" android:layout_height="@dimen/dimen_90dp" android:src="@mipmap/bg_buy_vv_top_1" android:scaleType="fitCenter" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_20dp">
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_50dp" android:layout_height="@dimen/dimen_50dp" android:scaleType="centerCrop" app:riv_border_color="@color/color_ffde9e" app:riv_border_width="@dimen/dimen_1dp" app:riv_oval="true" />
+                    <ImageView android:layout_gravity="end|bottom|center" android:id="@id/img_mark" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" />
+                </FrameLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp" android:layout_marginEnd="@dimen/dimen_80dp">
+                    <TextView android:textSize="@dimen/title_text_size" android:textStyle="bold" android:textColor="@color/color_7e4910" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+                    <com.blmvl.blvl.view.CustomTextView
+                        android:textSize="@dimen/third_text_size" android:textColor="@color/color_7e4910" android:ellipsize="end" android:gravity="center" android:id="@id/tv_date" android:background="@drawable/bg_rectangle_color_white_gradient_radius_5" android:paddingTop="@dimen/dimen_3dp" android:paddingBottom="@dimen/dimen_3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:lines="1" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_8dp" android:paddingEnd="@dimen/dimen_8dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:overScrollMode="never" />
+    <View android:background="@color/color_f5" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_8dp" android:layout_marginTop="@dimen/dimen_10dp" />
+    <com.blmvl.blvl.view.banner.XBanner
+        android:id="@id/banner" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:isAutoPlay="true" app:isClipChildrenMode="false" app:isClipChildrenModeLessThree="false" app:isHandLoop="true" />
+    <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="start" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_15dp" />
+    <com.blmvl.blvl.view.MyViewPager
+        android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/dimen_5dp" android:layout_weight="1.0" android:overScrollMode="never" />
+</LinearLayout>

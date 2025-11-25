@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingRight="@dimen/public_width_12dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_main_11_bold" android:id="@id/rtv_tag" android:paddingLeft="@dimen/dp8" android:paddingTop="@dimen/dp_4" android:paddingRight="@dimen/dp8" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="\#官方置顶" app:rv_backgroundColor="@color/color_theme1_20" app:rv_cornerRadius="12.0dip" />
+</LinearLayout>

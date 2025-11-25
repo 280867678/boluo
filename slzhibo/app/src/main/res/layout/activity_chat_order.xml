@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/view_chat_top_line" android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+    <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/ll_chat_comment_reply_container" />
+    <LinearLayout android:id="@id/ll_chat_comment_reply_container" android:background="@color/white" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="8.0dip">
+            <TextView android:textSize="12.0dip" android:textColor="@color/text_title" android:textColorHint="@color/text_66" android:gravity="center_vertical" android:id="@id/tv_chat_comment_reply_input" android:background="@drawable/comment_edit_bg" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="28.0dip" android:hint="输入消息..." android:singleLine="true" android:maxLength="200" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_add_file" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="10.0dip" android:src="@mipmap/fb_chat_attachment" />
+            <TextView android:textAppearance="@style/text_main_12_regular" android:gravity="center" android:id="@id/tv_chat_comment_reply_send" android:background="@drawable/btn_radius_them_select" android:layout_width="56.0dip" android:layout_height="28.0dip" android:layout_marginLeft="10.0dip" android:text="发送" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

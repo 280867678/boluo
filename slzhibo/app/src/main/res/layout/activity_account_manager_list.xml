@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_head" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="10.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:paddingLeft="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="修改头像" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_nick_name" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:paddingLeft="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_modify_nick_name" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_gender" android:background="@color/public_white" android:paddingRight="@dimen/public_mar_left_8dp" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="设置性别" />
+        <View android:layout_gravity="center" android:id="@id/v_gender_red_point" android:background="@drawable/message_red_bg" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginLeft="@dimen/public_mar_left_8dp" android:layout_marginRight="9.0dip" />
+        <TextView android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_gender_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_gender_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_modify_password" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:paddingLeft="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="修改登录密码" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_launcher_password" android:background="@color/public_white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/user_launcher_password" />
+        <View android:layout_gravity="center" android:id="@id/v_red_point" android:background="@drawable/message_red_bg" android:visibility="visible" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginLeft="@dimen/public_mar_left_8dp" android:layout_marginRight="9.0dip" />
+        <TextView android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_pay_password" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/modify_pay_password" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_signature" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0dip">
+        <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="个性签名" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_signature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="认证女神、Up主可配置" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:src="@mipmap/common_arrow_12_gray" />
+    </LinearLayout>
+    <TextView android:textStyle="bold" android:id="@id/tv_submit" android:layout_marginTop="60.0dip" android:text="登录/注册" style="@style/btn_nomal" />
+</LinearLayout>

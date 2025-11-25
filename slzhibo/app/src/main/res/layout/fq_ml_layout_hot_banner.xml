@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.slzhibo.library.ui.view.widget.RoundRelativeLayout android:id="@id/rl_banner_view_bg" android:layout_width="fill_parent" android:layout_height="96.0dip" android:layout_centerInParent="true" app:rlClipBackground="true" app:rlRadius="@dimen/fq_live_item_round_corners"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_default_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.slzhibo.library.ui.view.widget.bgabanner.BGABanner android:id="@id/banner" android:layout_width="fill_parent" android:layout_height="fill_parent" app:banner_indicatorGravity="bottom|right" app:banner_pageChangeDuration="1500" app:banner_placeholderDrawable="@drawable/fq_shape_default_banner_cover_bg" app:banner_pointAutoPlayAble="true" app:banner_pointAutoPlayInterval="5000" app:banner_pointContainerBackground="@android:color/transparent" app:banner_pointDrawable="@drawable/fq_shape_banner_indicator_selector" app:banner_transitionEffect="alpha" />
+</com.slzhibo.library.ui.view.widget.RoundRelativeLayout>

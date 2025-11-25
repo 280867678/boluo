@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/tv_feedback_example_bg" android:padding="0.5dip" android:layout_width="108.0dip" android:layout_height="108.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_post_file_example" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/fb_rchg_example" android:scaleType="centerCrop" />
+    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_11_regular" android:gravity="center" android:id="@id/tv_example" android:layout_width="56.0dip" android:layout_height="18.0dip" android:layout_marginBottom="4.0dip" android:text="示例图" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:rv_backgroundColor="@color/color_system1" app:rv_cornerRadius="9.0dip" />
+</RelativeLayout>

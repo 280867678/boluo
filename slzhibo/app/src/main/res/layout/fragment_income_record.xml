@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_head" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="44.0dip" android:layout_marginTop="6.0dip">
+            <TextView android:textSize="15.0sp" android:textColor="@color/text_66" android:gravity="center" android:id="@id/tv_user" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="用户" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/text_66" android:gravity="center" android:id="@id/tv_rank" android:layout_width="70.0dip" android:layout_height="fill_parent" android:text="用户等级" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/text_66" android:gravity="center" android:id="@id/tv_income" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="收益" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/text_66" android:gravity="center" android:id="@id/tv_time" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="收益时间" android:layout_weight="1.0" />
+        </LinearLayout>
+        <include layout="@layout/include_line" />
+    </LinearLayout>
+    <com.seven.movie.commonres.recyclerview.PullToRefreshRecyclerView android:id="@id/ptr_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

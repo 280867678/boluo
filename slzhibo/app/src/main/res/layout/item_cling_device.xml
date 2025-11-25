@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/text_33_15_regular" android:id="@id/tvDeviceName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="设备名称一" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/ivDeviceSelected" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/common_ic_sel" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <View android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

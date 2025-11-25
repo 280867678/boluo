@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:background="@color/color_bg" android:layout_width="240.0dip" android:layout_height="135.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_post_file_video_img" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/black_transparent_20" android:layout_width="fill_parent" android:layout_height="24.0dip">
+        <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginLeft="4.0dip" android:src="@mipmap/iv_cover_video" />
+        <TextView android:textAppearance="@style/text_white_11_regular" android:id="@id/iv_post_file_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="00:50" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_post_file_video_del" android:layout_width="16.0dip" android:layout_height="16.0dip" android:src="@mipmap/iv_upload_cover_del" android:layout_alignParentRight="true" />
+</RelativeLayout>

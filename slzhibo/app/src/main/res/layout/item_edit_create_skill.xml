@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/public_pad_horizontal_12dp" android:paddingBottom="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.seven.movie.user.widget.SkillVideoView android:id="@id/svv_editing" android:layout_width="fill_parent" android:layout_height="211.0dip" />
+</LinearLayout>

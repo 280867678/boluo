@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:id="@+id/title_top_view" android:layout_width="match_parent" android:layout_height="0dp"/>
+    <com.slzhibo.library.ui.view.widget.titlebar.BGATitleBar
+        android:id="@+id/tb_prepare_title_bar" style="@style/titleBar_style"/>
+    <TextView android:textSize="14sp" android:textColor="#393939" android:id="@+id/tv_product_name" android:padding="17dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="商品名称（14个内容）"/>
+    <com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.SmartRefreshLayout
+        android:id="@+id/refreshLayout" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" app:fq_srlEnableAutoLoadMore="false" app:fq_srlEnableRefresh="false">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_pic" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never"/>
+        <com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.footer.ClassicsFooter
+            android:layout_width="match_parent" android:layout_height="wrap_content" app:fq_srlAccentColor="#ffbdbdbd" app:fq_srlDrawableArrowSize="15dp" app:fq_srlPrimaryColor="@color/fq_colorWhite" app:fq_srlTextFailed="@string/fq_srl_footer_failed" app:fq_srlTextFinish="@string/fq_srl_footer_finish" app:fq_srlTextLoading="@string/fq_srl_footer_loading" app:fq_srlTextNothing="@string/fq_srl_footer_nothing" app:fq_srlTextPulling="@string/fq_srl_footer_pulling" app:fq_srlTextRefreshing="@string/fq_srl_footer_refreshing" app:fq_srlTextRelease="@string/fq_srl_footer_release" app:fq_srlTextSizeTitle="@dimen/fq_smart_refresh_title_size"/>
+    </com.slzhibo.library.ui.view.widget.smartrefreshlayout.layout.SmartRefreshLayout>
+    <RelativeLayout android:id="@+id/rl_all_select" android:background="@drawable/fq_shape_white_top_shadow_bg" android:paddingLeft="15dp" android:paddingRight="15dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60dp">
+        <ImageView android:id="@+id/iv_all_select" android:layout_width="@dimen/fq_hj_single_choice_size" android:layout_height="@dimen/fq_hj_single_choice_size" android:src="@drawable/fq_hj_icon_manage_frame_gray" android:layout_centerVertical="true" android:layout_marginEnd="10dp"/>
+        <TextView android:textSize="14sp" android:textColor="#292929" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fq_hj_all_select" android:layout_toRightOf="@+id/iv_all_select" android:layout_centerVertical="true"/>
+        <TextView android:textSize="12sp" android:textColor="@color/fq_colorWhite" android:gravity="center" android:id="@+id/tv_del_count" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="10dp" android:paddingTop="5dp" android:paddingRight="10dp" android:paddingBottom="5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72dp" android:minHeight="29dp" android:layout_alignParentRight="true" android:layout_centerVertical="true"/>
+    </RelativeLayout>
+</LinearLayout>

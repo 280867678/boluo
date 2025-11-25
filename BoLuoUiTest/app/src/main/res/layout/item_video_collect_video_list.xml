@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/dimen_12dp" android:paddingBottom="@dimen/dimen_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="@dimen/dimen_176dp" android:layout_height="@dimen/dimen_99dp">
+            <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:background="@drawable/bg_cover_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+            <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:background="@drawable/img_rectangle_black_gradient_bottom_corner_5" android:paddingTop="@dimen/dimen_8dp" android:paddingBottom="@dimen/dimen_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp">
+                <com.blmvl.blvl.view.CustomTextView
+                    android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_play_num" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_10dp" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="@dimen/dimen_12dp" android:layout_height="@dimen/dimen_12dp" android:src="@mipmap/icon_white_like" android:scaleType="fitCenter" />
+                    <com.blmvl.blvl.view.CustomTextView
+                        android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:lines="1" android:includeFontPadding="false" android:shadowColor="@color/color_2000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" android:layout_marginStart="@dimen/dimen_3dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_8dp">
+            <TextView android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lines="2" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/third_text_size" android:textColor="@color/color_d2a152" android:id="@id/tv_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:includeFontPadding="false" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12dp">
+                <com.blmvl.blvl.view.CustomTextView
+                    android:textSize="@dimen/third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View style="@style/color_f0f1f2_line" />
+</LinearLayout>

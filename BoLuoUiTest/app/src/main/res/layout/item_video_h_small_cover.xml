@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="@dimen/dimen_176dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_cover" android:layout_width="fill_parent" android:layout_height="@dimen/dimen_99dp" android:scaleType="centerCrop" app:riv_corner_radius="@dimen/dimen_5dp" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="horizontal" android:background="@drawable/bg_rectangle_color_6000_trans_bottom_corner_5" android:paddingTop="@dimen/dimen_8dp" android:paddingBottom="@dimen/dimen_8dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_10dp">
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_play_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+            <Space android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <ImageView android:layout_width="@dimen/dimen_12dp" android:layout_height="@dimen/dimen_12dp" android:src="@mipmap/ic_white_like" android:scaleType="fitCenter" />
+            <com.blmvl.blvl.view.CustomTextView
+                android:textSize="@dimen/third_text_size" android:textColor="@color/white" android:id="@id/tv_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:shadowColor="@color/color_2000" android:shadowDx="1.0" android:shadowDy="2.0" android:shadowRadius="2.0" android:layout_marginStart="@dimen/dimen_3dp" />
+        </LinearLayout>
+    </FrameLayout>
+    <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:maxLines="2" />
+</LinearLayout>

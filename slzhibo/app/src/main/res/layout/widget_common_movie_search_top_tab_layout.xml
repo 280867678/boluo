@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_bottom_view" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="4.0dip">
+        <ImageView android:id="@id/iv_page_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/public_mar_right_12dp" android:src="@mipmap/home_nav_ic_logo" />
+        <LinearLayout android:id="@id/ll_common_search" android:layout_width="0.0dip" android:layout_height="28.0dip" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/public_font_12dp" android:textColor="@color/white_transparent_50" android:textColorHint="@color/white_transparent_50" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_common_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="@string/search_hint" android:hint="输入番号，女优名称或片名" android:maxLines="1" android:drawablePadding="@dimen/dp_10" android:layout_weight="1.0" android:layout_centerInParent="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_record" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip">
+                <ImageView android:id="@id/iv_history_record" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/home_nav_ic_record" />
+            </LinearLayout>
+            <RelativeLayout android:layout_gravity="center" android:id="@id/rl_filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip">
+                <ImageView android:id="@id/iv_common_filter" android:layout_width="24.0dip" android:layout_height="24.0dip" android:drawableLeft="@mipmap/home_nav_ic_filter" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_scan" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip">
+                <ImageView android:id="@id/iv_scan_login" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@mipmap/home_nav_ic_upload" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="2.0dip">
+        <RelativeLayout android:id="@id/rl_channel" android:layout_width="46.0dip" android:layout_height="fill_parent" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <com.flyco.roundview.RoundRelativeLayout android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:rv_backgroundColor="@color/black_transparent_15" app:rv_cornerRadius_BL="20.0dip" app:rv_cornerRadius_TL="20.0dip">
+                <ImageView android:layout_width="22.0dip" android:layout_height="22.0dip" android:src="@mipmap/home_nav_ic_channel" android:layout_centerInParent="true" />
+            </com.flyco.roundview.RoundRelativeLayout>
+            <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_white_9_bold" android:gravity="center" android:id="@id/tv_new" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="16.0dip" android:layout_marginTop="2.0dip" android:text="New" app:rv_backgroundColor="@color/color_red" app:rv_cornerRadius="8.0dip" />
+        </RelativeLayout>
+        <com.seven.movie.commonres.widget.tablayout.SmartTabLayout android:id="@id/view_pager_tab" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_toLeftOf="@id/rl_channel" android:overScrollMode="never" style="@style/common_av_tab_style" />
+    </RelativeLayout>
+</LinearLayout>

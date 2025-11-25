@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rlBg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/llDialog" android:background="@drawable/dl_jump_bg" android:visibility="gone" android:layout_width="264.0dip" android:layout_height="184.0dip" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/public_font_18sp" android:textStyle="bold" android:textColor="@color/text_title" android:gravity="center" android:layout_gravity="center" android:id="@id/tvTitle" android:layout_width="fill_parent" android:layout_height="56.0dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:text="转出" android:singleLine="true" />
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip">
+            <RelativeLayout android:id="@id/rlInput" android:background="@drawable/edit_recycling_bg" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="124.0dip" android:layout_height="32.0dip">
+                <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:textColorHint="@color/text_99" android:id="@id/tvInput" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="请输入金额" android:singleLine="true" android:maxLength="10" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_blue" android:gravity="center" android:layout_gravity="center" android:id="@id/tvAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="全部转出" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="horizontal" android:id="@id/llTwoBtn" android:layout_width="fill_parent" android:layout_height="32.0dip" android:layout_marginLeft="24.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="24.0dip" android:layout_marginBottom="20.0dip">
+            <TextView android:textSize="14.0dip" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tvLeft" android:background="@drawable/tv_recycling_into_bg" android:layout_width="96.0dip" android:layout_height="fill_parent" android:text="取消" />
+            <TextView android:textSize="14.0dip" android:textColor="@color/text_button_change" android:gravity="center" android:id="@id/tvRight" android:background="@drawable/tv_recycling_confirm_bg" android:layout_width="96.0dip" android:layout_height="fill_parent" android:text="@string/confirm" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.seven.movie.commonres.widget.KeyBoardView android:id="@id/kvView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

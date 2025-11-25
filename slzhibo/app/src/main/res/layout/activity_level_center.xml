@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/tv_level_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sbTitle" android:background="@drawable/tv_level_bg" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" app:sb_title="等级中心" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.seven.movie.lvideo.mvp.ui.widget.LevelView android:id="@id/lvView" android:background="@drawable/tv_level_bg" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/tv_level_card_bg" android:paddingTop="12.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-8.0dip">
+                <TextView android:textAppearance="@style/text_create_grade_title" android:layout_gravity="center" android:paddingTop="22.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="创作者收益" android:drawableLeft="@mipmap/grade_title_wave" android:drawableRight="@mipmap/grade_title_wave" android:drawablePadding="5.0dip" android:layout_centerInParent="true" />
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/tv_level_income_bg" android:layout_width="fill_parent" android:layout_height="68.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="8.0dip" android:src="@mipmap/grade_ic_income" />
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="高收益" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="更高收益，视频收益分成比例越大" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/tv_level_income_bg" android:layout_width="fill_parent" android:layout_height="68.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip">
+                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="8.0dip" android:src="@mipmap/grade_ic_flow" />
+                    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="17.0sp" android:textColor="@color/text_33" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="流量扶持" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:text="更多流量，创作者视频曝光率权重越大" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/text_create_grade_title" android:layout_gravity="center" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="升级规则" android:drawableLeft="@mipmap/grade_title_wave" android:drawableRight="@mipmap/grade_title_wave" android:drawablePadding="14.0dip" android:layout_centerInParent="true" />
+                <LinearLayout android:orientation="vertical" android:background="@drawable/tv_level_income_bg" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+                    <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_66" android:id="@id/tvUpdateTips" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/level_rule_text" android:lineSpacingExtra="8.0dip" />
+                    <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="5.一旦发现上传的视频不符合规则或滥竽充数，则取消创作者资格\n6.上传视频依据创作者等级有不同数量限制，长、短视频分开计数；已上传数量于每日3点清除重计" android:lineSpacingExtra="2.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.seven.movie.lvideo.mvp.ui.widget.LevelDetailView android:id="@id/ldvDetail" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

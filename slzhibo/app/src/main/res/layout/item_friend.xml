@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_44dp">
+        <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tv_num" android:layout_width="125.0dip" android:layout_height="fill_parent" android:text="189****4930" />
+        <androidx.legacy.widget.Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/theme" android:gravity="center" android:id="@id/tv_invate" android:layout_width="125.0dip" android:layout_height="fill_parent" />
+    </LinearLayout>
+    <include layout="@layout/include_line" />
+</LinearLayout>

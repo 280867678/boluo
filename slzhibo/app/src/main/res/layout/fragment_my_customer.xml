@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_data" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+        <FrameLayout android:orientation="vertical" android:id="@id/fl_dedicated_service" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="4.0dip">
+            <TextView android:textAppearance="@style/text_white_11_regular_50" android:layout_gravity="bottom|center" android:id="@id/tv_dedicated_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_pt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip">
+            <TextView android:textAppearance="@style/text_white_11_regular_50" android:layout_gravity="bottom|center" android:id="@id/tv_pt_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" />
+        </FrameLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/fl_normal_service" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip">
+            <TextView android:textAppearance="@style/text_white_11_regular_50" android:layout_gravity="bottom|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" android:text="服务时间（北京）：全天" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

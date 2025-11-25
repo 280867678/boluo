@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_user_qr" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sb="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.StatusBar android:id="@id/sb_user_title" android:layout_width="fill_parent" android:layout_height="wrap_content" sb:sb_title="@string/user_share_qr_title" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:layout_gravity="center" android:background="@mipmap/agent_qr_bg_content" android:layout_width="240.0dip" android:layout_height="290.0dip" android:layout_marginTop="76.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textStyle="bold" android:textColor="@color/share_promotion_title" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_height_30dp" android:layout_marginBottom="@dimen/public_pad_bottom_20dp" android:text="@string/user_download_app" android:layout_centerHorizontal="true" />
+                <ImageView android:id="@id/iv_user_qr" android:layout_width="140.0dip" android:layout_height="140.0dip" android:layout_marginBottom="40.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/public_mar_left_12dp" android:textColor="@color/share_promotion_tips" android:layout_gravity="center" android:id="@id/tv_user_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/public_height_30dp" android:text="邀请好友下载APP并成为代理员,轻松月入万元" />
+            <TextView android:textSize="@dimen/public_mar_left_12dp" android:textColor="@color/share_promotion_tips" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="@string/user_download_tips" />
+            <TextView android:textSize="@dimen/public_mar_left_12dp" android:textColor="@color/share_promotion_tips" android:layout_gravity="center" android:id="@id/tv_user_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="官网：xxxx.yyyy.zzz" />
+            <TextView android:textSize="@dimen/public_mar_left_12dp" android:textColor="@color/share_promotion_tips" android:layout_gravity="center" android:id="@id/tv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dip" android:text="好友成为代理,立即返佣0元" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:layout_marginBottom="50.0dip">
+                <TextView android:id="@id/tv_user_save_qr" android:layout_width="130.0dip" android:layout_height="35.0dip" android:text="@string/user_save_qr" style="@style/btn_share" />
+                <TextView android:id="@id/tv_user_promotion_link" android:layout_width="130.0dip" android:layout_height="35.0dip" android:layout_marginLeft="20.0dip" android:text="@string/user_promotion_link" style="@style/btn_share" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

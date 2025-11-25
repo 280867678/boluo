@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textAppearance="@style/text_99_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="24.0dip" android:layout_marginBottom="6.0dip" android:text="个人信息" />
+            <LinearLayout android:id="@id/ll_personal_info" android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_personal_info" />
+                <View android:layout_gravity="center" android:id="@id/v_red_point" android:background="@drawable/message_red_bg" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginLeft="@dimen/public_mar_left_8dp" android:layout_marginRight="9.0dip" />
+                <androidx.legacy.widget.Space android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_arrow_12_gray" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_invitation_code" android:background="@color/public_white" android:padding="@dimen/public_mar_top_16dp" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:gravity="center|left" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="50.0dip" android:text="邀请码" android:layout_weight="1.0" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_invitation_code" android:layout_width="wrap_content" android:layout_height="50.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_login_info" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_id" android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户ID" android:layout_weight="1.0" />
+                    <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_user_id" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_bind_mobile" android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_bind_mobile" android:layout_weight="1.0" />
+                    <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:id="@id/tv_user_mobile" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="" android:id="@id/ll_logout_mobile" android:background="@color/public_white" android:padding="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注销手机号" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_arrow_12_gray" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_identify_card_login" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="本账号支持身份卡登录" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="50.0dip">
+                    <com.seven.movie.commonres.widget.SwitchButton android:id="@id/sb_identify_card_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:sb_checked="false" style="@style/SwitchButtonStyle" />
+                    <TextView android:id="@id/tv_identify_card_login" android:layout_width="60.0dip" android:layout_height="50.0dip" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_reset_identify_card" android:background="@color/public_white" android:padding="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="重置身份卡" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_arrow_12_gray" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/text_99_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="24.0dip" android:layout_marginBottom="6.0dip" android:text="视频功能" />
+            <LinearLayout android:gravity="" android:id="@id/ll_video_resolution" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="导出分辨率" android:layout_weight="1.0" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_resolution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@mipmap/common_arrow_12_gray" android:drawablePadding="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="视频购买提示" android:layout_weight="1.0" />
+                <RelativeLayout android:id="@id/rl_user_buy" android:layout_width="wrap_content" android:layout_height="50.0dip">
+                    <com.seven.movie.commonres.widget.SwitchButton android:id="@id/sb_user_buy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:sb_checked="false" style="@style/SwitchButtonStyle" />
+                    <TextView android:id="@id/tv_user_buy" android:layout_width="60.0dip" android:layout_height="50.0dip" android:layout_centerVertical="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_wifi_cover" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用WiFi自动观看封面预览" android:layout_weight="1.0" />
+                <com.seven.movie.commonres.widget.SwitchButton android:layout_gravity="center" android:id="@id/sb_wifi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" style="@style/SwitchButtonStyle" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_quality" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放默认画质 " android:layout_weight="1.0" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_quality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@mipmap/common_arrow_12_gray" android:drawablePadding="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_line" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放默认使用线路" android:layout_weight="1.0" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@mipmap/common_arrow_12_gray" android:drawablePadding="2.0dip" />
+            </LinearLayout>
+            <LinearLayout android:gravity="" android:id="@id/ll_set_icon" android:background="@color/public_white" android:padding="16.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="32.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_set_icon" android:layout_weight="1.0" />
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/common_arrow_12_gray" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_yellow_state" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="色站开关" android:layout_weight="1.0" />
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="50.0dip">
+                    <com.seven.movie.commonres.widget.SwitchButton android:id="@id/sb_yellow_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" app:sb_checked="false" style="@style/SwitchButtonStyle" />
+                    <TextView android:id="@id/tv_yellow_state" android:layout_width="60.0dip" android:layout_height="50.0dip" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_user_version" android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="32.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_version" />
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_9f" android:gravity="right" android:layout_gravity="center" android:id="@id/tv_user_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.0.1" android:drawablePadding="8.0dip" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:background="@color/public_white" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_clear_cache" />
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_9f" android:gravity="right" android:layout_gravity="center" android:id="@id/tv_user_setting_cache" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0M" android:drawablePadding="8.0dip" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:background="@color/public_white" android:paddingLeft="16.0dip" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip" android:layout_marginTop="1.0px" android:layout_marginBottom="48.0dip">
+                <TextView android:textSize="@dimen/common_font_15dp" android:textColor="@color/text_title" android:layout_gravity="center|left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_auto_clear_cache" android:layout_weight="1.0" />
+                <com.seven.movie.commonres.widget.SwitchButton android:layout_gravity="center" android:id="@id/sb_user_auto_clear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" style="@style/SwitchButtonStyle" />
+            </LinearLayout>
+            <TextView android:textStyle="bold" android:id="@id/tv_submit" android:layout_marginTop="12.0dip" android:layout_marginBottom="40.0dip" android:text="@string/user_login_out" style="@style/btn_nomal" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

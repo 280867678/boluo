@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="@dimen/fq_hj_float_window_max_size" android:layout_height="wrap_content">
+    <RelativeLayout android:layout_gravity="right" android:id="@+id/rl_arrow_bg" android:background="@drawable/fq_hj_float_window_bg" android:visibility="gone" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="15dp" android:layout_marginBottom="5dp" android:layout_marginEnd="@dimen/fq_live_margin_width">
+        <ImageView android:id="@+id/iv_sv_arrow" android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/fq_icon_arrow_up_white" android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <android.support.p001v4.widget.NestedScrollView android:id="@+id/sv_scroll_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="118dp" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@+id/rl_product_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:background="@drawable/fq_hj_float_window_bg" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="@dimen/fq_hj_float_window_height" android:layout_marginTop="@dimen/fq_hj_float_window_close_view_margin" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_live_margin_width">
+                    <ImageView android:layout_width="@dimen/fq_hj_float_window_icon_view_size" android:layout_height="@dimen/fq_hj_float_window_icon_view_size" android:layout_marginTop="@dimen/fq_hj_float_window_icon_view_margin_top" android:src="@drawable/fq_ic_hj_shelf" android:layout_centerHorizontal="true"/>
+                    <TextView android:textSize="@dimen/fq_hj_float_window_text_size" android:textColor="@color/fq_text_black" android:gravity="center" android:background="@drawable/fq_hj_float_window_blue_btn_bg" android:layout_width="match_parent" android:layout_height="@dimen/fq_hj_float_window_action_view_height" android:text="@string/fq_hj_product_anchor_hj" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+                </RelativeLayout>
+                <ImageView android:id="@+id/iv_product_close" android:visibility="visible" android:layout_width="@dimen/fq_hj_float_window_close_view_size" android:layout_height="@dimen/fq_hj_float_window_close_view_size" android:src="@drawable/fq_ic_close" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_hj_float_window_close_view_margin"/>
+            </RelativeLayout>
+            <RelativeLayout android:id="@+id/rl_banner_top_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+                <com.slzhibo.library.ui.view.widget.bgabanner.BGAViewPager
+                    android:id="@+id/vp_top" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="@dimen/fq_hj_float_window_height" android:layout_marginTop="@dimen/fq_hj_float_window_close_view_margin" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_live_margin_width"/>
+                <ImageView android:id="@+id/iv_banner_top_close" android:visibility="invisible" android:layout_width="@dimen/fq_hj_float_window_close_view_size" android:layout_height="@dimen/fq_hj_float_window_close_view_size" android:src="@drawable/fq_ic_close" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_hj_float_window_close_view_margin"/>
+            </RelativeLayout>
+            <RelativeLayout android:layout_gravity="right" android:id="@+id/rl_bluetooth_bg" android:visibility="gone" android:layout_width="60dp" android:layout_height="wrap_content" android:layout_marginTop="5dp">
+                <RelativeLayout android:background="@drawable/fq_hj_float_window_bg" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="@dimen/fq_hj_float_window_height" android:layout_marginTop="@dimen/fq_hj_float_window_close_view_margin" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_live_margin_width">
+                    <ImageView android:layout_width="@dimen/fq_hj_float_window_icon_view_size" android:layout_height="@dimen/fq_hj_float_window_icon_view_size" android:layout_marginTop="@dimen/fq_hj_float_window_icon_view_margin_top" android:src="@drawable/fq_ic_ly_bluetooth" android:layout_centerHorizontal="true"/>
+                    <TextView android:textSize="@dimen/fq_hj_float_window_text_size" android:textColor="@color/fq_text_black" android:gravity="center" android:background="@drawable/fq_hj_float_window_blue_btn_bg" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="@dimen/fq_hj_float_window_action_view_height" android:text="@string/fq_ly_bluetooth_connection" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"/>
+                </RelativeLayout>
+                <ImageView android:id="@+id/iv_bluetooth_close" android:visibility="visible" android:layout_width="@dimen/fq_hj_float_window_close_view_size" android:layout_height="@dimen/fq_hj_float_window_close_view_size" android:src="@drawable/fq_ic_close" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/fq_hj_float_window_close_view_margin"/>
+            </RelativeLayout>
+            <com.slzhibo.library.ui.view.custom.TaskBoxView
+                android:layout_gravity="right" android:id="@+id/task_view" android:visibility="gone" android:layout_width="@dimen/fq_hj_float_window_width" android:layout_height="@dimen/fq_hj_float_window_height" android:layout_marginTop="@dimen/fq_live_margin_width" android:layout_marginEnd="@dimen/fq_live_margin_width"/>
+        </LinearLayout>
+    </android.support.p001v4.widget.NestedScrollView>
+    <RelativeLayout android:id="@+id/rl_bottom_window_bg" android:layout_width="@dimen/fq_hj_float_window_max_size" android:layout_height="@dimen/fq_hj_float_window_big_height" android:layout_marginTop="@dimen/fq_live_margin_width" android:paddingEnd="@dimen/fq_live_margin_width">
+        <LinearLayout android:orientation="vertical" android:id="@+id/rl_banner_bottom_bg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:visibility="visible" android:layout_width="@dimen/live_ad_banner_width" android:layout_height="@dimen/live_ad_banner_height">
+                <com.slzhibo.library.ui.view.widget.RoundRelativeLayout
+                    android:layout_width="match_parent" android:layout_height="match_parent" app:rlClipBackground="true" app:rlRadius="@dimen/fq_live_item_round_corners">
+                    <com.slzhibo.library.ui.view.widget.bgabanner.BGABanner
+                        android:id="@+id/banner_bottom" android:layout_width="match_parent" android:layout_height="match_parent" app:banner_indicatorGravity="0x51" app:banner_pageChangeDuration="1500" app:banner_placeholderDrawable="@drawable/fq_shape_default_banner_cover_bg" app:banner_pointAutoPlayAble="true" app:banner_pointAutoPlayInterval="5000" app:banner_pointContainerBackground="@android:color/transparent" app:banner_pointDrawable="@drawable/fq_shape_banner_indicator_live_transparent_selector" app:banner_pointLeftRightMargin="1.5dp" app:banner_pointTopBottomMargin="4dp" app:banner_transitionEffect="1"/>
+                </com.slzhibo.library.ui.view.widget.RoundRelativeLayout>
+                <ImageView android:id="@+id/iv_banner_close" android:visibility="invisible" android:layout_width="13dp" android:layout_height="13dp" android:layout_margin="1dp" android:src="@drawable/fq_ic_close" android:layout_alignParentRight="true"/>
+            </RelativeLayout>
+            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/iv_banner_arrow" android:visibility="invisible" android:layout_width="48dp" android:layout_height="16dp" android:layout_marginTop="4dp" android:src="@drawable/fq_ic_live_banner_arrow"/>
+        </LinearLayout>
+        <com.slzhibo.library.ui.view.custom.YYLinkSmallWindow
+            android:id="@+id/yy_link_small_window" android:visibility="gone" android:layout_width="@dimen/fq_hj_float_window_big_width" android:layout_height="@dimen/fq_hj_float_window_big_height" android:layout_alignParentRight="true"/>
+        <com.slzhibo.library.ui.view.custom.HJProductWindowView
+            android:id="@+id/hj_product_window" android:visibility="gone" android:layout_width="@dimen/fq_hj_float_window_big_width" android:layout_height="@dimen/fq_hj_float_window_big_height" android:layout_alignParentRight="true"/>
+    </RelativeLayout>
+</merge>

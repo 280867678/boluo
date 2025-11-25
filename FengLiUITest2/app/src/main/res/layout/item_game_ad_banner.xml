@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginBottom="@dimen/dimen_15dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <ImageView android:id="@id/img_bg_game_balance" android:background="@mipmap/bg_game_balance" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_30dp" android:paddingEnd="@dimen/dimen_30dp">
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="#ccffffff" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="钱包余额（元）" android:lines="1" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20dp">
+                <com.comod.baselib.view.CustomTextView android:textSize="@dimen/dimen_30sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_balance" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="0" android:lines="1" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_15dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="@drawable/bg_shadow" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_recharge" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_vip" android:scaleType="fitCenter" android:layout_marginEnd="-3.0dip" />
+                <ImageView android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:src="@mipmap/ic_game_recharge" android:scaleType="fitCenter" />
+                <ImageView android:id="@id/img_gift_vip" android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_vip" android:scaleType="fitCenter" android:layout_marginStart="-3.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/second_text_size" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_1dp" android:scaleType="fitCenter" android:text="@string/str_recharge" android:lines="1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_withdraw" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_vip" android:scaleType="fitCenter" android:layout_marginEnd="-3.0dip" />
+                <ImageView android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:src="@mipmap/ic_game_withdraw" android:scaleType="fitCenter" />
+                <ImageView android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_vip" android:scaleType="fitCenter" android:layout_marginStart="-3.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/second_text_size" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_1dp" android:scaleType="fitCenter" android:text="@string/str_withdraw" android:lines="1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_enter_lobby" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_money" android:scaleType="fitCenter" android:layout_marginEnd="-3.0dip" />
+                <ImageView android:id="@id/img_mul" android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:scaleType="fitCenter" />
+                <ImageView android:id="@id/img_gift_money" android:visibility="invisible" android:layout_width="@dimen/dimen_35dp" android:layout_height="wrap_content" android:src="@mipmap/ic_gift_money" android:scaleType="fitCenter" android:layout_marginStart="-3.0dip" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/second_text_size" android:ellipsize="end" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_1dp" android:scaleType="fitCenter" android:lines="1" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/text_main_14_bold" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dip" android:layout_marginTop="9.0dip" android:layout_marginRight="13.0dip">
+        <com.flyco.roundview.RoundTextView android:layout_gravity="center|left" android:layout_width="18.0dip" android:layout_height="3.0dip" android:layout_marginLeft="4.0dip" app:rv_backgroundColor="@color/theme2" app:rv_cornerRadius="2.0dip" />
+        <com.flyco.roundview.RoundTextView android:layout_gravity="center|right" android:layout_width="18.0dip" android:layout_height="3.0dip" android:layout_marginRight="3.0dip" app:rv_backgroundColor="@color/color_e5e5e5" app:rv_cornerRadius="2.0dip" />
+        <SeekBar android:id="@id/progress" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="3.0dip" android:max="20" android:progress="1" android:progressDrawable="@drawable/s_time_progress_bg" android:minHeight="3.0dip" android:thumb="@drawable/s_select_time" />
+    </FrameLayout>
+    <FrameLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textAppearance="@style/text_99_14_regular" android:id="@id/tv_time_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1天" />
+        <TextView android:textAppearance="@style/text_99_14_regular" android:layout_gravity="right" android:id="@id/tv_time_end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30天" />
+    </FrameLayout>
+</LinearLayout>

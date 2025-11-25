@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/st_refresh" android:layout_width="fill_parent" android:layout_height="fill_parent" app:srlDragRate="0.7" app:srlEnableOverScrollDrag="true">
+        <androidx.core.widget.NestedScrollView android:id="@id/nsv_scroll" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/rl_head" android:background="@mipmap/my_bg_down" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <com.seven.movie.commonres.widget.HeadView android:id="@id/headview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="64.0dip" android:layout_below="@id/ll_set" />
+                        <com.seven.movie.user.widget.VideoInfoView android:id="@id/viv_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" />
+                    </LinearLayout>
+                </LinearLayout>
+                <com.seven.movie.user.widget.WalletNewView android:id="@id/wv_promotion" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.seven.movie.user.widget.MyPromotionView android:id="@id/mp_promotion" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="64.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="6.0dip" />
+                <com.seven.movie.commonres.widget.PersonalNewView android:id="@id/pv_personal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="6.0dip" />
+                <com.seven.movie.user.widget.MyAdBanner android:id="@id/my_ad_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.seven.movie.commonres.widget.PersonalNewView android:id="@id/pv_game" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="12.0dip" />
+                <com.seven.movie.user.widget.UseSettingView android:id="@id/usv_set" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" />
+                <LinearLayout android:layout_width="fill_parent" android:layout_height="16.0dip" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <include layout="@layout/include_my_title" />
+</RelativeLayout>

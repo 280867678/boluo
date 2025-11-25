@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.widget.MultiStateView android:id="@id/mv_state" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" app:msv_emptyView="@layout/empty_view" app:msv_errorView="@layout/error_view" app:msv_loadingView="@layout/loading_view" app:msv_viewState="content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/pbv_player_detail_ctl">
+                <com.seven.movie.player.mvp.ui.widget.PlayerTabView android:id="@id/ptv_player_detail_tab" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <View android:background="@color/color_e5e5e5" android:layout_width="fill_parent" android:layout_height="0.5dip" />
+                <com.seven.movie.comment.view.VideoCommentView android:id="@id/vcv_player_detail_comment" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/srl_player_detail" android:layout_width="fill_parent" android:layout_height="wrap_content" app:srlEnableLoadMore="false" app:srlEnableRefresh="false">
+                    <androidx.core.widget.NestedScrollView android:id="@id/nsv_scroll_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:overScrollMode="never">
+                        <LinearLayout android:orientation="vertical" android:descendantFocusability="beforeDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <com.seven.movie.commonres.widget.RoundedRectangleImageView android:id="@id/riv_top_ad" android:layout_width="fill_parent" android:layout_height="70.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="8.0dip" android:scaleType="centerCrop" />
+                            <FrameLayout android:id="@id/fl_game" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_game" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_marginRight="6.0dip" android:overScrollMode="never" />
+                                <RelativeLayout android:layout_gravity="center|right" android:id="@id/rl_game_more" android:paddingLeft="12.0dip" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:id="@id/iv_game_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/dtl_game_ic_arrow" />
+                                </RelativeLayout>
+                                <RelativeLayout android:layout_gravity="center|left" android:id="@id/rl_game_pre" android:paddingTop="12.0dip" android:paddingRight="12.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <ImageView android:id="@id/iv_game_pre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/dtl_game_ic_arrow" android:rotation="180.0" />
+                                </RelativeLayout>
+                            </FrameLayout>
+                            <FrameLayout android:id="@id/fl_webview" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_player_hotspot" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_marginBottom="8.0dip" />
+                            <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/ll_title" android:paddingLeft="@dimen/public_pad_horizontal_12dp" android:paddingRight="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                        <TextView android:textAppearance="@style/text_main_16_bold" android:id="@id/tv_movie_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:lineSpacingExtra="5.0dip" />
+                                        <TextView android:textAppearance="@style/text_white_10_regular" android:gravity="center" android:id="@id/tv_movie_issuer" android:background="@drawable/tv_issuer_bg" android:paddingLeft="4.0dip" android:paddingTop="1.0dip" android:paddingRight="4.0dip" android:paddingBottom="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_alignParentLeft="true" />
+                                    </RelativeLayout>
+                                </LinearLayout>
+                                <LinearLayout android:paddingLeft="@dimen/public_pad_horizontal_12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="8.0dip">
+                                    <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_play_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放：2.1万" />
+                                    <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="2019-08-20" />
+                                    <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_movie_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_movie_tag" android:layout_width="fill_parent" android:layout_height="36.0dip">
+                                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_movie_tag" android:paddingLeft="12.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <LinearLayout android:orientation="vertical" android:id="@id/ll_bottom_tag" android:background="@color/bg_color" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                        </LinearLayout>
+                    </androidx.core.widget.NestedScrollView>
+                    <com.seven.movie.commonres.recyclerview.HLWFooter android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+            </LinearLayout>
+            <com.seven.movie.player.mvp.ui.widget.PlayerBottomView android:id="@id/pbv_player_detail_ctl" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+    </com.seven.movie.commonres.widget.MultiStateView>
+</LinearLayout>

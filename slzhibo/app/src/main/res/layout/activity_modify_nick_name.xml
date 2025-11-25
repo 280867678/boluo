@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip">
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_66" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前昵称：" />
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <RelativeLayout android:background="@drawable/et_nickname_bg" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <EditText android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_title" android:textColorHint="@color/text_9f" android:id="@id/et_nickname" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:hint="可输入最多8个汉字或16个字母数字" android:maxLength="16" />
+        <ImageView android:id="@id/iv_clear_info" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@mipmap/common_input_clear" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:text="提示：每天只能修改一次昵称" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_avatar" android:layout_width="56.0dip" android:layout_height="56.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/fq_ml_text_black_39" android:id="@id/tv_anchor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" />
+    <TextView android:textSize="12.0dip" android:textColor="@color/fq_colorWhite" android:id="@id/tv_video_chat" android:background="@drawable/fq_btn_round_red_selector" android:paddingLeft="10.0dip" android:paddingTop="4.0dip" android:paddingRight="10.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/fq_ml_ta_video_chat" />
+</LinearLayout>

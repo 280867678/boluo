@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/home_search_bg" android:paddingTop="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.seven.movie.commonres.widget.avtab.MovieTabLayout android:id="@id/movie_tab_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:at_filter_view_image="@mipmap/home_nav_ic_filter" app:at_history_view_image="@mipmap/home_nav_ic_record" app:at_scan_view_image="@mipmap/home_nav_ic_upload" app:at_search_top_tab_down_layout="true" app:at_search_view_bg="@drawable/grey_corner_bg" app:at_search_view_image="@mipmap/home_nav_search_white_50" app:at_show_down_history="true" app:at_show_filter="false" app:at_show_scan="false" app:at_text_color="@color/public_white" app:tb_indicatorRadius="3.0dip" app:tb_indicatorWidth="12.0dip" />
+    </LinearLayout>
+    <com.seven.movie.commonres.widget.marquee.MarqueeLayout android:id="@id/ml_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_30dp" />
+    <com.seven.movie.commonres.view.HViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

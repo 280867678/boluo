@@ -1,0 +1,321 @@
+plugins {
+    id 'com.android.application'
+}
+//apply plugin: 'org.greenrobot.greendao' // apply plugin
+//第一行添加
+apply plugin: 'org.greenrobot.greendao' // apply plugin
+
+greendao {
+    schemaVersion 1 //数据库版本号
+    //这里添加的是生成DaoMaster,DaoSession和XXDao文件的地方，com.felix.testapplication是我项目的主目录，它会给你在主目录下生成gen文件夹
+//    daoPackage 'com.boluouitest2zhibo.greendao.db'
+    daoPackage 'com.example.boluouitest2zhibo.greendao.db'
+    targetGenDir 'src/main/java' //生成的路径
+}
+
+//greendao{
+//    schemaVersion 2 //升级greenDao版本号
+//    daoPackage 'com.example.greendaotest2.db' // 一般为app包名+生成文件的文件夹名
+//    targetGenDir 'src/main/java' //生成的路径
+//}
+
+android {
+    compileSdk 30
+    buildToolsVersion "30.0.2"
+    defaultConfig {
+        applicationId "com.dnedu.blmv"
+        minSdk 21
+        targetSdk 29
+        versionCode 317
+        versionName "3.1.7"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        multiDexEnabled true
+
+
+        // 1.加入这句话
+        useLibrary 'org.apache.http.legacy'
+
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+
+
+    }
+    // 2.加入以下这些
+
+
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+
+
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'x86', 'x86_64', 'armeabi-v7a', 'armeabi'
+            universalApk false
+        }
+    }
+    sourceSets.main {
+        jniLibs.srcDirs = ['libs']
+    }
+
+    
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.3.0'
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation files('src\\main\\java\\com\\YoudaoBase.jar')
+    implementation files('libs\\YoudaoBase.jar')
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+
+    implementation 'androidx.annotation:annotation:+'
+    /////////////////////////////////////////////////////////////////////////////
+    implementation 'org.greenrobot:greendao:3.3.0'
+    implementation 'org.greenrobot:greendao-generator:3.3.0'
+
+
+//    implementation 'org.greenrobot:greendao:3.2.2' // add library
+    // This is only needed if you want to use encrypted databases
+//    implementation 'net.zetetic:android-database-sqlcipher:3.5.6'//加密库依赖（可选项）
+
+//    implementation 'com.android.support:multidex:1.0.1'
+    //或androidx支持库的multidex库
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+//    implementation 'com.belerweb:pinyin4j:2.5.1'
+    //地区选择器
+//    implementation 'liji.library.dev:citypickerview:3.1.13'
+//    api('liji.library.dev:citypickerview:3.1.13'){
+//        exclude group: 'com.belerweb'
+//    }
+
+    //3.加入以下这些
+    //noinspection DuplicatePlatformClasses
+    implementation 'org.apache.httpcomponents:httpclient:4.5.1'
+
+    implementation 'com.yanzhenjie:permission:2.0.3'
+
+    
+    //必须使用
+    implementation 'com.lzy.net:okgo:3.0.4'
+
+
+    implementation 'pub.devrel:easypermissions:3.0.0'
+
+
+
+    implementation 'com.alibaba:fastjson:1.1.72.android'
+//    implementation 'com.alibaba:fastjson:1.2.76'
+
+
+
+//    implementation 'org.xutils:xutils:3.3.26'
+
+//    implementation 'com.google.code.gson:gson:2.8.5'
+
+//    implementation 'com.github.bumptech.glide:glide:4.9.0'
+//    annotationProcessor 'com.github.bumptech.glide:compiler:4.9.0'
+    implementation 'com.github.bumptech.glide:glide:4.13.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.13.0'
+
+
+
+
+
+
+
+    // 基础依赖包，必须要依赖
+    implementation 'com.gyf.immersionbar:immersionbar:3.0.0'
+// kotlin扩展（可选）
+//    implementation 'com.gyf.immersionbar:immersionbar-ktx:3.0.0'
+// fragment快速实现（可选）
+    implementation 'com.gyf.immersionbar:immersionbar-components:3.0.0'
+
+
+    //刷新及专场动画
+    implementation 'com.scwang.smartrefresh:SmartRefreshLayout:1.1.0'
+
+//    ShimmerRecyclerView 带有闪光视图的自定义回收器视图，以指示视图正在加载。回收站视图有一个内置的适配器来控制微光外观并提供两种方法 -
+    implementation 'com.github.sharish:ShimmerRecyclerView:v1.3'
+
+    implementation 'com.makeramen:roundedimageview:2.2.1'
+
+
+
+//    Android智能下拉刷新框架-SmartRefreshLayout
+//    implementation 'androidx.appcompat:appcompat:1.0.0'                 //必须 1.0.0 以上
+
+//    implementation  'io.github.scwang90:refresh-layout-kernel:2.0.5'      //核心必须依赖
+//    implementation  'io.github.scwang90:refresh-header-classics:2.0.5'    //经典刷新头
+//    implementation  'io.github.scwang90:refresh-header-radar:2.0.5'       //雷达刷新头
+//    implementation  'io.github.scwang90:refresh-header-falsify:2.0.5'     //虚拟刷新头
+//    implementation  'io.github.scwang90:refresh-header-material:2.0.5'    //谷歌刷新头
+//    implementation  'io.github.scwang90:refresh-header-two-level:2.0.5'   //二级刷新头
+//    implementation  'io.github.scwang90:refresh-footer-ball:2.0.5'        //球脉冲加载
+//    implementation  'io.github.scwang90:refresh-footer-classics:2.0.5'    //经典加载
+
+//完整版引入
+//    implementation 'com.github.CarGuo.GSYVideoPlayer:GSYVideoPlayer:v8.1.9-release-jitpack'
+////完整版引入 https://gitee.com/mirrors/GSYVideoPlayer
+//    implementation 'com.shuyu:GSYVideoPlayer:7.1.4'
+
+
+//    implementation 'org.greenrobot:eventbus:3.0.0'
+    implementation("org.greenrobot:eventbus:3.3.1")
+
+
+
+
+
+
+
+
+
+    //直播需要
+    implementation 'com.google.code.gson:gson:2.8.5'
+//    implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
+//    implementation 'io.reactivex.rxjava3:rxjava:3.0.0'
+
+//    implementation 'com.squareup.retrofit2:retrofit:2.2.0'
+//    implementation 'com.squareup.retrofit2:converter-gson:2.1.0'
+//    implementation 'com.squareup.retrofit2:adapter-rxjava:2.1.0'
+//
+//    implementation 'io.reactivex.rxjava2:rxjava:2.0.4'
+//    implementation 'io.reactivex.rxjava2:rxandroid:2.0.1'
+
+    //retrofit 依赖
+    implementation 'com.squareup.retrofit2:retrofit:2.6.0'
+    implementation 'com.squareup.retrofit2:adapter-rxjava2:2.6.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.6.0'
+
+//RxJava依赖
+    implementation 'io.reactivex.rxjava2:rxjava:2.2.8'
+    implementation 'io.reactivex.rxjava2:rxandroid:2.1.1'
+
+
+
+
+
+
+
+
+
+//    implementation 'io.github.lucksiege:pictureselector:v3.0.9'
+//    implementation 'com.github.LuckSiege.PictureSelector:picture_library:v1.2.7'
+    implementation 'com.github.LuckSiege.PictureSelector:picture_library:v2.6.0'
+
+    implementation 'io.agora.rtc:full-sdk:3.5.0'
+
+//    implementation 'com.blankj:utilcode:1.30.0'
+    // if u use AndroidX, use the following
+    implementation 'com.blankj:utilcodex:1.31.0'
+// Not in maintenance
+//    implementation 'com.blankj:utilcode:1.30.6'
+
+    api 'com.tencent.tbs:tbssdk:44181'
+
+//    implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
+//    implementation 'io.reactivex.rxjava3:rxjava:3.0.0'
+
+
+//    implementation 'com.youdao.asr:youdaoasr:v2.0.0@aar'
+//    implementation 'com.youdao.audio:youdaoaudio:v2.0.0@aar'
+//    implementation files('libs/YoudaoBase.jar')
+
+    implementation 'com.amazonaws:aws-android-sdk-s3:2.2.+'
+
+    implementation 'me.jessyan:arms:2.5.2'
+//    implementation 'me.jessyan:arms-imageloader-glide:2.5.2'
+//    implementation 'me.jessyan:arms-autolayout:2.5.2'
+    implementation 'me.jessyan:retrofit-url-manager:1.4.0'
+//    implementation 'com.github.bumptech.glide:glide:4.13.0'
+//    annotationProcessor 'com.github.bumptech.glide:compiler:4.13.0'
+
+
+    def GLIDE_VERSION = "4.13.1"
+// webpdecoder
+    implementation "com.github.zjupure:webpdecoder:2.0.${GLIDE_VERSION}"
+// glide 4.10.0+
+    implementation "com.github.bumptech.glide:glide:${GLIDE_VERSION}"
+    annotationProcessor "com.github.bumptech.glide:compiler:${GLIDE_VERSION}"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//    # required, enough for most devices.
+    implementation 'tv.danmaku.ijk.media:ijkplayer-java:0.8.8'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-armv7a:0.8.8'
+
+//    # Other ABIs: optional
+    implementation 'tv.danmaku.ijk.media:ijkplayer-armv5:0.8.8'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-arm64:0.8.8'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-x86:0.8.8'
+    implementation 'tv.danmaku.ijk.media:ijkplayer-x86_64:0.8.8'
+
+//    # ExoPlayer as IMediaPlayer: optional, experimental
+    implementation 'tv.danmaku.ijk.media:ijkplayer-exo:0.8.8'
+
+
+
+
+
+
+    // 替换成最新版本, 需要注意的是api
+    // 要与compiler匹配使用，均使用最新版可以保证兼容
+    implementation 'com.alibaba:arouter-api:1.5.2'
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+
+
+    implementation 'com.facebook.rebound:rebound:0.3.8'
+
+    implementation 'com.tencent:mmkv:1.0.23'
+
+    // 字符串加密：xor加解密库，stringfog中的implementation需依赖此库
+//    implementation 'com.github.megatronking.stringfog:xor:1.1.0'
+//    implementation 'org.simple:androideventbus:1.0.5.1'
+
+
+    implementation 'org.aspectj:aspectjrt:1.9.7'
+
+    implementation 'com.squareup.retrofit2:adapter-rxjava2:2.6.0'
+}

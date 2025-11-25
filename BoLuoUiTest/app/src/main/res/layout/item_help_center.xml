@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/dimen_15dp" android:paddingBottom="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_10dp" android:paddingEnd="@dimen/dimen_15dp">
+        <com.blmvl.blvl.view.CustomTextView
+            android:textSize="@dimen/second_text_size" android:textColor="@color/primary_text_color" android:gravity="center_horizontal" android:id="@id/tv_no" android:background="@mipmap/bg_qa_no" android:paddingTop="@dimen/dimen_1dp" android:paddingBottom="@dimen/dimen_3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_5dp" android:paddingEnd="@dimen/dimen_5dp" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_10dp">
+            <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+            <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/color_80" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10dp" android:includeFontPadding="false" android:lineSpacingMultiplier="1.1" />
+        </LinearLayout>
+    </LinearLayout>
+    <View style="@style/gray_line" />
+</LinearLayout>

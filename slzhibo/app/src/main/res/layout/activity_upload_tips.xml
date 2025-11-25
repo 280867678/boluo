@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="fill_parent" android:layout_height="106.0dip" android:layout_marginTop="8.0dip">
+                <LinearLayout android:orientation="vertical" android:background="@mipmap/iv_upload_status_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <TextView android:textAppearance="@style/text_main_13_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="20.0dip" android:text="创作者等级：" android:layout_weight="1.0" />
+                    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_main_13_bold" android:id="@id/rtv_level" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginBottom="16.0dip" app:rv_cornerRadius="13.0dip" app:rv_strokeColor="@color/color_main" app:rv_strokeWidth="0.5dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@mipmap/iv_upload_status_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="-4.0dip" android:layout_weight="1.0">
+                    <TextView android:textAppearance="@style/text_main_13_regular" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="今日上传长视频数量：" android:layout_weight="1.0" />
+                    <TextView android:textAppearance="@style/text_66_14_regular" android:id="@id/tv_long_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginBottom="16.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@mipmap/iv_upload_status_bg" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="-4.0dip" android:layout_weight="1.0">
+                    <TextView android:textAppearance="@style/text_main_13_regular" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="今日上传短视频数量：" android:layout_weight="1.0" />
+                    <TextView android:textAppearance="@style/text_66_14_regular" android:id="@id/tv_short_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dip" android:layout_marginBottom="16.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="22.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="请选择上传方式" />
+            <RelativeLayout android:id="@id/rlPc" android:background="@mipmap/iv_upload_way_bg" android:layout_width="fill_parent" android:layout_height="220.0dip" android:layout_marginLeft="40.0dip" android:layout_marginTop="32.0dip" android:layout_marginRight="40.0dip">
+                <ImageView android:id="@id/iv_pc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:src="@mipmap/iv_upload_way_img_pc" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:id="@id/tv_pc_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="电脑上传" android:layout_below="@id/iv_pc" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="视频文件过大时建议使用电脑上传" android:layout_below="@id/tv_pc_name" android:layout_centerHorizontal="true" />
+                <ImageView android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="7.0dip" android:layout_marginRight="9.0dip" android:src="@mipmap/iv_upload_way_tag_rec" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rlPhone" android:background="@mipmap/iv_upload_way_bg" android:layout_width="fill_parent" android:layout_height="220.0dip" android:layout_marginLeft="40.0dip" android:layout_marginTop="28.0dip" android:layout_marginRight="40.0dip" android:layout_marginBottom="32.0dip">
+                <ImageView android:id="@id/iv_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:src="@mipmap/iv_upload_way_img_phone" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/public_font_16sp" android:textStyle="bold" android:textColor="@color/text_title" android:id="@id/tv_phone_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="手机上传" android:layout_below="@id/iv_phone" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/text_99" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="轻视频文件、拍摄视频，可使用手机上传" android:layout_below="@id/tv_phone_name" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

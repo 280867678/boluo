@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="280.0dip" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+        <TextView android:textAppearance="@style/text_main_16_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="修复说明" />
+        <androidx.core.widget.NestedScrollView android:id="@id/nsvHotfixContentContainer" android:layout_width="fill_parent" android:layout_height="120.0dip" android:layout_marginTop="20.0dip">
+            <TextView android:textAppearance="@style/text_33_14_regular" android:id="@id/tvHotfixContent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.我是修复说明，修复内容文案不是设计给\n\n2.你们猜这个修复要更新什么？\n\n3.原谅我生性倔强，还有感情洁癖。我这辈子最恨的就是欺骗和背叛，如果你看到我心软所以肆无忌惮那么。\n\n3.原谅我生性倔强，还有感情洁癖。我这辈子最恨的就是欺骗和背叛，如果你看到我心软所以肆无忌惮那么。\n\n4.原谅我生性倔强，还有感情洁癖。我这辈子最恨的就是欺骗和背叛，如果你看到我心软所以肆无忌惮那么。\n\n4.原谅我生性倔强，还有感情洁癖。我这辈子最恨的就是欺骗和背叛，如果你看到我心软所以肆无忌惮那么。" />
+        </androidx.core.widget.NestedScrollView>
+        <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_btn_16_bold" android:gravity="center" android:id="@id/rtvHotfixCtl" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginTop="20.0dip" android:text="开始下载" app:rv_backgroundColor="@color/color_theme1" app:rv_cornerRadius="18.0dip" />
+        <View android:layout_width="wrap_content" android:layout_height="20.0dip" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

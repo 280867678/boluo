@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip">
+        <include android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/view_error" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="74.0dip">
+                <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_66" android:layout_gravity="center" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:text="购买金额" />
+                <TextView android:textSize="17.0sp" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_money" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_empty" android:background="@color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="196.0dip">
+                        <ImageView android:layout_gravity="center" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="36.0dip" android:src="@mipmap/empty_collect" />
+                        <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_9f" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="目前暂不提供充值方式" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <TextView android:id="@id/tv_pay" android:layout_width="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginTop="40.0dip" android:layout_marginRight="12.0dip" android:text="立即购买" style="@style/btn_defualt_enable_false" />
+                <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="24.0dip" android:text="1.请确认支付方式后提交支付，每分钟只能提交一次，付款成功后，2-3分钟后重启即可充值成功。" android:lineSpacingExtra="2.0dip" />
+                <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_66" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="24.0dip" android:text="2.请扫码转账，不要自行私下转钱给账户。私下转账一概作废。" android:lineSpacingExtra="2.0dip" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

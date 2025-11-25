@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_rectangle_color_white_radius_10" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_35dp">
+        <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_65dp" android:layout_marginBottom="@dimen/dimen_30dp" android:includeFontPadding="false" android:lineSpacingMultiplier="1.2" android:layout_marginStart="@dimen/dimen_20dp" android:layout_marginEnd="@dimen/dimen_20dp" />
+        <TextView android:textSize="@dimen/primary_text_size" android:textColor="@color/primary_text_color" android:id="@id/tv_know" android:background="@drawable/bg_rectangle_color_fcd935_radius_20_selector" android:paddingTop="@dimen/dimen_10dp" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_20dp" android:text="@string/str_i_know" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_20dp" android:paddingEnd="@dimen/dimen_20dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/dimen_70dp" android:layout_height="@dimen/dimen_70dp" android:src="@mipmap/ic_small_bell" android:scaleType="fitCenter" />
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/title_text_size" android:textStyle="bold" android:textColor="@color/primary_text_color" android:id="@id/tv_name_tags" android:paddingBottom="@dimen/dimen_10dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/str_hot_tag" android:includeFontPadding="false" android:paddingStart="@dimen/dimen_12dp" android:paddingEnd="@dimen/dimen_12dp" />
+    <com.blmvl.blvl.view.flow.AutoFlowLayout
+        android:id="@id/layout_tags" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_15dp" android:layout_marginStart="@dimen/dimen_10dp" />
+</LinearLayout>

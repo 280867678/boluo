@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_view_common_title" />
+    <com.comod.baselib.view.MultipleStatusLayout android:id="@id/multipleStatusLayout" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.cooltechworks.views.shimmer.ShimmerRecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.comod.baselib.view.MultipleStatusLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_15dp" android:layout_marginBottom="@dimen/dimen_20dp" android:layout_marginStart="@dimen/dimen_15dp" android:layout_marginEnd="@dimen/dimen_15dp">
+        <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/color_fcd935" android:ellipsize="end" android:gravity="center" android:id="@id/btn_game_customer_service" android:background="@drawable/bg_rectangle_color_1a_corner_5_selector" android:padding="@dimen/dimen_10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_contact_game_customer_service" android:lines="1" android:layout_weight="1.0" android:layout_marginEnd="@dimen/dimen_15dp" />
+        <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/primary_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/btn_contact" android:background="@drawable/bg_rectangle_color_fcd935_radius_5_selector" android:padding="@dimen/dimen_10dp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/str_contact_app_customer_service" android:lines="1" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

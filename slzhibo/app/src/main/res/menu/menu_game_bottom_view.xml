@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/btn_game_pressed" android:id="@id/page_game" android:checked="true" android:title="@string/game_home" />
+    <item android:icon="@drawable/btn_game_money_pressed" android:id="@id/page_game_money" android:title="@string/game_money" />
+    <item android:icon="@drawable/btn_game_my_pressed" android:id="@id/page_game_my" android:title="@string/game_my" />
+</menu>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_layout" android:background="@color/public_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/img_edit" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="16.0dip" android:src="@mipmap/common_tick_sel" android:layout_alignParentRight="true" />
+    <com.seven.movie.commonres.widget.LongVideoListView android:id="@id/lvlv" android:layout_width="fill_parent" android:layout_height="120.0dip" />
+</LinearLayout>

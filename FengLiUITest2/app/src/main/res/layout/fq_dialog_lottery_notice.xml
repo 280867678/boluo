@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/fq_shape_dialog_white_corner_bg" android:padding="9.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/iv_close">
+        <View android:background="@drawable/fq_shape_lottery_notice_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <android.support.v4.widget.NestedScrollView android:paddingLeft="15.0dip" android:paddingTop="10.0dip" android:paddingRight="15.0dip" android:paddingBottom="15.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="14.0sp" android:textColor="#ff381a94" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" />
+                <TextView android:textSize="13.0sp" android:textColor="#ff381a94" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="3.0dip" />
+            </LinearLayout>
+        </android.support.v4.widget.NestedScrollView>
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:src="@drawable/fq_ic_dialog_bottom_close" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

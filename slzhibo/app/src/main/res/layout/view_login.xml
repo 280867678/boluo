@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="50.0dip">
+        <TextView android:id="@id/tv_user_country" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="CHINA" style="@style/login_text" />
+        <View android:layout_gravity="center" android:background="@color/underline" android:layout_width="1.0px" android:layout_height="12.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/theme" android:id="@id/tv_user_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@mipmap/common_arrow_12_main" />
+    </LinearLayout>
+    <RelativeLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_user_mobile" android:hint="@string/user_input_num" android:maxLength="11" android:inputType="number" style="@style/login_edt" />
+        <ImageView android:id="@id/iv_mobile_close" style="@style/iv_close" />
+    </RelativeLayout>
+    <TextView android:id="@id/tv_user_password" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="25.0dip" android:text="@string/user_password" style="@style/login_text" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_user_password" android:visibility="visible" android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_user_password" android:hint="@string/user_input_password" android:maxLength="12" android:layout_weight="1.0" android:inputType="textPassword" style="@style/login_edt" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_password_close" android:layout_marginRight="1.0dip" style="@style/iv_close" />
+        <RelativeLayout android:layout_gravity="center" android:id="@id/rl_eyes" android:layout_width="50.0dip" android:layout_height="fill_parent" android:layout_marginLeft="6.0dip">
+            <ImageView android:id="@id/img_user_eye" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:src="@mipmap/reg_password_ic_hide" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_user_vercode" android:visibility="gone" android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_user_vercode" android:hint="@string/user_input_vercode" android:maxLength="4" android:layout_weight="1.0" android:inputType="number" style="@style/login_edt" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_vercode_close" android:layout_marginRight="8.0dip" style="@style/iv_close" />
+        <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/theme" android:id="@id/tv_user_code_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:text="@string/user_get_vercode" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <TextView android:id="@id/tv_user_login" android:layout_marginTop="25.0dip" android:text="@string/user_login" style="@style/btn_login" />
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="58.0dip">
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/theme" android:id="@id/tv_user_fast_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_fast_login" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/theme" android:gravity="center" android:id="@id/tv_user_identify_card" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="身份卡登录" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/theme" android:gravity="right" android:id="@id/tv_user_forget_password" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_forget_password" android:layout_weight="1.0" android:layout_alignParentRight="true" />
+    </LinearLayout>
+</LinearLayout>

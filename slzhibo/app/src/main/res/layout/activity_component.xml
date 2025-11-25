@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+    <com.flyco.roundview.RoundTextView android:textAppearance="@style/text_main_16_regular" android:gravity="center" android:id="@id/rtv_bottom_back" android:layout_width="fill_parent" android:layout_height="@dimen/dp40" android:layout_marginLeft="16.0dip" android:layout_marginTop="@dimen/dp10" android:layout_marginRight="16.0dip" android:layout_marginBottom="@dimen/dp10" app:rv_backgroundColor="@color/theme" app:rv_cornerRadius="20.0dip" />
+</LinearLayout>

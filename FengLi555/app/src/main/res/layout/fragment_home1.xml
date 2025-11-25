@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tl="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_44dp"
+            android:background="@color/white"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/img_daily_featured"
+                android:layout_width="@dimen/dimen_35dp"
+                android:layout_height="@dimen/dimen_35dp"
+                android:layout_marginStart="@dimen/dimen_12dp"
+                android:padding="@dimen/dimen_2dp"
+                android:src="@mipmap/ic_daily_featured" />
+
+            <LinearLayout
+                android:id="@+id/layout_search"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dimen_10dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_search"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/dimen_15dp"
+                android:paddingTop="@dimen/dimen_8dp"
+                android:paddingEnd="@dimen/dimen_15dp"
+                android:paddingBottom="@dimen/dimen_8dp">
+
+                <ImageView
+                    android:layout_width="@dimen/dimen_13dp"
+                    android:layout_height="@dimen/dimen_13dp"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/ic_search" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/dimen_3dp"
+                    android:ellipsize="end"
+                    android:lines="1"
+                    android:text="@string/str_search_hint"
+                    android:textColor="@color/color_b4"
+                    android:textSize="@dimen/second_text_size" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_post"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/dimen_10dp"
+                android:layout_marginEnd="@dimen/dimen_12dp"
+                android:background="@drawable/bg_rectangle_color_fcd935_radius_20_selector"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/dimen_15dp"
+                android:paddingTop="@dimen/dimen_4dp"
+                android:paddingEnd="@dimen/dimen_15dp"
+                android:paddingBottom="@dimen/dimen_5dp">
+
+                <ImageView
+                    android:layout_width="@dimen/dimen_5dp"
+                    android:layout_height="@dimen/dimen_5dp"
+                    android:layout_gravity="end"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/ic_add_small" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-2dp"
+                    android:text="@string/str_post"
+                    android:textColor="@color/primary_text_color"
+                    android:textSize="@dimen/second_text_size"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_3dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.flyco.tablayout.SlidingTabLayout
+                android:id="@+id/slidingTabLayout"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_45dp"
+                android:layout_marginEnd="@dimen/dimen_60dp"
+                android:gravity="center"
+                android:paddingBottom="@dimen/dimen_5dp"
+                tl:tl_indicator_color="#E91E63"
+                tl:tl_indicator_corner_radius="1.5dp"
+
+                tl:tl_textBold="SELECT"
+                tl:tl_textSelectColor="#10100F"
+                tl:tl_textUnselectColor="#221C1C"
+                tl:tl_textsize="16sp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/dimen_30dp"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/ic_vline" />
+
+                <ImageView
+                    android:id="@+id/img_sort_tag"
+                    android:layout_width="@dimen/dimen_30dp"
+                    android:layout_height="@dimen/dimen_30dp"
+                    android:layout_marginStart="@dimen/dimen_5dp"
+                    android:layout_marginEnd="@dimen/dimen_12dp"
+                    android:scaleType="fitCenter"
+                    android:src="@mipmap/ic_sort" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <com.cdme.boluo.View.FixedViewPager
+            android:id="@+id/fixedViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval" android:useLevel="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="#883500a2" android:endColor="#888c00a4" android:angle="90.0" />
+    <size android:height="@dimen/fq_guard_avatar_bg_size" android:width="@dimen/fq_guard_avatar_bg_size" />
+</shape>

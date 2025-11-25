@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/lv_black" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.seven.movie.commonres.loading.LVLoadingView android:id="@id/lv_loading_ball" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" app:color1="@color/video_loading_left" app:color2="@color/video_loading_right" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tv_recycler_footer_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/srl_footer_nothing" android:maxLines="1" android:layout_centerInParent="true" style="@style/no_more_data_text_style" />
+</LinearLayout>

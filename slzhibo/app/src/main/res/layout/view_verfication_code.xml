@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/public_font_12sp" android:textColor="@color/text_9f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="30.0dip" android:text="@string/user_code_text" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="9.0dip">
+        <TextView android:id="@id/tv_user_country" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="CHINA" style="@style/login_text" />
+        <View android:layout_gravity="center" android:background="@color/public_white" android:layout_width="1.0px" android:layout_height="12.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+        <TextView android:id="@id/tv_user_code" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/login_text" />
+    </LinearLayout>
+    <LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_user_mobile" android:layout_width="0.0dip" android:hint="@string/user_input_vercode" android:maxLength="4" android:layout_weight="1.0" android:inputType="number" style="@style/login_edt" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_vercode_close" android:layout_marginRight="8.0dip" style="@style/iv_close" />
+        <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/theme" android:layout_gravity="center" android:id="@id/tv_user_code_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:text="@string/user_get_vercode" android:layout_centerVertical="true" />
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="25.0dip" android:text="@string/user_password" style="@style/login_text" />
+    <LinearLayout android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_user_password" android:hint="@string/user_set_password" android:maxLength="12" android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" android:layout_weight="1.0" android:inputType="textPassword" style="@style/login_edt" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_password_close" android:layout_marginRight="1.0dip" style="@style/iv_close" />
+        <RelativeLayout android:layout_gravity="center" android:id="@id/rl_eyes" android:layout_width="60.0dip" android:layout_height="fill_parent">
+            <ImageView android:id="@id/img_user_eye" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:src="@mipmap/reg_password_ic_hide" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <TextView android:id="@id/tv_invitation_code_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="25.0dip" android:text="邀请码" style="@style/login_text" />
+    <LinearLayout android:id="@id/ll_invitation_code" android:layout_marginTop="10.0dip" style="@style/login_edt_bg">
+        <EditText android:id="@id/edit_invitation_code" android:hint="请输入邀请码" android:maxLength="6" android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" android:layout_weight="1.0" style="@style/login_edt" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_invitationCode_close" android:layout_marginRight="1.0dip" style="@style/iv_close" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/public_font_13sp" android:textColor="@color/theme" android:id="@id/tv_invitation_code_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="58.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="58.0dip" android:text="@string/register_invitation_tips_two" android:lineSpacingExtra="4.0dip" />
+    <TextView android:id="@id/tv_user_register" android:layout_marginTop="40.0dip" android:text="@string/user_register_btn" style="@style/btn_login" />
+</LinearLayout>

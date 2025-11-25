@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:background="@color/fq_colorWhite" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@+id/title_top_view" android:layout_width="match_parent" android:layout_height="0dp"/>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="48dp">
+            <ImageView android:id="@+id/iv_page_back" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/fq_ic_title_back" android:paddingStart="12dp" android:layout_marginEnd="15dp"/>
+            <TextView android:textSize="18sp" android:textColor="@color/fq_colorTextTitlePrimary" android:id="@+id/tv_page_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="10dp"/>
+            <ImageView android:id="@+id/iv_page_refresh" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/fq_ic_title_refresh" android:paddingEnd="15dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/fq_include_divider_view"/>
+    <ProgressBar android:id="@+id/pb" android:background="@null" android:visibility="gone" android:layout_width="match_parent" android:layout_height="2dp" android:max="100" android:progressDrawable="@drawable/fq_pb_bg" style="?android:attr/progressBarStyleHorizontal"/>
+    <FrameLayout android:id="@+id/fl_content_view" android:background="@color/fq_colorWhite" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/fq_base_retry"/>
+    </FrameLayout>
+</LinearLayout>

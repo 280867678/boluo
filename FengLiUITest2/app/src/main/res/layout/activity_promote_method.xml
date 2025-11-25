@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/color_11131a" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@mipmap/bg_promote_method_top" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/img_back" android:background="?selectableItemBackground" android:padding="@dimen/dimen_12dp" android:focusable="true" android:clickable="true" android:layout_width="@dimen/dimen_44dp" android:layout_height="fill_parent" android:src="@mipmap/ic_back_gray" android:scaleType="fitCenter" android:onClick="backClick" />
+            <TextView android:textSize="@dimen/title_text_size" android:textColor="@color/color_b8c1cc" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/str_promote_method" android:lines="1" android:includeFontPadding="false" android:layout_marginStart="@dimen/dimen_44dp" android:layout_marginEnd="@dimen/dimen_44dp" />
+        </FrameLayout>
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/smartRefreshLayout" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:srlEnablePureScrollMode="true">
+            <android.support.v7.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_go_promote" android:background="@color/color_191d26" android:padding="@dimen/dimen_15dp" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/color_b8c1cc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_learned_promote" />
+            <ImageView android:textSize="@dimen/third_text_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_arrow_right_gray_1" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_5dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

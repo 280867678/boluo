@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_white_trans_top_radius_10"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@id/layout_title"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dimen_50dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@id/tv_title"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40.0dip"
+            android:layout_weight="1.0"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:textColor="@color/primary_text_color"
+            android:textSize="@dimen/primary_text_size" />
+
+        <ImageView
+            android:id="@id/img_close"
+            android:layout_width="@dimen/dimen_40dp"
+            android:layout_height="@dimen/dimen_40dp"
+            android:background="?selectableItemBackground"
+            android:padding="@dimen/dimen_15dp"
+            android:scaleType="fitCenter"
+            android:src="@mipmap/icon_gray_close" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@id/container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</LinearLayout>

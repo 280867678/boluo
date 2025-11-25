@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/relative_icon" android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginStart="@dimen/dimen_15dp">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/img_avatar" android:layout_width="@dimen/dimen_35dp" android:layout_height="@dimen/dimen_35dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" app:riv_oval="true" />
+        <ImageView android:id="@id/image_vip" android:visibility="gone" android:layout_width="@dimen/dimen_15dp" android:layout_height="@dimen/dimen_15dp" android:scaleType="fitCenter" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/linear_user" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginStart="@dimen/dimen_10dp" android:layout_toEndOf="@id/relative_icon">
+        <TextView android:textSize="@dimen/third_text_size" android:textColor="@color/second_text_color" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+        <ImageView android:id="@id/image_sex" android:visibility="gone" android:layout_width="@dimen/dimen_5dp" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_marginStart="5.0dip" />
+        <ImageView android:id="@id/image_worker" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_15dp" android:src="@mipmap/icon_work_tag" android:scaleType="fitCenter" android:layout_marginStart="@dimen/dimen_3dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sub_third_text_size" android:textColor="@color/third_text_color" android:ellipsize="end" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:lines="1" android:layout_below="@id/linear_user" android:layout_marginStart="@dimen/dimen_10dp" android:layout_toEndOf="@id/relative_icon" />
+    <TextView android:textSize="@dimen/second_text_size" android:textStyle="bold" android:textColor="@color/primary_text_color" android:id="@id/tv_context" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_5dp" android:layout_marginBottom="@dimen/dimen_8dp" android:layout_below="@id/tv_time" android:layout_marginStart="@dimen/dimen_10dp" android:layout_marginEnd="@dimen/dimen_18dp" android:layout_toEndOf="@id/relative_icon" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/linear_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8dp" android:layout_marginEnd="@dimen/dimen_15dp" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/image_like" android:layout_width="@dimen/dimen_18dp" android:layout_height="wrap_content" android:src="@mipmap/icon_like_gray" android:scaleType="fitCenter" />
+        <TextView android:textSize="@dimen/dimen_9sp" android:textColor="@color/third_text_color" android:gravity="center" android:id="@id/text_like_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_2dp" />
+    </LinearLayout>
+    <android.support.v7.widget.RecyclerView android:id="@id/replyRecyclerView" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/tv_context" android:layout_toEndOf="@id/relative_icon" />
+    <View android:background="@color/color_eee" android:layout_width="fill_parent" android:layout_height="0.30000007dip" android:layout_alignParentBottom="true" />
+</RelativeLayout>

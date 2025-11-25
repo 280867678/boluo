@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_44dp">
+        <ImageView android:id="@id/iv_search_item" android:layout_width="20.0dip" android:layout_height="20.0dip" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_9f" android:gravity="center" android:id="@id/tv_num" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:text="5" />
+        <TextView android:textSize="@dimen/public_font_14sp" android:textColor="@color/text_title" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_search_item" android:layout_width="fill_parent" android:layout_height="@dimen/public_height_44dp" android:layout_marginLeft="@dimen/public_mar_left_8dp" android:text="" android:singleLine="true" />
+    </LinearLayout>
+</LinearLayout>

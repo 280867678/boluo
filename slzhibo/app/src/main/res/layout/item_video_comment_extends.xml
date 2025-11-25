@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@color/white" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_item_comment_reply_extends" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="54.0dip">
+        <View android:background="@color/color_cc" android:layout_width="20.0dip" android:layout_height="1.0dip" />
+        <TextView android:textAppearance="@style/text_66_12_regular" android:id="@id/tv_video_comment_extends_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="展开3条回复" />
+        <ImageView android:id="@id/iv_video_comment_extends_sign" android:layout_width="12.0dip" android:layout_height="12.0dip" android:src="@mipmap/common_triangle_12_99" />
+    </LinearLayout>
+    <com.seven.movie.commonres.loading.BallLoadingView android:id="@id/lv_comment_loading_ball" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_centerInParent="true" app:color1="@color/video_loading_left" app:color2="@color/video_loading_right" app:radius1="4.0dip" app:radius2="4.0dip" />
+</RelativeLayout>

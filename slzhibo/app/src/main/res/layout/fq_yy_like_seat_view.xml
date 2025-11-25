@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="#ff393939" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_centerVertical="true" />
+    <com.slzhibo.library.ui.view.widget.progress.YYLikeSeatProgressView android:id="@id/progress" android:layout_width="87.0dip" android:layout_height="34.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:background_gradient1_color="#fffe5465" app:background_gradient2_color="#ffffb760" app:background_unfinished_color="#ffdcdcdc" app:yy_text_size="12.0sp" />
+</merge>

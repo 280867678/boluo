@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@mipmap/grade_bg_info" android:layout_width="fill_parent" android:layout_height="154.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="30.0dip" android:paddingTop="20.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <de.hdodenhof.circleimageview.CircleImageView android:id="@id/cv_head" android:layout_width="44.0dip" android:layout_height="44.0dip" android:src="@color/underline" app:civ_border_color="@color/public_white" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="@color/level_title_text" android:ellipsize="end" android:id="@id/tv_title" android:paddingRight="20.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/public_font_11sp" android:textColor="@color/white_transparent_80" android:id="@id/tv_vip_name" android:background="@drawable/tv_level_vip_bg" android:paddingLeft="8.0dip" android:paddingTop="2.0dip" android:paddingRight="8.0dip" android:paddingBottom="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" />
+        </LinearLayout>
+        <TextView android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_level_text" android:background="@drawable/tv_level_creator_bg" android:visibility="visible" android:layout_width="88.0dip" android:layout_height="32.0dip" android:text="申请创作者" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="@color/level_title_text_60" android:id="@id/tv_works_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/level_title_text_60" android:id="@id/tv_works_good_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" />
+    </LinearLayout>
+</LinearLayout>

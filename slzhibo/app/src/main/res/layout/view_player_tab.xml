@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="34.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_player_tab_video" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:layout_gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0dip">
+            <TextView android:textAppearance="@style/text_main_13_bold" android:id="@id/tv_player_tab_video" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="视频" />
+            <View android:id="@id/v_player_tab_video" android:background="@drawable/circle_indicator_line" android:layout_width="12.0dip" android:layout_height="2.5dip" android:layout_marginTop="1.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_player_tab_comment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:layout_gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/text_main_13_bold" android:id="@id/tv_player_tab_comment" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="评论" />
+                <TextView android:textAppearance="@style/text_theme1_11_bold" android:id="@id/tv_player_tab_comment_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="" />
+            </LinearLayout>
+            <View android:id="@id/v_player_tab_comment" android:background="@drawable/circle_indicator_line" android:layout_width="12.0dip" android:layout_height="2.5dip" android:layout_marginTop="1.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

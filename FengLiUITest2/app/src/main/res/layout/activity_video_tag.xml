@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <android.support.design.widget.AppBarLayout android:orientation="vertical" android:id="@id/appBarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <android.support.design.widget.CollapsingToolbarLayout android:id="@id/collapsingToolbarLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="exitUntilCollapsed|scroll">
+            <include layout="@layout/layout_view_common_title" />
+        </android.support.design.widget.CollapsingToolbarLayout>
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/dimen_44dp">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/img_back_1" android:background="?selectableItemBackground" android:padding="@dimen/dimen_14dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/dimen_44dp" android:layout_height="@dimen/dimen_44dp" android:src="@mipmap/ic_back_black" android:scaleType="fitCenter" />
+            <com.comod.view.magicindicator.MagicIndicator android:layout_gravity="center_vertical" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_44dp" />
+        </FrameLayout>
+    </android.support.design.widget.AppBarLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.comod.baselib.view.MyViewPager android:id="@id/viewPager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</android.support.design.widget.CoordinatorLayout>
